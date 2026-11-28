@@ -1,6 +1,6 @@
 {
  "week": "2026-W48",
- "updatedAt": "2026-11-28T08:32:23+09:00",
+ "updatedAt": "2026-11-29T07:15:17+09:00",
  "videos": 434,
  "citiesWithData": 229,
  "lists": {
@@ -236,6 +236,27 @@
     }
    },
    {
+    "name": "카페산",
+    "city": "단양군",
+    "province": "충청북도",
+    "cityId": "a33-s2",
+    "spotId": "k27502961",
+    "kakao": "27502961",
+    "cat": "카페",
+    "kind": "kakao",
+    "n": 18,
+    "views": 59987,
+    "score": 227.22,
+    "thumb": "https://i.ytimg.com/vi/3zERmXDNE1Q/hqdefault.jpg",
+    "image": "https://i.ytimg.com/vi/3zERmXDNE1Q/hqdefault.jpg",
+    "video": {
+     "id": "3zERmXDNE1Q",
+     "title": "단양 1박2일 여행, 맛집부터 명소까지 알차게 놀고 먹는 코스",
+     "channel": "여행가보고서",
+     "views": 26934
+    }
+   },
+   {
     "name": "커피창고로",
     "city": "목포시",
     "province": "전라남도",
@@ -286,16 +307,16 @@
     "kakao": "1918888925",
     "cat": "카페",
     "kind": "kakao",
-    "n": 10,
-    "views": 311843,
-    "score": 123.83,
-    "thumb": "https://i.ytimg.com/vi/A6v-oh2ICpA/hqdefault.jpg",
-    "image": "https://i.ytimg.com/vi/A6v-oh2ICpA/hqdefault.jpg",
+    "n": 11,
+    "views": 220433,
+    "score": 134.12,
+    "thumb": "https://i.ytimg.com/vi/HZNFEoM7re0/hqdefault.jpg",
+    "image": "https://i.ytimg.com/vi/HZNFEoM7re0/hqdefault.jpg",
     "video": {
-     "id": "A6v-oh2ICpA",
-     "title": "[여행vlog] 황리단길 감성 낭낭히 즐기러 나홀로?🧳 _ 야장 가맥+오차즈케+첨성대+붓가케우동+이치니산도",
-     "channel": "예소리SSOL",
-     "views": 132787
+     "id": "HZNFEoM7re0",
+     "title": "경주여행 가기전 봐야할 황리단길 맛집 BEST 5",
+     "channel": "맛집한끼",
+     "views": 72511
     }
    },
    {
@@ -381,27 +402,6 @@
      "channel": "둘시네아 dulcinea",
      "views": 351352
     }
-   },
-   {
-    "name": "돌창고",
-    "city": "남해군",
-    "province": "경상남도",
-    "cityId": "a36-s5",
-    "spotId": "k609534539",
-    "kakao": "609534539",
-    "cat": "카페",
-    "kind": "kakao",
-    "n": 8,
-    "views": 48744,
-    "score": 62.87,
-    "thumb": "https://i.ytimg.com/vi/OfHQ3sBWtZ0/hqdefault.jpg",
-    "image": "https://i.ytimg.com/vi/OfHQ3sBWtZ0/hqdefault.jpg",
-    "video": {
-     "id": "OfHQ3sBWtZ0",
-     "title": "남해 1박2일 이대로만 가세요 | 쏠비치 남해 보리암 남해 맛집 카페 알짜배기 코스 vlog",
-     "channel": "주니네",
-     "views": 18985
-    }
    }
   ],
   "steady": [
@@ -435,16 +435,16 @@
     "kakao": "1124130238",
     "cat": "",
     "kind": "spot",
-    "n": 64,
-    "views": 1273768,
-    "score": 3097.53,
-    "thumb": "https://i.ytimg.com/vi/5nmvhLEsKAg/hqdefault.jpg",
+    "n": 60,
+    "views": 2490683,
+    "score": 2886.05,
+    "thumb": "https://i.ytimg.com/vi/mkeBQwnDWc0/hqdefault.jpg",
     "image": "https://tong.visitkorea.or.kr/cms/resource/62/3480062_image2_1.jpg",
     "video": {
-     "id": "5nmvhLEsKAg",
-     "title": "요즘 경주 핫플 🔥 성동시장 줄서는 맛집 | 황리단길 가볼만한곳 | 20억 최첨단 XR버스, 플래시백 계림 | 최신 경주여행 추천코스",
-     "channel": "윤요기 YUNYOGI",
-     "views": 160155
+     "id": "mkeBQwnDWc0",
+     "title": "[4K]외국인 관광객이 몰리는 요즘 경주|외국인들은 경주에서 뭘 할까? 불국사•대릉원•황리단길•동궁과 월지 |Gyeongju, Korea's Ancient Capital",
+     "channel": "더시티tv",
+     "views": 506794
     }
    },
    {
@@ -511,6 +511,27 @@
     }
    },
    {
+    "name": "공주 공산성",
+    "city": "공주시",
+    "province": "충청남도",
+    "cityId": "a34-s1",
+    "spotId": "125949",
+    "kakao": null,
+    "cat": "",
+    "kind": "spot",
+    "n": 47,
+    "views": 1188867,
+    "score": 1536.7,
+    "thumb": "https://i.ytimg.com/vi/Q3N1XTQQfjg/hqdefault.jpg",
+    "image": "https://tong.visitkorea.or.kr/cms/resource_photo/41/3404541_image2_1.jpg",
+    "video": {
+     "id": "Q3N1XTQQfjg",
+     "title": "한 번도 궁금하지 않았는데 상상과 다른 공주",
+     "channel": "로드50 Road50",
+     "views": 325008
+    }
+   },
+   {
     "name": "수원 화성",
     "city": "수원시",
     "province": "경기도",
@@ -550,27 +571,6 @@
      "title": "여름에 아이랑 갈만한 곳 #여름방학 에 갈만한곳 #실내 #광명동굴",
      "channel": "챔별 Ho-LoL-LoG",
      "views": 186009
-    }
-   },
-   {
-    "name": "공주 공산성",
-    "city": "공주시",
-    "province": "충청남도",
-    "cityId": "a34-s1",
-    "spotId": "125949",
-    "kakao": null,
-    "cat": "",
-    "kind": "spot",
-    "n": 44,
-    "views": 1076275,
-    "score": 1377.7,
-    "thumb": "https://i.ytimg.com/vi/Q3N1XTQQfjg/hqdefault.jpg",
-    "image": "https://tong.visitkorea.or.kr/cms/resource_photo/41/3404541_image2_1.jpg",
-    "video": {
-     "id": "Q3N1XTQQfjg",
-     "title": "한 번도 궁금하지 않았는데 상상과 다른 공주",
-     "channel": "로드50 Road50",
-     "views": 321263
     }
    },
    {
