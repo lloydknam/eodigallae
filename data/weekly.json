@@ -1,6 +1,6 @@
 {
  "week": "2026-W48",
- "updatedAt": "2026-11-29T07:15:17+09:00",
+ "updatedAt": "2026-11-30T07:16:52+09:00",
  "videos": 434,
  "citiesWithData": 229,
  "lists": {
@@ -362,6 +362,27 @@
     }
    },
    {
+    "name": "월향재",
+    "city": "남원시",
+    "province": "전북특별자치도",
+    "cityId": "a37-s4",
+    "spotId": "k181413498",
+    "kakao": "181413498",
+    "cat": "카페",
+    "kind": "kakao",
+    "n": 11,
+    "views": 11088,
+    "score": 100.35,
+    "thumb": "https://i.ytimg.com/vi/PD7uPAKdNIE/hqdefault.jpg",
+    "image": "https://i.ytimg.com/vi/PD7uPAKdNIE/hqdefault.jpg",
+    "video": {
+     "id": "PD7uPAKdNIE",
+     "title": "[VLOG] 사랑의 도시 남원여행₊˚⊹♡ㅣ1박2일 완벽코스ㅣ명문제과 웨이팅🍞 | (오징어볶음•그랑깨•경방루•현지인 맛집•월향재•빈타이•소품샵 )ㅣ서도역ㅣ광한루원ㅣ이대로만 가세요⭐️",
+     "channel": "조아데이_JOA",
+     "views": 2800
+    }
+   },
+   {
     "name": "무가보",
     "city": "목포시",
     "province": "전라남도",
@@ -380,27 +401,6 @@
      "title": "나혼자 2박3일 목포여행🐙 현지 맛집만 섭렵하고 다닌 뚜벅이여행・맛집,카페,숙소추천",
      "channel": "현주zip",
      "views": 40993
-    }
-   },
-   {
-    "name": "어스언더파크 익산",
-    "city": "익산시",
-    "province": "전북특별자치도",
-    "cityId": "a37-s9",
-    "spotId": "k930090313",
-    "kakao": "930090313",
-    "cat": "카페",
-    "kind": "kakao",
-    "n": 10,
-    "views": 450622,
-    "score": 89.88,
-    "thumb": "https://i.ytimg.com/vi/ehfvB9cN2Us/hqdefault.jpg",
-    "image": "https://i.ytimg.com/vi/ehfvB9cN2Us/hqdefault.jpg",
-    "video": {
-     "id": "ehfvB9cN2Us",
-     "title": "익산 현지인이 끝까지 숨기고 싶은 맛집 4곳 다녀왔습니다",
-     "channel": "둘시네아 dulcinea",
-     "views": 351352
     }
    }
   ],
@@ -477,16 +477,16 @@
     "kakao": null,
     "cat": "",
     "kind": "spot",
-    "n": 49,
-    "views": 1437623,
-    "score": 1720.98,
+    "n": 50,
+    "views": 1307705,
+    "score": 1809.82,
     "thumb": "https://i.ytimg.com/vi/X2Gjhdq37vU/hqdefault.jpg",
     "image": "https://tong.visitkorea.or.kr/cms/resource_photo/67/3516667_image2_1.jpg",
     "video": {
      "id": "X2Gjhdq37vU",
      "title": "완벽한 전주👏🏻 커피도시임☕️ 체코전 반응, 전주맛집, 물갈비, 콩나물국밥, 전주카페, 육일식당, 한옥마을",
      "channel": "yoovlog",
-     "views": 408793
+     "views": 419126
     }
    },
    {
@@ -532,27 +532,6 @@
     }
    },
    {
-    "name": "수원 화성",
-    "city": "수원시",
-    "province": "경기도",
-    "cityId": "a31-s13",
-    "spotId": "125555",
-    "kakao": null,
-    "cat": "",
-    "kind": "spot",
-    "n": 45,
-    "views": 791749,
-    "score": 1532.41,
-    "thumb": "https://i.ytimg.com/vi/w6K7JtUxQ2Y/hqdefault.jpg",
-    "image": "https://tong.visitkorea.or.kr/cms/resource_photo/97/3478597_image2_1.jpg",
-    "video": {
-     "id": "w6K7JtUxQ2Y",
-     "title": "수원화성 행궁동 보기만 해도 스트레스 해소🌈 맛집 카페 볼거리 코스 완벽 정리 | 서울근교 국내여행",
-     "channel": "너도 가봤으면 해",
-     "views": 196662
-    }
-   },
-   {
     "name": "광명동굴",
     "city": "광명시",
     "province": "경기도",
@@ -561,16 +540,16 @@
     "kakao": "1552244899",
     "cat": "",
     "kind": "spot",
-    "n": 43,
-    "views": 623934,
-    "score": 1452.46,
-    "thumb": "https://i.ytimg.com/vi/WteyDHtDu2w/hqdefault.jpg",
+    "n": 41,
+    "views": 1096421,
+    "score": 1350.37,
+    "thumb": "https://i.ytimg.com/vi/-YKLPEEc0GY/hqdefault.jpg",
     "image": "https://tong.visitkorea.or.kr/cms/resource/27/4095727_image2_1.jpg",
     "video": {
-     "id": "WteyDHtDu2w",
-     "title": "여름에 아이랑 갈만한 곳 #여름방학 에 갈만한곳 #실내 #광명동굴",
-     "channel": "챔별 Ho-LoL-LoG",
-     "views": 186009
+     "id": "-YKLPEEc0GY",
+     "title": "경기도 광명 산자락에서 무심코 지나치는 이 동굴 입구, 광명동굴",
+     "channel": "센이의 도토리창고",
+     "views": 466647
     }
    },
    {
@@ -592,6 +571,27 @@
      "title": "이번 가을 양평에 꼭 와야 하는 이유!",
      "channel": "햄튜브",
      "views": 40023
+    }
+   },
+   {
+    "name": "수원 화성",
+    "city": "수원시",
+    "province": "경기도",
+    "cityId": "a31-s13",
+    "spotId": "125555",
+    "kakao": null,
+    "cat": "",
+    "kind": "spot",
+    "n": 40,
+    "views": 874464,
+    "score": 1173.78,
+    "thumb": "https://i.ytimg.com/vi/8vhQcHtxoas/hqdefault.jpg",
+    "image": "https://tong.visitkorea.or.kr/cms/resource_photo/97/3478597_image2_1.jpg",
+    "video": {
+     "id": "8vhQcHtxoas",
+     "title": "요즘 핫플 수원화성 vs 다른 성곽: 무엇이 이 요새를 최강으로 만들었나?",
+     "channel": "3D 역사 이렇게 쉬울수가",
+     "views": 237080
     }
    }
   ],
@@ -907,37 +907,37 @@
     "kakao": null,
     "cat": "",
     "kind": "spot",
-    "n": 23,
-    "views": 346555,
-    "score": 511.16,
-    "thumb": "https://i.ytimg.com/vi/mNH3J5wulqY/hqdefault.jpg",
+    "n": 21,
+    "views": 35703,
+    "score": 432.35,
+    "thumb": "https://i.ytimg.com/vi/53iTW4RBv0E/hqdefault.jpg",
     "image": "https://tong.visitkorea.or.kr/cms/resource/34/4057234_image2_1.jpg",
     "video": {
-     "id": "mNH3J5wulqY",
-     "title": "🍁 2026 해외보다 멋진 국내 가을 여행지 BEST 8 | 9월 10월 여기 안가면 후회합니다! 60대 시니어 여행",
-     "channel": "길따라힐링TV",
-     "views": 177138
+     "id": "53iTW4RBv0E",
+     "title": "불갑산상사화축제 전남 영광 가볼만한곳 불갑사 전국노래자랑 가수 라인업 일정",
+     "channel": "All Trip 호미숙 여행작가",
+     "views": 6873
     }
    },
    {
-    "name": "상림공원",
-    "city": "함양군",
+    "name": "수선사",
+    "city": "산청군",
     "province": "경상남도",
-    "cityId": "a36-s20",
-    "spotId": "126861",
-    "kakao": null,
+    "cityId": "a36-s9",
+    "spotId": "2661541",
+    "kakao": "1882623780",
     "cat": "",
     "kind": "spot",
-    "n": 24,
-    "views": 196581,
-    "score": 408.93,
-    "thumb": "https://i.ytimg.com/vi/xKwW80QgbvM/hqdefault.jpg",
-    "image": "https://tong.visitkorea.or.kr/cms/resource_photo/08/3522408_image2_1.jpg",
+    "n": 21,
+    "views": 66911,
+    "score": 381.4,
+    "thumb": "https://i.ytimg.com/vi/vMHAClEKpXM/hqdefault.jpg",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/41/3491141_image2_1.jpg",
     "video": {
-     "id": "xKwW80QgbvM",
-     "title": "반값으로 갈 수 있는 함양여행?! 해발 1,915m 지리산이 보이는 “산 속에 있는 한옥호텔”에서 하룻밤",
-     "channel": "찬고리 Changori",
-     "views": 97953
+     "id": "vMHAClEKpXM",
+     "title": "지금 당장 가봐야 할 가장 아름다운 사찰 /8월 국내여행지 추천 /사찰여행 /국내여행 추천 /산청여행 /경남여행 #8월국내여행지추천 #국내여행 #아름다운사찰",
+     "channel": "Jay쌤여행TV",
+     "views": 15136
     }
    },
    {
@@ -962,45 +962,45 @@
     }
    },
    {
-    "name": "수선사",
-    "city": "산청군",
-    "province": "경상남도",
-    "cityId": "a36-s9",
-    "spotId": "2661541",
-    "kakao": "1882623780",
+    "name": "상사화축제",
+    "city": "영광군",
+    "province": "전라남도",
+    "cityId": "a38-s16",
+    "spotId": "h78928f96fa49a31144e6df98b4ab2a0d",
+    "kakao": null,
     "cat": "",
     "kind": "spot",
     "n": 18,
-    "views": 58013,
-    "score": 303.37,
-    "thumb": "https://i.ytimg.com/vi/vMHAClEKpXM/hqdefault.jpg",
-    "image": "https://tong.visitkorea.or.kr/cms/resource/41/3491141_image2_1.jpg",
+    "views": 33577,
+    "score": 324.16,
+    "thumb": "https://i.ytimg.com/vi/53iTW4RBv0E/hqdefault.jpg",
+    "image": "",
     "video": {
-     "id": "vMHAClEKpXM",
-     "title": "지금 당장 가봐야 할 가장 아름다운 사찰 /8월 국내여행지 추천 /사찰여행 /국내여행 추천 /산청여행 /경남여행 #8월국내여행지추천 #국내여행 #아름다운사찰",
-     "channel": "Jay쌤여행TV",
-     "views": 15133
+     "id": "53iTW4RBv0E",
+     "title": "불갑산상사화축제 전남 영광 가볼만한곳 불갑사 전국노래자랑 가수 라인업 일정",
+     "channel": "All Trip 호미숙 여행작가",
+     "views": 6873
     }
    },
    {
-    "name": "거창창포원",
-    "city": "거창군",
+    "name": "상림공원",
+    "city": "함양군",
     "province": "경상남도",
-    "cityId": "a36-s2",
-    "spotId": "2755874",
-    "kakao": "2023584048",
+    "cityId": "a36-s20",
+    "spotId": "126861",
+    "kakao": null,
     "cat": "",
     "kind": "spot",
-    "n": 19,
-    "views": 941924,
-    "score": 261.23,
-    "thumb": "https://i.ytimg.com/vi/sUuXC_snlHc/hqdefault.jpg",
-    "image": "https://tong.visitkorea.or.kr/cms/resource/48/4111648_image2_1.jpg",
+    "n": 21,
+    "views": 202166,
+    "score": 292.99,
+    "thumb": "https://i.ytimg.com/vi/xKwW80QgbvM/hqdefault.jpg",
+    "image": "https://tong.visitkorea.or.kr/cms/resource_photo/08/3522408_image2_1.jpg",
     "video": {
-     "id": "sUuXC_snlHc",
-     "title": "거창에 왔으니 거창하게 놀아보자  [낭만부부]",
-     "channel": "김해준",
-     "views": 491904
+     "id": "xKwW80QgbvM",
+     "title": "반값으로 갈 수 있는 함양여행?! 해발 1,915m 지리산이 보이는 “산 속에 있는 한옥호텔”에서 하룻밤",
+     "channel": "찬고리 Changori",
+     "views": 100282
     }
    }
   ]
