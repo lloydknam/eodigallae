@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-11-28",
- "count": 98,
+ "updatedAt": "2026-11-29",
+ "count": 97,
  "items": [
   {
    "id": "tour-3481597",
@@ -585,21 +585,6 @@
    "homepage": null,
    "cityId": "a6-s16",
    "city": "해운대구",
-   "source": "tour"
-  },
-  {
-   "id": "tour-2853386",
-   "title": "2026 단단단페스티벌",
-   "start": "20261126",
-   "end": "20261128",
-   "addr": "강원특별자치도 강릉시 단오장길 1 (노암동)",
-   "tel": "033-641-1593",
-   "lat": 37.7482018271,
-   "lng": 128.8950411936,
-   "image": "https://tong.visitkorea.or.kr/cms/resource/82/4124982_image2_1.jpg",
-   "homepage": null,
-   "cityId": "a32-s1",
-   "city": "강릉시",
    "source": "tour"
   },
   {
