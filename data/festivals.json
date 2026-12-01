@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-11-29",
- "count": 97,
+ "updatedAt": "2026-12-01",
+ "count": 89,
  "items": [
   {
    "id": "tour-3481597",
@@ -168,21 +168,6 @@
    "source": "tour"
   },
   {
-   "id": "tour-3113265",
-   "title": "APAP 작품투어 (안양공공예술프로젝트)",
-   "start": "20260310",
-   "end": "20261130",
-   "addr": "경기도 안양시 만안구 예술공원로 180 (안양동)",
-   "tel": "031-687-0548",
-   "lat": 37.41945269174406,
-   "lng": 126.92561681569023,
-   "image": "https://tong.visitkorea.or.kr/cms/resource/69/4054469_image2_1.jpg",
-   "homepage": null,
-   "cityId": "a31-s17",
-   "city": "안양시",
-   "source": "tour"
-  },
-  {
    "id": "tour-3488655",
    "title": "2026 문화가 있는 날 청춘마이크",
    "start": "20260312",
@@ -213,21 +198,6 @@
    "source": "tour"
   },
   {
-   "id": "tour-3492276",
-   "title": "2026 문화가 있는 날",
-   "start": "20260401",
-   "end": "20261129",
-   "addr": "인천광역시 제물포구 송현동",
-   "tel": "032-575-2526, 070-5001-0265",
-   "lat": 37.476334,
-   "lng": 126.632619,
-   "image": "https://tong.visitkorea.or.kr/cms/resource/82/4055582_image2_1.png",
-   "homepage": null,
-   "cityId": "a2-s10",
-   "city": "중구",
-   "source": "tour"
-  },
-  {
    "id": "std-6500000-계절이들리는원도심2026버스킹있는날in제주시-20260401",
    "title": "계절이 들리는 원도심 (2026 버스킹 있는 날 in 제주시)",
    "start": "20260401",
@@ -241,36 +211,6 @@
    "cityId": "a39-s4",
    "city": "제주시",
    "source": "std"
-  },
-  {
-   "id": "std-6500000-2026원도심도보투어성안올레별별투어-20260401",
-   "title": "2026 원도심 도보투어 (성안올레+별별투어)",
-   "start": "20260401",
-   "end": "20261130",
-   "addr": "제주특별자치도 제주시 관덕로17길 27-1",
-   "tel": "064-758-5152",
-   "lat": 33.51491629,
-   "lng": 126.5283195,
-   "image": null,
-   "homepage": null,
-   "cityId": "a39-s4",
-   "city": "제주시",
-   "source": "std"
-  },
-  {
-   "id": "tour-293030",
-   "title": "안성 남사당바우덕이 풍물단 상설 공연 ‘곰뱅이텄다’",
-   "start": "20260404",
-   "end": "20261129",
-   "addr": "경기도 안성시 보개면 남사당로 198-2",
-   "tel": "031-678-2518",
-   "lat": 37.0317706868448,
-   "lng": 127.310126633916,
-   "image": "https://tong.visitkorea.or.kr/cms/resource/32/4039532_image2_1.jpg",
-   "homepage": null,
-   "cityId": "a31-s16",
-   "city": "안성시",
-   "source": "tour"
   },
   {
    "id": "tour-4058556",
@@ -408,21 +348,6 @@
    "source": "tour"
   },
   {
-   "id": "tour-2987791",
-   "title": "2026 DMZ OPEN Festival",
-   "start": "20261012",
-   "end": "20261129",
-   "addr": "경기도 파주시 문산읍 임진각로 148-40",
-   "tel": "02-6288-9245",
-   "lat": 37.8920134562,
-   "lng": 126.7447464059,
-   "image": "https://tong.visitkorea.or.kr/cms/resource/23/4116823_image2_1.jpg",
-   "homepage": null,
-   "cityId": "a31-s27",
-   "city": "파주시",
-   "source": "tour"
-  },
-  {
    "id": "tour-4127713",
    "title": "《소장품, 시대의 장면들》",
    "start": "20261016",
@@ -435,21 +360,6 @@
    "homepage": null,
    "cityId": "a1-s23",
    "city": "종로구",
-   "source": "tour"
-  },
-  {
-   "id": "tour-3468240",
-   "title": "전라관찰사의 탄생",
-   "start": "20261018",
-   "end": "20261129",
-   "addr": "전북특별자치도 전주시 완산구 전라감영로 55 (중앙동4가)",
-   "tel": "063-232-9938",
-   "lat": 35.8157360959,
-   "lng": 127.1455680409,
-   "image": "https://tong.visitkorea.or.kr/cms/resource/62/4123062_image2_1.jpg",
-   "homepage": null,
-   "cityId": "a37-s12",
-   "city": "전주시",
    "source": "tour"
   },
   {
@@ -480,21 +390,6 @@
    "homepage": "https://www.pajucf.or.kr/main/main.php",
    "cityId": "a31-s2",
    "city": "고양시",
-   "source": "std"
-  },
-  {
-   "id": "std-5370000-거제몽돌해변불꽃축제-20261101",
-   "title": "거제몽돌해변불꽃축제",
-   "start": "20261101",
-   "end": "20261130",
-   "addr": "경상남도 거제시 동부면 학동6길 18-1",
-   "tel": "055-639-6492",
-   "lat": 34.77330415,
-   "lng": 128.6402426,
-   "image": null,
-   "homepage": null,
-   "cityId": "a36-s1",
-   "city": "거제시",
    "source": "std"
   },
   {
@@ -558,21 +453,6 @@
    "source": "std"
   },
   {
-   "id": "tour-3396705",
-   "title": "울산문화박람회",
-   "start": "20261126",
-   "end": "20261129",
-   "addr": "울산광역시 울주군 삼남읍 울산역로 255",
-   "tel": "052-255-1946",
-   "lat": 35.5556181512,
-   "lng": 129.1316552505,
-   "image": "https://tong.visitkorea.or.kr/cms/resource/24/4144124_image2_1.jpg",
-   "homepage": null,
-   "cityId": "a7-s5",
-   "city": "울주군",
-   "source": "tour"
-  },
-  {
    "id": "tour-3437916",
    "title": "크리스마스 빌리지 부산 2026",
    "start": "20261126",
@@ -585,21 +465,6 @@
    "homepage": null,
    "cityId": "a6-s16",
    "city": "해운대구",
-   "source": "tour"
-  },
-  {
-   "id": "tour-4179229",
-   "title": "거제 K-푸드로드 92데이",
-   "start": "20261127",
-   "end": "20261129",
-   "addr": "경상남도 거제시 옥포로6길 16 (옥포동)",
-   "tel": "0507-1312-9577",
-   "lat": 34.8907759762,
-   "lng": 128.6953285292,
-   "image": "https://tong.visitkorea.or.kr/cms/resource/39/4179239_image2_1.png",
-   "homepage": null,
-   "cityId": "a36-s1",
-   "city": "거제시",
    "source": "tour"
   },
   {
@@ -618,21 +483,6 @@
    "source": "tour"
   },
   {
-   "id": "tour-4111479",
-   "title": "제3회 추도 섬 영화제",
-   "start": "20261127",
-   "end": "20261129",
-   "addr": "경상남도 통영시 산양읍",
-   "tel": "051-790-9433",
-   "lat": 34.7561870967,
-   "lng": 128.2954572699,
-   "image": "https://tong.visitkorea.or.kr/cms/resource/10/4163310_image2_1.png",
-   "homepage": null,
-   "cityId": "a36-s17",
-   "city": "통영시",
-   "source": "tour"
-  },
-  {
    "id": "std-3150000-마곡위시빌리지-20261127",
    "title": "마곡위시빌리지",
    "start": "20261127",
@@ -645,21 +495,6 @@
    "homepage": null,
    "cityId": "a1-s4",
    "city": "강서구",
-   "source": "std"
-  },
-  {
-   "id": "std-4060000-제30회파주장단콩축제-20261127",
-   "title": "제30회 파주장단콩축제",
-   "start": "20261127",
-   "end": "20261129",
-   "addr": "경기도 파주시 문산읍 임진각로 177",
-   "tel": "031-940-5281",
-   "lat": 37.88953876,
-   "lng": 126.7401859,
-   "image": null,
-   "homepage": "http://tour.paju.go.kr",
-   "cityId": "a31-s27",
-   "city": "파주시",
    "source": "std"
   },
   {
@@ -690,51 +525,6 @@
    "homepage": null,
    "cityId": "a6-s16",
    "city": "해운대구",
-   "source": "tour"
-  },
-  {
-   "id": "std-5060000-김천황금시장김장양념축제-20261128",
-   "title": "김천황금시장 김장양념축제",
-   "start": "20261128",
-   "end": "20261129",
-   "addr": "경상북도 김천시 황금시장4길 20",
-   "tel": "054-435-5948",
-   "lat": 36.1166598081,
-   "lng": 128.1252833453,
-   "image": null,
-   "homepage": null,
-   "cityId": "a35-s6",
-   "city": "김천시",
-   "source": "std"
-  },
-  {
-   "id": "tour-3569496",
-   "title": "담그랑께 나누랑께",
-   "start": "20261129",
-   "end": "20261129",
-   "addr": "전북특별자치도 전주시 완산구 전라감영로 55 (중앙동4가)",
-   "tel": "063-232-9938",
-   "lat": 35.8157360959,
-   "lng": 127.1455680409,
-   "image": "https://tong.visitkorea.or.kr/cms/resource/65/4163165_image2_1.jpg",
-   "homepage": null,
-   "cityId": "a37-s12",
-   "city": "전주시",
-   "source": "tour"
-  },
-  {
-   "id": "tour-3545306",
-   "title": "포천펫스타",
-   "start": "20261129",
-   "end": "20261129",
-   "addr": "경기도 포천시 신북면 아트밸리로 234",
-   "tel": "0502-1949-0514",
-   "lat": 37.9234466507,
-   "lng": 127.236500949,
-   "image": "https://tong.visitkorea.or.kr/cms/resource/07/4133507_image2_1.jpg",
-   "homepage": null,
-   "cityId": "a31-s29",
-   "city": "포천시",
    "source": "tour"
   },
   {
@@ -795,6 +585,21 @@
    "homepage": null,
    "cityId": "a2-s10",
    "city": "중구",
+   "source": "tour"
+  },
+  {
+   "id": "tour-2828029",
+   "title": "제9회 전주가족영화제",
+   "start": "20261204",
+   "end": "20261205",
+   "addr": "전북특별자치도 전주시 완산구 전주객사3길 74-25 (고사동)",
+   "tel": "062-253-4045",
+   "lat": 35.8210538273,
+   "lng": 127.1422469345,
+   "image": "https://tong.visitkorea.or.kr/cms/resource/79/4180879_image2_1.jpg",
+   "homepage": null,
+   "cityId": "a37-s12",
+   "city": "전주시",
    "source": "tour"
   },
   {
@@ -993,6 +798,21 @@
    "source": "std"
   },
   {
+   "id": "tour-3352452",
+   "title": "코믹월드 WINTER 2026",
+   "start": "20261212",
+   "end": "20261213",
+   "addr": "경기도 고양시 일산서구 킨텍스로 217-60 (대화동)",
+   "tel": "02-6010-9536",
+   "lat": 37.6689334781,
+   "lng": 126.7458028497,
+   "image": "https://tong.visitkorea.or.kr/cms/resource/15/4180715_image2_1.jpg",
+   "homepage": null,
+   "cityId": "a31-s2",
+   "city": "고양시",
+   "source": "tour"
+  },
+  {
    "id": "tour-4115260",
    "title": "쿼드, 연극의 질문들：〈서안화차〉",
    "start": "20261216",
@@ -1035,6 +855,36 @@
    "homepage": null,
    "cityId": "a38-s22",
    "city": "함평군",
+   "source": "tour"
+  },
+  {
+   "id": "tour-4181749",
+   "title": "횡성 트윙클 크리스마스가든 축제",
+   "start": "20261218",
+   "end": "20261227",
+   "addr": "강원특별자치도 횡성군 횡성읍 문예로 75",
+   "tel": "033-808-8007033-808-8009",
+   "lat": 37.4886360325,
+   "lng": 127.9752016946,
+   "image": "https://tong.visitkorea.or.kr/cms/resource/50/4181750_image2_1.jpg",
+   "homepage": null,
+   "cityId": "a32-s18",
+   "city": "횡성군",
+   "source": "tour"
+  },
+  {
+   "id": "tour-4076709",
+   "title": "문구전 2026 겨울",
+   "start": "20261219",
+   "end": "20261220",
+   "addr": "경기도 고양시 일산서구 킨텍스로 217-59 (대화동)",
+   "tel": "02-6010-9536",
+   "lat": 37.664695447,
+   "lng": 126.7420641818,
+   "image": "https://tong.visitkorea.or.kr/cms/resource/57/4180757_image2_1.jpg",
+   "homepage": null,
+   "cityId": "a31-s2",
+   "city": "고양시",
    "source": "tour"
   },
   {
@@ -1158,6 +1008,21 @@
    "source": "std"
   },
   {
+   "id": "tour-141375",
+   "title": "간절곶 해맞이",
+   "start": "20261231",
+   "end": "20270101",
+   "addr": "울산광역시 울주군 서생면 대송리",
+   "tel": "052-980-2236",
+   "lat": 35.359132,
+   "lng": 129.36189,
+   "image": "https://tong.visitkorea.or.kr/cms/resource/59/4180859_image2_1.jpg",
+   "homepage": null,
+   "cityId": "a7-s5",
+   "city": "울주군",
+   "source": "tour"
+  },
+  {
    "id": "tour-674023",
    "title": "정미년 해맞이 행사 with 주문진 도깨비 불꽃 축제",
    "start": "20261231",
@@ -1200,21 +1065,6 @@
    "homepage": "http://www.phcf.or.kr",
    "cityId": "a35-s23",
    "city": "포항시",
-   "source": "std"
-  },
-  {
-   "id": "std-5370000-장승포항송년불꽃축제-20261231",
-   "title": "장승포항송년불꽃축제",
-   "start": "20261231",
-   "end": "20261231",
-   "addr": "경상남도 거제시 장승로 146-12",
-   "tel": "055-639-3534",
-   "lat": 34.866879,
-   "lng": 128.726047,
-   "image": null,
-   "homepage": null,
-   "cityId": "a36-s1",
-   "city": "거제시",
    "source": "std"
   },
   {
@@ -1293,6 +1143,21 @@
    "source": "std"
   },
   {
+   "id": "std-5370000-장승포항송년불꽃축제-20261231",
+   "title": "장승포항송년불꽃축제",
+   "start": "20261231",
+   "end": "20261231",
+   "addr": "경상남도 거제시 장승로 146-12",
+   "tel": "055-639-3534",
+   "lat": 34.866879,
+   "lng": 128.726047,
+   "image": null,
+   "homepage": null,
+   "cityId": "a36-s1",
+   "city": "거제시",
+   "source": "std"
+  },
+  {
    "id": "tour-386053",
    "title": "평창송어축제",
    "start": "20270101",
@@ -1323,21 +1188,6 @@
    "source": "tour"
   },
   {
-   "id": "std-3430000-해맞이축제-20270101",
-   "title": "해맞이축제",
-   "start": "20270101",
-   "end": "20270101",
-   "addr": "대구광역시 서구 새방로 171",
-   "tel": "053-663-2181",
-   "lat": 35.87117298,
-   "lng": 128.5283449,
-   "image": null,
-   "homepage": "http://www.dgs.go.kr/tour/",
-   "cityId": "a4-s6",
-   "city": "서구",
-   "source": "std"
-  },
-  {
    "id": "std-3460000-천을산해맞이-20270101",
    "title": "천을산 해맞이",
    "start": "20270101",
@@ -1350,6 +1200,21 @@
    "homepage": "https://www.suseong.kr",
    "cityId": "a4-s7",
    "city": "수성구",
+   "source": "std"
+  },
+  {
+   "id": "std-3430000-해맞이축제-20270101",
+   "title": "해맞이축제",
+   "start": "20270101",
+   "end": "20270101",
+   "addr": "대구광역시 서구 새방로 171",
+   "tel": "053-663-2181",
+   "lat": 35.87117298,
+   "lng": 128.5283449,
+   "image": null,
+   "homepage": "http://www.dgs.go.kr/tour/",
+   "cityId": "a4-s6",
+   "city": "서구",
    "source": "std"
   },
   {
@@ -1395,6 +1260,21 @@
    "homepage": null,
    "cityId": "a32-s12",
    "city": "철원군",
+   "source": "tour"
+  },
+  {
+   "id": "tour-2531702",
+   "title": "겨울공주 군밤축제",
+   "start": "20270120",
+   "end": "20270124",
+   "addr": "충청남도 공주시 금벽로 368 (신관동)",
+   "tel": "041-840-8401",
+   "lat": 36.4702455198,
+   "lng": 127.1275388557,
+   "image": "https://tong.visitkorea.or.kr/cms/resource/77/4180577_image2_1.jpg",
+   "homepage": null,
+   "cityId": "a34-s1",
+   "city": "공주시",
    "source": "tour"
   },
   {
