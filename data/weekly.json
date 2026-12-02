@@ -1,6 +1,6 @@
 {
  "week": "2026-W49",
- "updatedAt": "2026-12-02T22:13:46+09:00",
+ "updatedAt": "2026-12-03T01:13:44+09:00",
  "videos": 426,
  "citiesWithData": 229,
  "lists": {
@@ -223,16 +223,16 @@
     "kakao": "912106998",
     "cat": "카페",
     "kind": "kakao",
-    "n": 19,
-    "views": 643997,
-    "score": 271.14,
+    "n": 20,
+    "views": 668897,
+    "score": 284.36,
     "thumb": "https://i.ytimg.com/vi/lmOC-6qKNB8/hqdefault.jpg",
     "image": "https://i.ytimg.com/vi/lmOC-6qKNB8/hqdefault.jpg",
     "video": {
      "id": "lmOC-6qKNB8",
      "title": "📍군산 당일치기 여행",
      "channel": "니즈남",
-     "views": 464400
+     "views": 469809
     }
    },
    {
