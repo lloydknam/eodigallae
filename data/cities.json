@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T14:52:12+09:00",
+ "updatedAt": "2026-12-02T22:13:46+09:00",
  "cities": [
   {
    "id": "a1-s1",
@@ -1871,7 +1871,7 @@
    "hasData": true,
    "spotCount": 32,
    "image": "https://tong.visitkorea.or.kr/cms/resource/05/4079305_image3_1.jpg",
-   "updatedAt": "2026-11-28T08:31:13+09:00",
+   "updatedAt": "2026-12-02T22:07:47+09:00",
    "center": [
     37.16599,
     127.05229
@@ -1892,9 +1892,9 @@
    "hasData": true,
    "spotCount": 39,
    "image": "https://tong.visitkorea.or.kr/cms/resource/29/4106429_image3_1.jpg",
-   "updatedAt": "2026-11-28T08:31:19+09:00",
+   "updatedAt": "2026-12-02T22:07:50+09:00",
    "center": [
-    37.28792,
+    37.28791,
     127.13425
    ],
    "v": 4
@@ -1911,7 +1911,7 @@
    "hasData": true,
    "spotCount": 28,
    "image": "https://tong.visitkorea.or.kr/cms/resource/06/3508506_image3_1.jpg",
-   "updatedAt": "2026-11-28T08:31:23+09:00",
+   "updatedAt": "2026-12-02T22:07:51+09:00",
    "center": [
     37.36264,
     126.98915
@@ -1930,7 +1930,7 @@
    "hasData": true,
    "spotCount": 33,
    "image": "https://tong.visitkorea.or.kr/cms/resource/00/3072800_image3_1.jpg",
-   "updatedAt": "2026-11-28T08:31:25+09:00",
+   "updatedAt": "2026-12-02T22:07:52+09:00",
    "center": [
     37.7352,
     127.06186
@@ -1949,7 +1949,7 @@
    "hasData": true,
    "spotCount": 35,
    "image": "https://tong.visitkorea.or.kr/cms/resource/89/4056989_image3_1.jpg",
-   "updatedAt": "2026-11-28T08:31:29+09:00",
+   "updatedAt": "2026-12-02T22:07:53+09:00",
    "center": [
     37.25049,
     127.43572
@@ -1968,7 +1968,7 @@
    "hasData": true,
    "spotCount": 31,
    "image": "https://tong.visitkorea.or.kr/cms/resource/84/3530084_image3_1.jpg",
-   "updatedAt": "2026-11-28T08:31:32+09:00",
+   "updatedAt": "2026-12-02T22:07:54+09:00",
    "center": [
     37.79731,
     126.76622
@@ -1987,7 +1987,7 @@
    "hasData": true,
    "spotCount": 34,
    "image": "https://tong.visitkorea.or.kr/cms/resource/71/4086871_image3_1.jpg",
-   "updatedAt": "2026-11-28T08:31:35+09:00",
+   "updatedAt": "2026-12-02T22:07:55+09:00",
    "center": [
     37.0019,
     126.9851
@@ -2006,7 +2006,7 @@
    "hasData": true,
    "spotCount": 30,
    "image": "https://tong.visitkorea.or.kr/cms/resource/49/4122549_image3_1.jpg",
-   "updatedAt": "2026-11-28T08:31:37+09:00",
+   "updatedAt": "2026-12-02T22:07:56+09:00",
    "center": [
     37.95115,
     127.23264
@@ -2025,7 +2025,7 @@
    "hasData": true,
    "spotCount": 30,
    "image": "https://tong.visitkorea.or.kr/cms/resource/98/3566798_image3_1.jpg",
-   "updatedAt": "2026-11-28T08:31:40+09:00",
+   "updatedAt": "2026-12-02T22:07:57+09:00",
    "center": [
     37.54872,
     127.20725
@@ -2042,12 +2042,12 @@
     "41590"
    ],
    "hasData": true,
-   "spotCount": 24,
+   "spotCount": 23,
    "image": "https://tong.visitkorea.or.kr/cms/resource/30/3456430_image3_1.JPG",
-   "updatedAt": "2026-11-28T08:31:43+09:00",
+   "updatedAt": "2026-12-02T22:07:59+09:00",
    "center": [
-    37.18448,
-    126.88864
+    37.18373,
+    126.88353
    ],
    "v": 4
   },
@@ -2063,7 +2063,7 @@
    "hasData": true,
    "spotCount": 30,
    "image": "https://tong.visitkorea.or.kr/cms/resource/39/4145139_image3_1.jpg",
-   "updatedAt": "2026-11-28T08:31:47+09:00",
+   "updatedAt": "2026-12-02T22:08:00+09:00",
    "center": [
     37.7923,
     128.90735
@@ -2082,7 +2082,7 @@
    "hasData": true,
    "spotCount": 30,
    "image": "https://tong.visitkorea.or.kr/cms/resource/40/4165540_image3_1.jpg",
-   "updatedAt": "2026-11-28T08:31:49+09:00",
+   "updatedAt": "2026-12-02T22:08:01+09:00",
    "center": [
     38.33973,
     128.50829
@@ -2099,12 +2099,12 @@
     "51170"
    ],
    "hasData": true,
-   "spotCount": 30,
+   "spotCount": 31,
    "image": "https://tong.visitkorea.or.kr/cms/resource/66/4127966_image3_1.jpg",
-   "updatedAt": "2026-11-28T08:31:52+09:00",
+   "updatedAt": "2026-12-02T22:08:02+09:00",
    "center": [
-    37.52738,
-    129.10831
+    37.52833,
+    129.10867
    ],
    "v": 4
   },
@@ -2120,7 +2120,7 @@
    "hasData": true,
    "spotCount": 32,
    "image": "https://tong.visitkorea.or.kr/cms/resource/67/4045567_image3_1.jpg",
-   "updatedAt": "2026-11-28T08:31:57+09:00",
+   "updatedAt": "2026-12-02T22:08:03+09:00",
    "center": [
     37.35353,
     129.2349
@@ -2139,7 +2139,7 @@
    "hasData": true,
    "spotCount": 35,
    "image": "https://tong.visitkorea.or.kr/cms/resource/67/4041467_image3_1.jpg",
-   "updatedAt": "2026-11-28T08:32:03+09:00",
+   "updatedAt": "2026-12-02T22:08:04+09:00",
    "center": [
     38.19743,
     128.56955
@@ -2158,7 +2158,7 @@
    "hasData": true,
    "spotCount": 34,
    "image": "https://tong.visitkorea.or.kr/cms/resource/23/4081723_image3_1.jpg",
-   "updatedAt": "2026-11-28T08:32:06+09:00",
+   "updatedAt": "2026-12-02T22:08:05+09:00",
    "center": [
     38.16708,
     128.02994
@@ -2177,7 +2177,7 @@
    "hasData": true,
    "spotCount": 35,
    "image": "https://tong.visitkorea.or.kr/cms/resource/41/4064941_image3_1.jpg",
-   "updatedAt": "2026-11-28T08:32:08+09:00",
+   "updatedAt": "2026-12-02T22:08:06+09:00",
    "center": [
     38.04801,
     128.67401
@@ -2196,7 +2196,7 @@
    "hasData": true,
    "spotCount": 35,
    "image": "https://tong.visitkorea.or.kr/cms/resource/15/4041415_image3_1.png",
-   "updatedAt": "2026-11-28T08:32:12+09:00",
+   "updatedAt": "2026-12-02T22:08:07+09:00",
    "center": [
     37.19769,
     128.44118
@@ -2234,10 +2234,10 @@
    "hasData": true,
    "spotCount": 36,
    "image": "https://tong.visitkorea.or.kr/cms/resource/96/4114796_image3_1.jpg",
-   "updatedAt": "2026-11-28T08:32:23+09:00",
+   "updatedAt": "2026-12-02T22:08:08+09:00",
    "center": [
-    38.07968,
-    128.28675
+    38.07965,
+    128.28669
    ],
    "v": 4
   },
@@ -2253,7 +2253,7 @@
    "hasData": true,
    "spotCount": 33,
    "image": "https://tong.visitkorea.or.kr/cms/resource/23/3505523_image3_1.jpg",
-   "updatedAt": "2026-11-29T07:10:01+09:00",
+   "updatedAt": "2026-12-02T22:08:09+09:00",
    "center": [
     37.33968,
     128.74257
@@ -2272,7 +2272,7 @@
    "hasData": true,
    "spotCount": 33,
    "image": "https://tong.visitkorea.or.kr/cms/resource/55/3577155_image3_1.jpg",
-   "updatedAt": "2026-11-29T07:10:11+09:00",
+   "updatedAt": "2026-12-02T22:08:10+09:00",
    "center": [
     38.21721,
     127.28417
@@ -2291,7 +2291,7 @@
    "hasData": true,
    "spotCount": 31,
    "image": "https://tong.visitkorea.or.kr/cms/resource/64/4087664_image3_1.jpg",
-   "updatedAt": "2026-11-29T07:10:22+09:00",
+   "updatedAt": "2026-12-02T22:08:11+09:00",
    "center": [
     37.89545,
     127.7249
@@ -2310,7 +2310,7 @@
    "hasData": true,
    "spotCount": 34,
    "image": "https://tong.visitkorea.or.kr/cms/resource/02/3564402_image3_1.jpg",
-   "updatedAt": "2026-11-29T07:10:32+09:00",
+   "updatedAt": "2026-12-02T22:08:12+09:00",
    "center": [
     37.14589,
     128.98705
@@ -2329,7 +2329,7 @@
    "hasData": true,
    "spotCount": 30,
    "image": "https://tong.visitkorea.or.kr/cms/resource/30/3570130_image3_1.jpg",
-   "updatedAt": "2026-11-29T07:10:35+09:00",
+   "updatedAt": "2026-12-02T22:08:13+09:00",
    "center": [
     37.62379,
     128.52085
@@ -2348,7 +2348,7 @@
    "hasData": true,
    "spotCount": 36,
    "image": "https://tong.visitkorea.or.kr/cms/resource/82/3532982_image3_1.jpg",
-   "updatedAt": "2026-11-29T07:10:44+09:00",
+   "updatedAt": "2026-12-02T22:08:14+09:00",
    "center": [
     37.72425,
     127.90187
@@ -2386,10 +2386,10 @@
    "hasData": true,
    "spotCount": 31,
    "image": "https://tong.visitkorea.or.kr/cms/resource/91/4096191_image3_1.jpg",
-   "updatedAt": "2026-11-29T07:10:54+09:00",
+   "updatedAt": "2026-12-02T22:08:15+09:00",
    "center": [
-    37.50188,
-    128.09346
+    37.50386,
+    128.0935
    ],
    "v": 4
   },
@@ -2405,7 +2405,7 @@
    "hasData": true,
    "spotCount": 30,
    "image": "https://tong.visitkorea.or.kr/cms/resource/29/3488229_image3_1.jpg",
-   "updatedAt": "2026-11-29T07:11:04+09:00",
+   "updatedAt": "2026-12-02T22:08:16+09:00",
    "center": [
     36.78865,
     127.8682
@@ -2424,7 +2424,7 @@
    "hasData": true,
    "spotCount": 31,
    "image": "https://tong.visitkorea.or.kr/cms/resource/56/3408156_image3_1.png",
-   "updatedAt": "2026-11-29T07:11:14+09:00",
+   "updatedAt": "2026-12-02T22:08:17+09:00",
    "center": [
     36.97772,
     128.37537
@@ -2443,7 +2443,7 @@
    "hasData": true,
    "spotCount": 36,
    "image": "https://tong.visitkorea.or.kr/cms/resource/76/4077376_image3_1.jpg",
-   "updatedAt": "2026-11-29T07:11:21+09:00",
+   "updatedAt": "2026-12-02T22:08:18+09:00",
    "center": [
     36.49782,
     127.74447
@@ -2462,7 +2462,7 @@
    "hasData": true,
    "spotCount": 34,
    "image": "https://tong.visitkorea.or.kr/cms/resource_photo/70/3571770_image3_1.JPG",
-   "updatedAt": "2026-11-29T07:11:30+09:00",
+   "updatedAt": "2026-12-02T22:08:19+09:00",
    "center": [
     36.15993,
     127.79178
@@ -2481,10 +2481,10 @@
    "hasData": true,
    "spotCount": 34,
    "image": "https://tong.visitkorea.or.kr/cms/resource_photo/75/3590775_image3_1.jpg",
-   "updatedAt": "2026-11-29T07:11:37+09:00",
+   "updatedAt": "2026-12-02T22:08:20+09:00",
    "center": [
-    36.31573,
-    127.62571
+    36.31704,
+    127.62979
    ],
    "v": 4
   },
@@ -2500,7 +2500,7 @@
    "hasData": true,
    "spotCount": 34,
    "image": "https://tong.visitkorea.or.kr/cms/resource/40/3340640_image3_1.JPG",
-   "updatedAt": "2026-11-29T07:11:43+09:00",
+   "updatedAt": "2026-12-02T22:08:21+09:00",
    "center": [
     36.96266,
     127.61268
@@ -2519,7 +2519,7 @@
    "hasData": true,
    "spotCount": 34,
    "image": "https://tong.visitkorea.or.kr/cms/resource/43/4135343_image3_1.jpg",
-   "updatedAt": "2026-11-29T07:11:53+09:00",
+   "updatedAt": "2026-12-02T22:08:22+09:00",
    "center": [
     37.07876,
     128.16559
@@ -2538,7 +2538,7 @@
    "hasData": true,
    "spotCount": 36,
    "image": "https://tong.visitkorea.or.kr/cms/resource/05/4058305_image3_1.JPG",
-   "updatedAt": "2026-11-29T07:11:59+09:00",
+   "updatedAt": "2026-12-02T22:08:23+09:00",
    "center": [
     36.86871,
     127.44694
@@ -2560,7 +2560,7 @@
    "hasData": true,
    "spotCount": 50,
    "image": "https://tong.visitkorea.or.kr/cms/resource_photo/57/3504257_image3_1.JPG",
-   "updatedAt": "2026-11-29T07:12:12+09:00",
+   "updatedAt": "2026-12-02T22:08:26+09:00",
    "center": [
     36.63886,
     127.49736
@@ -2579,7 +2579,7 @@
    "hasData": true,
    "spotCount": 35,
    "image": "https://tong.visitkorea.or.kr/cms/resource/48/3535548_image3_1.jpg",
-   "updatedAt": "2026-11-29T07:12:22+09:00",
+   "updatedAt": "2026-12-02T22:08:27+09:00",
    "center": [
     36.98409,
     127.92403
@@ -2598,7 +2598,7 @@
    "hasData": true,
    "spotCount": 32,
    "image": "https://tong.visitkorea.or.kr/cms/resource/46/4077446_image3_1.jpg",
-   "updatedAt": "2026-11-29T07:12:32+09:00",
+   "updatedAt": "2026-12-02T22:08:28+09:00",
    "center": [
     36.79224,
     127.5982
@@ -2617,7 +2617,7 @@
    "hasData": true,
    "spotCount": 34,
    "image": "https://tong.visitkorea.or.kr/cms/resource_photo/41/3404541_image3_1.jpg",
-   "updatedAt": "2026-11-29T07:12:41+09:00",
+   "updatedAt": "2026-12-02T22:08:29+09:00",
    "center": [
     36.46196,
     127.11926
@@ -2636,7 +2636,7 @@
    "hasData": true,
    "spotCount": 35,
    "image": "https://tong.visitkorea.or.kr/cms/resource/65/3559665_image3_1.jpg",
-   "updatedAt": "2026-11-29T07:12:49+09:00",
+   "updatedAt": "2026-12-02T22:08:30+09:00",
    "center": [
     36.12144,
     127.47721
@@ -2655,7 +2655,7 @@
    "hasData": true,
    "spotCount": 30,
    "image": "https://tong.visitkorea.or.kr/cms/resource/84/3577084_image3_1.jpg",
-   "updatedAt": "2026-11-29T07:12:58+09:00",
+   "updatedAt": "2026-12-02T22:08:31+09:00",
    "center": [
     36.18142,
     127.13626
@@ -2674,7 +2674,7 @@
    "hasData": true,
    "spotCount": 31,
    "image": "https://tong.visitkorea.or.kr/cms/resource/69/3047169_image3_1.JPG",
-   "updatedAt": "2026-11-29T07:13:07+09:00",
+   "updatedAt": "2026-12-02T22:08:35+09:00",
    "center": [
     36.92655,
     126.68796
@@ -2693,7 +2693,7 @@
    "hasData": true,
    "spotCount": 36,
    "image": "https://tong.visitkorea.or.kr/cms/resource/66/3513866_image3_1.jpg",
-   "updatedAt": "2026-11-29T07:13:15+09:00",
+   "updatedAt": "2026-12-02T22:08:37+09:00",
    "center": [
     36.34903,
     126.52296
@@ -2712,7 +2712,7 @@
    "hasData": true,
    "spotCount": 34,
    "image": "https://tong.visitkorea.or.kr/cms/resource/24/4063424_image3_1.jpg",
-   "updatedAt": "2026-11-29T07:13:24+09:00",
+   "updatedAt": "2026-12-02T22:08:39+09:00",
    "center": [
     36.26267,
     126.88457
@@ -2731,10 +2731,10 @@
    "hasData": true,
    "spotCount": 36,
    "image": "https://tong.visitkorea.or.kr/cms/resource/10/4125410_image3_1.jpg",
-   "updatedAt": "2026-11-29T07:13:25+09:00",
+   "updatedAt": "2026-12-02T22:08:43+09:00",
    "center": [
-    36.78592,
-    126.45453
+    36.78593,
+    126.45543
    ],
    "v": 4
   },
@@ -2769,10 +2769,10 @@
    "hasData": true,
    "spotCount": 33,
    "image": "https://tong.visitkorea.or.kr/cms/resource_photo/40/3473040_image3_1.jpg",
-   "updatedAt": "2026-11-29T07:13:26+09:00",
+   "updatedAt": "2026-12-02T22:08:45+09:00",
    "center": [
-    36.78076,
-    126.97849
+    36.78066,
+    126.9786
    ],
    "v": 4
   },
@@ -2788,9 +2788,9 @@
    "hasData": true,
    "spotCount": 33,
    "image": "https://tong.visitkorea.or.kr/cms/resource/90/4122090_image3_1.jpg",
-   "updatedAt": "2026-11-29T07:13:27+09:00",
+   "updatedAt": "2026-12-02T22:08:48+09:00",
    "center": [
-    36.6548,
+    36.65479,
     126.75581
    ],
    "v": 4
@@ -2808,7 +2808,7 @@
    "hasData": true,
    "spotCount": 34,
    "image": "https://tong.visitkorea.or.kr/cms/resource/21/3450021_image3_1.jpg",
-   "updatedAt": "2026-11-29T07:13:28+09:00",
+   "updatedAt": "2026-12-02T22:08:52+09:00",
    "center": [
     36.79135,
     127.18804
@@ -2827,7 +2827,7 @@
    "hasData": true,
    "spotCount": 34,
    "image": "https://tong.visitkorea.or.kr/cms/resource/26/4075726_image3_1.jpg",
-   "updatedAt": "2026-11-29T07:13:29+09:00",
+   "updatedAt": "2026-12-02T22:08:54+09:00",
    "center": [
     36.43745,
     126.85524
@@ -2865,7 +2865,7 @@
    "hasData": true,
    "spotCount": 33,
    "image": "https://tong.visitkorea.or.kr/cms/resource/41/4039041_image3_1.jpg",
-   "updatedAt": "2026-11-29T07:13:30+09:00",
+   "updatedAt": "2026-12-02T22:08:57+09:00",
    "center": [
     36.57757,
     126.58736
@@ -2884,7 +2884,7 @@
    "hasData": true,
    "spotCount": 24,
    "image": "https://tong.visitkorea.or.kr/cms/resource/12/2675812_image2_1.jpg",
-   "updatedAt": "2026-11-29T07:13:30+09:00",
+   "updatedAt": "2026-12-02T22:08:58+09:00",
    "center": [
     36.28997,
     127.24229
@@ -2903,7 +2903,7 @@
    "hasData": true,
    "spotCount": 35,
    "image": "https://tong.visitkorea.or.kr/cms/resource/05/4079405_image3_1.jpg",
-   "updatedAt": "2026-11-29T07:13:39+09:00",
+   "updatedAt": "2026-12-02T22:09:01+09:00",
    "center": [
     35.8437,
     128.76754
@@ -2922,7 +2922,7 @@
    "hasData": true,
    "spotCount": 33,
    "image": "https://tong.visitkorea.or.kr/cms/resource_photo/88/3020488_image3_1.JPG",
-   "updatedAt": "2026-11-29T07:13:48+09:00",
+   "updatedAt": "2026-12-02T22:09:03+09:00",
    "center": [
     35.82682,
     129.31495
@@ -2941,7 +2941,7 @@
    "hasData": true,
    "spotCount": 34,
    "image": "https://tong.visitkorea.or.kr/cms/resource_photo/24/3516724_image3_1.jpg",
-   "updatedAt": "2026-11-29T07:13:54+09:00",
+   "updatedAt": "2026-12-02T22:09:05+09:00",
    "center": [
     35.73682,
     128.27096
@@ -2960,7 +2960,7 @@
    "hasData": true,
    "spotCount": 35,
    "image": "https://tong.visitkorea.or.kr/cms/resource/31/3566231_image3_1.jpg",
-   "updatedAt": "2026-11-29T07:14:03+09:00",
+   "updatedAt": "2026-12-02T22:09:07+09:00",
    "center": [
     36.15912,
     128.34519
@@ -2979,7 +2979,7 @@
    "hasData": true,
    "spotCount": 36,
    "image": "https://tong.visitkorea.or.kr/cms/resource/58/4057958_image3_1.jpg",
-   "updatedAt": "2026-11-29T07:14:11+09:00",
+   "updatedAt": "2026-12-02T22:09:10+09:00",
    "center": [
     36.07856,
     128.07035
@@ -2996,12 +2996,12 @@
     "47280"
    ],
    "hasData": true,
-   "spotCount": 37,
+   "spotCount": 32,
    "image": "https://tong.visitkorea.or.kr/cms/resource_photo/82/3317582_image3_1.jpg",
-   "updatedAt": "2026-11-29T07:14:12+09:00",
+   "updatedAt": "2026-12-02T22:09:29+09:00",
    "center": [
-    36.68888,
-    128.10722
+    36.68522,
+    128.10777
    ],
    "v": 4
   },
@@ -3015,12 +3015,12 @@
     "47920"
    ],
    "hasData": true,
-   "spotCount": 37,
+   "spotCount": 36,
    "image": "https://tong.visitkorea.or.kr/cms/resource/34/3073134_image3_1.jpg",
-   "updatedAt": "2026-11-29T07:14:13+09:00",
+   "updatedAt": "2026-12-02T22:09:47+09:00",
    "center": [
-    36.92297,
-    128.85083
+    36.92552,
+    128.84682
    ],
    "v": 4
   },
@@ -3034,12 +3034,12 @@
     "47250"
    ],
    "hasData": true,
-   "spotCount": 36,
+   "spotCount": 32,
    "image": "https://tong.visitkorea.or.kr/cms/resource/33/3407833_image3_1.png",
-   "updatedAt": "2026-11-29T07:14:15+09:00",
+   "updatedAt": "2026-12-02T22:10:05+09:00",
    "center": [
-    36.44965,
-    128.14753
+    36.44976,
+    128.14221
    ],
    "v": 4
   },
@@ -3053,12 +3053,12 @@
     "47840"
    ],
    "hasData": true,
-   "spotCount": 35,
+   "spotCount": 36,
    "image": "https://tong.visitkorea.or.kr/cms/resource/76/4063576_image3_1.jpg",
-   "updatedAt": "2026-11-29T07:14:17+09:00",
+   "updatedAt": "2026-12-02T22:10:23+09:00",
    "center": [
-    35.90497,
-    128.23388
+    35.9053,
+    128.23531
    ],
    "v": 4
   },
@@ -3091,9 +3091,9 @@
     "47770"
    ],
    "hasData": true,
-   "spotCount": 31,
+   "spotCount": 30,
    "image": "https://tong.visitkorea.or.kr/cms/resource/97/3014897_image3_1.jpg",
-   "updatedAt": "2026-11-29T07:14:19+09:00",
+   "updatedAt": "2026-12-02T22:10:41+09:00",
    "center": [
     36.44253,
     129.40579
@@ -3110,12 +3110,12 @@
     "47760"
    ],
    "hasData": true,
-   "spotCount": 31,
+   "spotCount": 30,
    "image": "https://tong.visitkorea.or.kr/cms/resource/35/3465435_image3_1.jpg",
-   "updatedAt": "2026-11-29T07:14:22+09:00",
+   "updatedAt": "2026-12-02T22:10:59+09:00",
    "center": [
-    36.71993,
-    129.17276
+    36.72364,
+    129.17132
    ],
    "v": 4
   },
@@ -3129,12 +3129,12 @@
     "47210"
    ],
    "hasData": true,
-   "spotCount": 31,
+   "spotCount": 32,
    "image": "https://tong.visitkorea.or.kr/cms/resource/43/3572443_image3_1.JPG",
-   "updatedAt": "2026-11-29T07:14:23+09:00",
+   "updatedAt": "2026-12-02T22:11:18+09:00",
    "center": [
-    36.85404,
-    128.58884
+    36.85669,
+    128.58603
    ],
    "v": 4
   },
@@ -3167,12 +3167,12 @@
     "47900"
    ],
    "hasData": true,
-   "spotCount": 35,
+   "spotCount": 33,
    "image": "https://tong.visitkorea.or.kr/cms/resource/22/3572622_image3_1.jpg",
-   "updatedAt": "2026-11-29T07:14:25+09:00",
+   "updatedAt": "2026-12-02T22:11:38+09:00",
    "center": [
-    36.66475,
-    128.40884
+    36.65579,
+    128.40833
    ],
    "v": 4
   },
@@ -3188,7 +3188,7 @@
    "hasData": true,
    "spotCount": 30,
    "image": "https://tong.visitkorea.or.kr/cms/resource/55/3575355_image3_1.jpg",
-   "updatedAt": "2026-11-29T07:14:28+09:00",
+   "updatedAt": "2026-12-02T22:11:56+09:00",
    "center": [
     37.50875,
     130.86962
@@ -3205,12 +3205,12 @@
     "47930"
    ],
    "hasData": true,
-   "spotCount": 32,
+   "spotCount": 30,
    "image": "https://tong.visitkorea.or.kr/cms/resource/37/3459437_image3_1.jpg",
-   "updatedAt": "2026-11-29T07:14:29+09:00",
+   "updatedAt": "2026-12-02T22:12:14+09:00",
    "center": [
-    36.92963,
-    129.41026
+    36.92277,
+    129.41053
    ],
    "v": 4
   },
@@ -3224,9 +3224,9 @@
     "47730"
    ],
    "hasData": true,
-   "spotCount": 36,
+   "spotCount": 34,
    "image": "https://tong.visitkorea.or.kr/cms/resource/53/4063253_image3_1.jpg",
-   "updatedAt": "2026-11-29T07:14:32+09:00",
+   "updatedAt": "2026-12-02T22:12:32+09:00",
    "center": [
     36.3284,
     128.63817
@@ -3245,10 +3245,10 @@
    "hasData": true,
    "spotCount": 37,
    "image": "https://tong.visitkorea.or.kr/cms/resource/51/4118451_image3_1.jpg",
-   "updatedAt": "2026-11-29T07:14:33+09:00",
+   "updatedAt": "2026-12-02T22:12:50+09:00",
    "center": [
-    35.65978,
-    128.77484
+    35.66021,
+    128.77154
    ],
    "v": 4
   },
@@ -3262,12 +3262,12 @@
     "47750"
    ],
    "hasData": true,
-   "spotCount": 38,
+   "spotCount": 37,
    "image": "https://tong.visitkorea.or.kr/cms/resource/68/3450568_image3_1.JPG",
-   "updatedAt": "2026-11-29T07:14:35+09:00",
+   "updatedAt": "2026-12-02T22:13:08+09:00",
    "center": [
-    36.41908,
-    129.08841
+    36.41976,
+    129.08984
    ],
    "v": 4
   },
@@ -3281,12 +3281,12 @@
     "47850"
    ],
    "hasData": true,
-   "spotCount": 39,
+   "spotCount": 38,
    "image": "https://tong.visitkorea.or.kr/cms/resource/72/4094672_image3_1.jpg",
-   "updatedAt": "2026-11-29T07:14:37+09:00",
+   "updatedAt": "2026-12-02T22:13:26+09:00",
    "center": [
-    36.02077,
-    128.45978
+    36.01983,
+    128.45815
    ],
    "v": 4
   },
@@ -3301,12 +3301,12 @@
     "47113"
    ],
    "hasData": true,
-   "spotCount": 33,
+   "spotCount": 34,
    "image": "https://tong.visitkorea.or.kr/cms/resource/11/4060811_image3_1.png",
-   "updatedAt": "2026-11-29T07:14:40+09:00",
+   "updatedAt": "2026-12-02T22:13:46+09:00",
    "center": [
-    36.06191,
-    129.43291
+    36.06108,
+    129.42994
    ],
    "v": 4
   },
