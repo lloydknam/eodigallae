@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-01",
- "count": 89,
+ "updatedAt": "2026-12-02",
+ "count": 91,
  "items": [
   {
    "id": "tour-3481597",
@@ -573,6 +573,21 @@
    "source": "std"
   },
   {
+   "id": "std-3250000-광복로겨울빛트리축제-20261204",
+   "title": "광복로겨울빛트리축제",
+   "start": "20261204",
+   "end": "20270131",
+   "addr": "부산광역시 중구 광복중앙로 2",
+   "tel": "051-600-4085",
+   "lat": 35.0995432,
+   "lng": 129.0314651,
+   "image": null,
+   "homepage": null,
+   "cityId": "a6-s15",
+   "city": "중구",
+   "source": "std"
+  },
+  {
    "id": "tour-3522322",
    "title": "오슬로우 빈티지 크리스마스 마켓",
    "start": "20261204",
@@ -600,36 +615,6 @@
    "homepage": null,
    "cityId": "a37-s12",
    "city": "전주시",
-   "source": "tour"
-  },
-  {
-   "id": "std-3250000-광복로겨울빛트리축제-20261204",
-   "title": "광복로겨울빛트리축제",
-   "start": "20261204",
-   "end": "20270131",
-   "addr": "부산광역시 중구 광복중앙로 2",
-   "tel": "051-600-4085",
-   "lat": 35.0995432,
-   "lng": 129.0314651,
-   "image": null,
-   "homepage": null,
-   "cityId": "a6-s15",
-   "city": "중구",
-   "source": "std"
-  },
-  {
-   "id": "tour-4088149",
-   "title": "발코니 뮤직쇼 앤 스트릿 페스타",
-   "start": "20261205",
-   "end": "20261205",
-   "addr": "부산광역시 중구 광복로 72-1 (광복동2가)",
-   "tel": "051-780-4151",
-   "lat": 35.0985979131,
-   "lng": 129.0327114585,
-   "image": "https://tong.visitkorea.or.kr/cms/resource/37/4166437_image2_1.jpg",
-   "homepage": null,
-   "cityId": "a6-s15",
-   "city": "중구",
    "source": "tour"
   },
   {
@@ -738,6 +723,21 @@
    "source": "tour"
   },
   {
+   "id": "tour-2930662",
+   "title": "부안 설(雪)숭어축제",
+   "start": "20261211",
+   "end": "20261212",
+   "addr": "전북특별자치도 부안군 부안읍 서외리",
+   "tel": "010-4679-3810",
+   "lat": 35.727202,
+   "lng": 126.731234,
+   "image": "https://tong.visitkorea.or.kr/cms/resource/01/4181801_image2_1.jpg",
+   "homepage": null,
+   "cityId": "a37-s6",
+   "city": "부안군",
+   "source": "tour"
+  },
+  {
    "id": "tour-1095732",
    "title": "서울빛초롱축제",
    "start": "20261211",
@@ -762,6 +762,21 @@
    "lat": 37.5690771533,
    "lng": 126.977599239,
    "image": "https://tong.visitkorea.or.kr/cms/resource/70/4152170_image2_1.jpg",
+   "homepage": null,
+   "cityId": "a1-s24",
+   "city": "중구",
+   "source": "tour"
+  },
+  {
+   "id": "tour-4181939",
+   "title": "춤춤5：Together",
+   "start": "20261211",
+   "end": "20261212",
+   "addr": "서울특별시 중구 퇴계로34길 28 (필동2가)",
+   "tel": "02-6406-6009",
+   "lat": 37.55954227,
+   "lng": 126.9947387353,
+   "image": "https://tong.visitkorea.or.kr/cms/resource/40/4181940_image2_1.jpg",
    "homepage": null,
    "cityId": "a1-s24",
    "city": "중구",
@@ -796,6 +811,21 @@
    "cityId": "a34-s3",
    "city": "논산시",
    "source": "std"
+  },
+  {
+   "id": "tour-4088149",
+   "title": "발코니 뮤직쇼 앤 스트릿 페스타",
+   "start": "20261212",
+   "end": "20261212",
+   "addr": "부산광역시 중구 광복로 72-1 (광복동2가)",
+   "tel": "051-780-4151",
+   "lat": 35.0985979131,
+   "lng": 129.0327114585,
+   "image": "https://tong.visitkorea.or.kr/cms/resource/37/4166437_image2_1.jpg",
+   "homepage": null,
+   "cityId": "a6-s15",
+   "city": "중구",
+   "source": "tour"
   },
   {
    "id": "tour-3352452",
