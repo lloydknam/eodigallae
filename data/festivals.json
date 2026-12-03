@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-02",
- "count": 91,
+ "updatedAt": "2026-12-03",
+ "count": 98,
  "items": [
   {
    "id": "tour-3481597",
@@ -603,6 +603,21 @@
    "source": "tour"
   },
   {
+   "id": "tour-2915307",
+   "title": "유성온천 크리스마스축제",
+   "start": "20261204",
+   "end": "20261206",
+   "addr": "대전광역시 유성구 어은로 27 (봉명동)",
+   "tel": "042-611-6134",
+   "lat": 36.3606844978,
+   "lng": 127.3576881513,
+   "image": "https://tong.visitkorea.or.kr/cms/resource/18/4181818_image2_1.jpg",
+   "homepage": null,
+   "cityId": "a3-s4",
+   "city": "유성구",
+   "source": "tour"
+  },
+  {
    "id": "tour-2828029",
    "title": "제9회 전주가족영화제",
    "start": "20261204",
@@ -735,6 +750,21 @@
    "homepage": null,
    "cityId": "a37-s6",
    "city": "부안군",
+   "source": "tour"
+  },
+  {
+   "id": "tour-3073454",
+   "title": "서울라이트 광화문",
+   "start": "20261211",
+   "end": "20270110",
+   "addr": "서울특별시 종로구 세종대로 지하172 (세종로)",
+   "tel": "02-2133-1936",
+   "lat": 37.5716228233,
+   "lng": 126.9767879926,
+   "image": "https://tong.visitkorea.or.kr/cms/resource/13/4184213_image2_1.jpg",
+   "homepage": null,
+   "cityId": "a1-s23",
+   "city": "종로구",
    "source": "tour"
   },
   {
@@ -918,6 +948,21 @@
    "source": "tour"
   },
   {
+   "id": "tour-2828431",
+   "title": "한강페스티벌",
+   "start": "20261219",
+   "end": "20261227",
+   "addr": "서울시 영등포구 여의도동 8",
+   "tel": "02-120",
+   "lat": 37.5263474738,
+   "lng": 126.9335954317,
+   "image": "https://tong.visitkorea.or.kr/cms/resource/96/4183996_image2_1.jpg",
+   "homepage": null,
+   "cityId": "a1-s20",
+   "city": "영등포구",
+   "source": "tour"
+  },
+  {
    "id": "std-5240000-한겨울분천산타마을축제-20261219",
    "title": "한겨울 분천 산타마을 축제",
    "start": "20261219",
@@ -960,6 +1005,21 @@
    "homepage": null,
    "cityId": "a1-s24",
    "city": "중구",
+   "source": "tour"
+  },
+  {
+   "id": "tour-3067459",
+   "title": "대천겨울바다사랑축제",
+   "start": "20261224",
+   "end": "20261227",
+   "addr": "충청남도 보령시 고잠2길 55 (신흑동)",
+   "tel": "041-930-0891",
+   "lat": 36.3149930238,
+   "lng": 126.5134166434,
+   "image": "https://tong.visitkorea.or.kr/cms/resource/66/4184066_image2_1.jpg",
+   "homepage": null,
+   "cityId": "a34-s5",
+   "city": "보령시",
    "source": "tour"
   },
   {
@@ -1080,6 +1140,21 @@
    "homepage": null,
    "cityId": "a31-s19",
    "city": "양평군",
+   "source": "tour"
+  },
+  {
+   "id": "tour-2702333",
+   "title": "카운트다운 부산",
+   "start": "20261231",
+   "end": "20270101",
+   "addr": "부산광역시 수영구 광안해변로 219 (광안동)",
+   "tel": "051-987-1924",
+   "lat": 35.1537727886,
+   "lng": 129.1185199367,
+   "image": "https://tong.visitkorea.or.kr/cms/resource/90/4184190_image2_1.png",
+   "homepage": null,
+   "cityId": "a6-s12",
+   "city": "수영구",
    "source": "tour"
   },
   {
@@ -1305,6 +1380,36 @@
    "homepage": null,
    "cityId": "a34-s1",
    "city": "공주시",
+   "source": "tour"
+  },
+  {
+   "id": "tour-3302537",
+   "title": "상주곶감축제",
+   "start": "20270122",
+   "end": "20270124",
+   "addr": "경상북도 상주시 삼백로 323 (복룡동)",
+   "tel": "054-537-7529",
+   "lat": 36.4214275527,
+   "lng": 128.1794306032,
+   "image": "https://tong.visitkorea.or.kr/cms/resource/61/4184161_image2_1.jpg",
+   "homepage": null,
+   "cityId": "a35-s9",
+   "city": "상주시",
+   "source": "tour"
+  },
+  {
+   "id": "tour-650690",
+   "title": "영동곶감축제",
+   "start": "20270122",
+   "end": "20270124",
+   "addr": "충청북도 영동군 영동읍 영동천2길 1",
+   "tel": "043-745-8922",
+   "lat": 36.1737921533,
+   "lng": 127.7754693922,
+   "image": "https://tong.visitkorea.or.kr/cms/resource/43/4039543_image2_1.JPG",
+   "homepage": null,
+   "cityId": "a33-s4",
+   "city": "영동군",
    "source": "tour"
   },
   {
