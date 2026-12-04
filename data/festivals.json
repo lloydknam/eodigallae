@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-03",
- "count": 98,
+ "updatedAt": "2026-12-04",
+ "count": 105,
  "items": [
   {
    "id": "tour-3481597",
@@ -191,7 +191,7 @@
    "tel": "031-870-9110",
    "lat": 37.7832839326,
    "lng": 126.6946859929,
-   "image": "https://tong.visitkorea.or.kr/cms/resource/22/4140222_image2_1.jpg",
+   "image": "https://tong.visitkorea.or.kr/cms/resource/04/4185404_image2_1.jpg",
    "homepage": null,
    "cityId": "a31-s27",
    "city": "파주시",
@@ -528,6 +528,21 @@
    "source": "tour"
   },
   {
+   "id": "tour-4185155",
+   "title": "2026 강릉 로컬 푸드 팝업스토어",
+   "start": "20261201",
+   "end": "20261227",
+   "addr": "강원특별자치도 강릉시 성남동 109-1",
+   "tel": "033-655-3230",
+   "lat": 37.7517354875,
+   "lng": 128.8966076947,
+   "image": "https://tong.visitkorea.or.kr/cms/resource/56/4185156_image2_1.jpg",
+   "homepage": null,
+   "cityId": "a32-s1",
+   "city": "강릉시",
+   "source": "tour"
+  },
+  {
    "id": "tour-4153641",
    "title": "2026 럭키칠곡 크리스마스 마켓",
    "start": "20261201",
@@ -571,6 +586,21 @@
    "cityId": "a5-s3",
    "city": "동구",
    "source": "std"
+  },
+  {
+   "id": "tour-3439947",
+   "title": "강남아이즈 미디어 윈터페스타",
+   "start": "20261203",
+   "end": "20261227",
+   "addr": "서울특별시 강남구 테헤란로 지하538 (삼성동)",
+   "tel": "02-552-1281",
+   "lat": 37.5088619974,
+   "lng": 127.0630730098,
+   "image": "https://tong.visitkorea.or.kr/cms/resource/54/3579654_image2_1.jpg",
+   "homepage": null,
+   "cityId": "a1-s15",
+   "city": "서초구",
+   "source": "tour"
   },
   {
    "id": "std-3250000-광복로겨울빛트리축제-20261204",
@@ -660,6 +690,21 @@
    "homepage": null,
    "cityId": "a1-s13",
    "city": "마포구",
+   "source": "tour"
+  },
+  {
+   "id": "tour-4185167",
+   "title": "2026 경기도교육청미래과학교육원 해피온데이",
+   "start": "20261205",
+   "end": "20261205",
+   "addr": "경기도 수원시 장안구 수일로 135 (송죽동)",
+   "tel": "032-561-7243",
+   "lat": 37.3087959869,
+   "lng": 127.0064085425,
+   "image": "https://tong.visitkorea.or.kr/cms/resource/68/4185168_image2_1.jpg",
+   "homepage": null,
+   "cityId": "a31-s13",
+   "city": "수원시",
    "source": "tour"
   },
   {
@@ -888,6 +933,36 @@
    "source": "tour"
   },
   {
+   "id": "tour-2640874",
+   "title": "서울라이트 DDP 겨울",
+   "start": "20261217",
+   "end": "20261231",
+   "addr": "서울특별시 중구 을지로 281 (을지로7가)",
+   "tel": "02-2153-0000",
+   "lat": 37.5680445877,
+   "lng": 127.0108903555,
+   "image": "https://tong.visitkorea.or.kr/cms/resource/16/4185716_image2_1.png",
+   "homepage": null,
+   "cityId": "a1-s24",
+   "city": "중구",
+   "source": "tour"
+  },
+  {
+   "id": "tour-3434800",
+   "title": "온천천 빛축제",
+   "start": "20261218",
+   "end": "20270210",
+   "addr": "부산광역시 동래구 온천천로 151 (명륜동)",
+   "tel": "051-550-6642",
+   "lat": 35.2059399036,
+   "lng": 129.0790169004,
+   "image": "https://tong.visitkorea.or.kr/cms/resource/92/4185492_image2_1.jpg",
+   "homepage": null,
+   "cityId": "a6-s6",
+   "city": "동래구",
+   "source": "tour"
+  },
+  {
    "id": "tour-4178087",
    "title": "제3회 익산 크리스마스 마켓",
    "start": "20261218",
@@ -976,6 +1051,21 @@
    "cityId": "a35-s8",
    "city": "봉화군",
    "source": "std"
+  },
+  {
+   "id": "tour-4185183",
+   "title": "2026 소공인 페스타",
+   "start": "20261222",
+   "end": "20261223",
+   "addr": "서울특별시 강남구 남부순환로 3104 (대치동)",
+   "tel": "02-2231-3694",
+   "lat": 37.495678659,
+   "lng": 127.0719120293,
+   "image": "https://tong.visitkorea.or.kr/cms/resource/84/4185184_image2_1.jpg",
+   "homepage": null,
+   "cityId": "a1-s15",
+   "city": "서초구",
+   "source": "tour"
   },
   {
    "id": "tour-2802077",
@@ -1110,6 +1200,21 @@
    "homepage": null,
    "cityId": "a7-s5",
    "city": "울주군",
+   "source": "tour"
+  },
+  {
+   "id": "tour-140682",
+   "title": "서천 마량진항 해넘이 해돋이 행사",
+   "start": "20261231",
+   "end": "20270101",
+   "addr": "충청남도 서천군 서면 서인로 58",
+   "tel": "041-952-9123",
+   "lat": 36.129747659,
+   "lng": 126.5036863958,
+   "image": "https://tong.visitkorea.or.kr/cms/resource/87/4184787_image2_1.jpg",
+   "homepage": null,
+   "cityId": "a34-s8",
+   "city": "서천군",
    "source": "tour"
   },
   {
