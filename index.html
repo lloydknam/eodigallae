@@ -21,16 +21,17 @@
   --paper: #F2F4F6;
   --surface: #FFFFFF;
   --ink: #191F28;
-  --muted: #6B7684;
+  --muted: #5E6875;
   --line: #E5E8EB;
-  --celadon: #12907A;
-  --celadon-deep: #0B6E61;
+  --celadon: #0D7563;
+  --celadon-deep: #095C51;
   --celadon-ink: #FFFFFF;
   --celadon-soft: #DFF2EB;
   --cream: #FFF3DC;
-  --vermilion: #E4503A;
+  --vermilion: #C93A26;
+  --vermilion-deep: #A8301F;
   --blush: #F7A39A;
-  --ochre: #B7791F;
+  --ochre: #8A5A0E;
   --font-display: "SUIT", "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;
   --font-body: "IBM Plex Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;
   /* 글자 크기 위계(전체 통일): 대메뉴 > 소메뉴 > 소제목 > 카드 제목 > 본문/설명 > 라벨(보조링크·작은버튼) > 메타(부가정보) > 캡션(뱃지·태그) > 마이크로(가장 작은 안내문구) */
@@ -174,7 +175,7 @@ img { max-width: 100%; }
 .art img:not(.glyph) { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .art .glyph, .rthumb .rglyph { width: 34%; max-width: 110px; opacity: .9; filter: drop-shadow(0 4px 10px rgba(0,0,0,.15)); }
 .badge { display: inline-block; font-size: var(--fs-caption); font-weight: 600; letter-spacing: .02em; padding: 2px 7px; border-radius: 6px; background: var(--celadon-soft); color: var(--celadon); }
-.rank { display: inline-block; font-size: var(--fs-caption); font-weight: 600; padding: 1px 7px; border-radius: 6px; background: color-mix(in srgb, var(--vermilion) 12%, transparent); color: var(--vermilion); font-variant-numeric: tabular-nums; vertical-align: 2px; margin-left: 6px; }
+.rank { display: inline-block; font-size: var(--fs-caption); font-weight: 600; padding: 1px 7px; border-radius: 6px; background: color-mix(in srgb, var(--vermilion) 12%, transparent); color: var(--vermilion-deep); font-variant-numeric: tabular-nums; vertical-align: 2px; margin-left: 6px; }
 .rank.hot { background: color-mix(in srgb, var(--ochre) 16%, transparent); color: var(--ochre); }
 .buzz { font-size: var(--fs-caption); color: var(--ochre); font-weight: 600; font-variant-numeric: tabular-nums; }
 .badge.warn { background: color-mix(in srgb, var(--ochre) 16%, transparent); color: var(--ochre); }
@@ -234,7 +235,7 @@ img { max-width: 100%; }
 .stamp-btn.on { border-style: solid; background: var(--celadon); color: var(--celadon-ink); }
 .stamp-btn.on img { filter: none; }
 .stamp-hero { margin-top: 14px; padding: 20px; border-radius: 24px; color: #fff; display: grid; gap: 8px;
-  background: linear-gradient(160deg, #22B79A 0%, #12907A 55%, #0B6E61 100%); box-shadow: var(--shadow); }
+  background: linear-gradient(160deg, #12907A 0%, #0D7563 55%, #095C51 100%); box-shadow: var(--shadow); }
 .stamp-count { display: flex; align-items: baseline; gap: 8px; font-family: var(--font-display); font-weight: 700; }
 .stamp-count b { font-weight: 400; font-size: 64px; line-height: 1; }
 .stamp-count span { font-size: 22px; opacity: .85; }
@@ -391,9 +392,7 @@ img { max-width: 100%; }
 .live-home { width: 100%; margin-top: 10px; padding: 12px 14px; border: 0; border-radius: 18px; background: var(--surface); box-shadow: var(--shadow); display: flex; align-items: center; gap: 8px; cursor: pointer; color: var(--ink); text-align: left; }
 .live-home b { font-size: var(--fs-body); flex: 1; }
 .live-home span:last-child { color: var(--celadon); font-size: var(--fs-meta); font-weight: 700; }
-.live-dot { width: 10px; height: 10px; border-radius: 50%; background: #E4503A; box-shadow: 0 0 0 0 rgba(228,80,58,.5); flex: none; }
-@media (prefers-reduced-motion: no-preference) { .live-dot { animation: livepulse 1.8s ease-out infinite; } }
-@keyframes livepulse { 0% { box-shadow: 0 0 0 0 rgba(228,80,58,.55); } 100% { box-shadow: 0 0 0 9px rgba(228,80,58,0); } }
+.live-dot { width: 10px; height: 10px; border-radius: 50%; background: var(--vermilion); box-shadow: 0 0 0 3px color-mix(in srgb, var(--vermilion) 18%, transparent); flex: none; }
 .page-head .src { font-size: var(--fs-caption); }
 .page-head .src a { color: inherit; }
 .wk-link { margin-left: auto; color: var(--celadon); font-size: var(--fs-meta); font-weight: 700; text-decoration: none; }
@@ -480,9 +479,9 @@ img { max-width: 100%; }
 .live-row { width: 100%; display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 8px; padding: 11px 14px; border: 0; background: none; text-align: left; cursor: pointer; }
 .live-row b { font-size: var(--fs-body); font-weight: 600; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .live-row span { font-size: var(--fs-meta); color: var(--muted); white-space: nowrap; }
-.mpop .mweek { color: #E4503A; font-weight: 600; }
+.mpop .mweek { color: var(--vermilion); font-weight: 600; }
 .mpop .mlinks { display: flex; gap: 12px; margin-top: 4px; }
-.mpop a { color: #12907A; font-weight: 600; text-decoration: none; }
+.mpop a { color: var(--celadon); font-weight: 600; text-decoration: none; }
 .spot { scroll-margin-top: calc(70px + env(safe-area-inset-top, 0px)); transition: box-shadow .3s; }
 .spot.flash { box-shadow: 0 0 0 3px var(--celadon), var(--shadow); }
 .rname { font-weight: 700; font-size: var(--fs-tile-title); line-height: 1.3; overflow-wrap: anywhere; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
@@ -642,8 +641,8 @@ img { max-width: 100%; }
 .fest-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 10px; }
 .fest-tile { display: flex; flex-direction: column; text-decoration: none; color: inherit; background: var(--surface); border-radius: 12px; overflow: hidden; box-shadow: var(--shadow); }
 .fest-tile .fthumb { aspect-ratio: 1 / 1; background: var(--celadon-soft); display: grid; place-items: center; font-size: 26px; }
-.fest-tile .fthumb:not(.noimg):empty::before { content: "🎪"; opacity: .55; }
-.fest-tile .fthumb.noimg::before { content: "🎪"; opacity: .55; }
+.fest-tile .fthumb:not(.noimg):empty::before, .fest-tile .fthumb.noimg::before { content: ""; width: 34%; aspect-ratio: 1; background: var(--celadon); opacity: .45;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 20 12 4.5 21 20ZM12 4.5V20M8.8 20 12 13.8l3.2 6.2'/%3E%3C/svg%3E") center / contain no-repeat; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 20 12 4.5 21 20ZM12 4.5V20M8.8 20 12 13.8l3.2 6.2'/%3E%3C/svg%3E") center / contain no-repeat; }
 .fest-tile .fthumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .fest-tile b { font-size: var(--fs-tile-title); font-weight: 700; padding: 6px 7px 0; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; line-height: 1.32; min-height: 2.64em; }
 .fest-tile span { font-size: var(--fs-caption); color: var(--muted); padding: 3px 7px 8px; display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
@@ -668,6 +667,44 @@ img { max-width: 100%; }
 .audio-item .more { font-size: var(--fs-caption); color: var(--celadon); background: none; border: 0; padding: 4px 0 0; cursor: pointer; font-weight: 700; }
 .audio-note { font-size: var(--fs-label); color: var(--muted); margin: 12px 0; }
 .audio-foot { font-size: var(--fs-caption); color: var(--muted); margin-top: 10px; }
+
+/* ── 다듬기: 아이콘·대비·상태 ── */
+.i { width: 1.15em; height: 1.15em; flex: none; vertical-align: -.2em; }
+.weekly-head h2 > .i, .passport-block h2 > .i, .passport-card h2 > .i { color: var(--celadon); margin-right: 6px; }
+.wx-head h2 { display: flex; align-items: center; }
+.wx-head h2 > .i { color: var(--ochre); margin-right: 5px; width: 18px; height: 18px; }
+.wx-day .ic { display: grid; place-items: center; height: 28px; }
+.wx-day .ic .i { width: 21px; height: 21px; }
+.wx-day .pp { display: inline-flex; align-items: center; gap: 1px; }
+.wx-day .pp .i { width: 10px; height: 10px; stroke-width: 2.4; }
+.wx-sun { color: #B66A00; }
+.wx-cloud { color: var(--muted); }
+.wx-rain, .wx-snow { color: #2F6FA8; }
+.entry b { display: flex; align-items: center; }
+.entry b .i { color: var(--celadon); margin-right: 6px; }
+.heart { display: inline-flex; align-items: center; gap: 4px; }
+.heart .i { width: 15px; height: 15px; }
+.heart.on .i { fill: currentColor; }
+.inline-heart { display: inline-flex; align-items: center; gap: 2px; color: var(--vermilion); }
+.inline-heart .i { width: 14px; height: 14px; }
+.audio-btn, .train-btn { display: inline-flex; align-items: center; justify-content: center; gap: 5px; }
+.audio-btn .i, .train-btn .i { width: 16px; height: 16px; }
+.audio-head b, .train-head b { display: inline-flex; align-items: center; gap: 6px; }
+.audio-x .i, .train-x .i { width: 18px; height: 18px; }
+.btn-ghost .i { width: 17px; height: 17px; color: var(--celadon); }
+.toast { display: flex; align-items: center; gap: 14px; width: max-content; }
+.toast a { color: #8FE0CC; font-weight: 700; text-decoration: none; white-space: nowrap; }
+.map-wait p { margin: 0; }
+.map-retry { margin-top: 10px; }
+.art .art-label { position: absolute; left: 12px; right: 12px; bottom: 9px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; font-size: clamp(19px, 5.6vw, 27px); letter-spacing: -.02em; line-height: 1; color: rgba(255,255,255,.95); text-shadow: 0 1px 8px rgba(0,0,0,.18); }
+.section-gap { margin-top: 28px; }
+.stats-box { margin-top: 18px; }
+.empty-city { margin-top: 16px; }
+.estimate-total { list-style: none; padding-left: 46px; }
+.sketch { margin: 0; }
+.rmeta { display: block; }
+.rstat { display: block; }
+.rstat span { white-space: nowrap; }
 </style>
 </head>
 <body>
@@ -732,6 +769,32 @@ img { max-width: 100%; }
 
   // 어디냥 + 소품 (cls: flip=좌우 반전, tilt=기울기, left=소품을 왼손에)
   const mz = (prop, cls = "") => `<span class="mz ${cls}"><img src="icons/mascot-160.png" alt=""><span class="prop" aria-hidden="true">${prop}</span></span>`;
+  // 아이콘: 이모지 대신 2px 선으로 그린 SVG — 안드로이드·iOS에서 똑같이 보이게
+  const svgI = (body, cls = "") => `<svg class="i${cls ? " " + cls : ""}" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${body}</svg>`;
+  const CLOUD = '<path d="M7 18.5a4.5 4.5 0 1 1 .9-8.9A6 6 0 0 1 19 11.5a3.5 3.5 0 0 1-.5 7Z"/>';
+  const ICON = {
+    heart: svgI('<path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.2a4.3 4.3 0 0 1 7.5 2.6C19.5 15.4 12 20 12 20Z"/>'),
+    landmark: svgI('<path d="M3 20h18M5.5 20v-8.5M10 20v-8.5M14 20v-8.5M18.5 20v-8.5M3 11.5 12 5l9 6.5Z"/>'),
+    train: svgI('<rect x="5" y="3.5" width="14" height="13" rx="3.5"/><path d="M5 10.5h14M9 16.5 7 20.5M15 16.5l2 4M9 13.5h.01M15 13.5h.01"/>'),
+    map: svgI('<path d="M9 4.5 3.5 6.8v12.7L9 17.2l6 2.3 5.5-2.3V4.5L15 6.8Z"/><path d="M9 4.5v12.7M15 6.8v12.7"/>'),
+    film: svgI('<rect x="3.5" y="5" width="17" height="14" rx="2.5"/><path d="M8 5v14M16 5v14M3.5 9.7H8M3.5 14.3H8M16 9.7h4.5M16 14.3h4.5"/>'),
+    report: svgI('<path d="M4.5 5.5h15v10.5H10l-5.5 4Z"/><path d="M12 8.3v5M9.5 10.8h5"/>'),
+    tent: svgI('<path d="M3 20 12 4.5 21 20ZM12 4.5V20M8.8 20 12 13.8l3.2 6.2"/>'),
+    stage: svgI('<path d="M5 4.5h14v6.2a7 7 0 0 1-14 0Z"/><path d="M9 9h.01M15 9h.01M9.3 13.2a3.4 3.4 0 0 0 5.4 0"/>'),
+    bus: svgI('<rect x="4.5" y="4" width="15" height="13" rx="3"/><path d="M4.5 11h15M7.5 20v-3M16.5 20v-3M8.5 14h.01M15.5 14h.01"/>'),
+    pin: svgI('<path d="M12 21s7-6.1 7-11.5A7 7 0 0 0 5 9.5C5 14.9 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.4"/>'),
+    audio: svgI('<path d="M4.5 15.5v-3.2a7.5 7.5 0 0 1 15 0v3.2"/><path d="M4.5 15h3v5h-2a1 1 0 0 1-1-1ZM19.5 15h-3v5h2a1 1 0 0 0 1-1Z"/>'),
+    close: svgI('<path d="M6.5 6.5l11 11M17.5 6.5l-11 11"/>'),
+    umbrella: svgI('<path d="M3.5 12a8.5 8.5 0 0 1 17 0Z"/><path d="M12 12v6a2 2 0 0 1-4 0"/>'),
+    sun: svgI('<circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6 6 6M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4 6 18M18 6l1.4-1.4"/>'),
+    sunCloud: svgI('<path d="M10 3v1.5M4.3 5.3l1 1M2.5 11H4M15.7 5.3l-1 1"/><path d="M6.6 11.6A3.8 3.8 0 0 1 13.6 9"/><path d="M9.5 20a3.5 3.5 0 1 1 .7-6.9A5 5 0 0 1 19.6 15a2.6 2.6 0 0 1-.6 5Z"/>'),
+    cloud: svgI(CLOUD),
+    fog: svgI('<path d="M4 8.5h16M3 12.5h18M5 16.5h14"/>'),
+    rain: svgI(CLOUD + '<path d="m8.5 19-1 2M12.5 19l-1 2M16.5 19l-1 2"/>'),
+    snow: svgI(CLOUD + '<path d="M8 20h.01M12 21.5h.01M16 20h.01"/>'),
+    storm: svgI(CLOUD + '<path d="m12.5 16.5-2 3h3l-2 3"/>'),
+    chevron: svgI('<path d="m9 6 6 6-6 6"/>', "chev"),
+  };
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const enc = encodeURIComponent;
   // 반값여행(지역사랑 휴가지원) 시행 지역
@@ -775,7 +838,7 @@ img { max-width: 100%; }
   }
   function heartBtn(s) {
     const on = inPlan(s.id);
-    return `<button class="heart${on ? " on" : ""}" data-heart="${esc(s.id)}" aria-pressed="${on}" aria-label="${esc(s.name)} ${on ? "코스에서 빼기" : "코스에 담기"}">${on ? "♥ 담음" : "♡ 담기"}</button>`;
+    return `<button class="heart${on ? " on" : ""}" data-heart="${esc(s.id)}" aria-pressed="${on}" aria-label="${esc(s.name)} ${on ? "코스에서 빼기" : "코스에 담기"}">${ICON.heart}<span>${on ? "담음" : "담기"}</span></button>`;
   }
   // 동선: 모든 출발점에서 가까운 곳 순으로 이어 보고 가장 짧은 순서를 고른다
   function orderRoute(pts) {
@@ -797,7 +860,7 @@ img { max-width: 100%; }
   }
   function planHTML(items, { shared = false } = {}) {
     if (!items.length) return `<div class="empty-card"><h4>아직 담은 곳이 없어요</h4>
-      <p>도시 화면의 관광지 카드에서 <b>♡ 담기</b>를 누르면 여기에 모이고, 가까운 순서로 동선을 짜드려요.</p></div>`;
+      <p>도시 화면의 관광지 카드에서 <b class="inline-heart">${ICON.heart}담기</b>를 누르면 여기에 모이고, 가까운 순서로 동선을 짜드려요.</p></div>`;
     const byCity = new Map();
     for (const p of items) { if (!byCity.has(p.cityId)) byCity.set(p.cityId, []); byCity.get(p.cityId).push(p); }
     return [...byCity].map(([cid, ps]) => {
@@ -923,9 +986,9 @@ img { max-width: 100%; }
     ["대구", 35.8714, 128.6014, "대구"], ["경주", 35.8562, 129.2247, "경주시"], ["부산", 35.1796, 129.0756, "부산"],
     ["통영", 34.8544, 128.4331, "통영시"], ["제주", 33.4996, 126.5312, "제주시"]];
   function wxIcon(c) {
-    if (c === 0) return ["☀️", "맑음"]; if (c <= 2) return ["🌤️", "구름 조금"]; if (c === 3) return ["☁️", "흐림"];
-    if (c <= 48) return ["🌫️", "안개"]; if (c <= 57) return ["🌦️", "이슬비"]; if (c <= 67) return ["🌧️", "비"];
-    if (c <= 77) return ["❄️", "눈"]; if (c <= 82) return ["🌦️", "소나기"]; if (c <= 86) return ["🌨️", "눈"]; return ["⛈️", "뇌우"];
+    if (c === 0) return [ICON.sun, "맑음", "sun"]; if (c <= 2) return [ICON.sunCloud, "구름 조금", "sun"]; if (c === 3) return [ICON.cloud, "흐림", "cloud"];
+    if (c <= 48) return [ICON.fog, "안개", "cloud"]; if (c <= 57) return [ICON.rain, "이슬비", "rain"]; if (c <= 67) return [ICON.rain, "비", "rain"];
+    if (c <= 77) return [ICON.snow, "눈", "snow"]; if (c <= 82) return [ICON.rain, "소나기", "rain"]; if (c <= 86) return [ICON.snow, "눈", "snow"]; return [ICON.storm, "뇌우", "rain"];
   }
   async function loadWeather() {
     try { const c = JSON.parse(localStorage.getItem("wx") || "null"); if (c && Date.now() - c.at < 3600e3) return c.data; } catch { /* 없음 */ }
@@ -988,9 +1051,9 @@ img { max-width: 100%; }
         const [ic, tx] = wxIcon(d.weather_code[i]), we = dows[i] === 0 || dows[i] === 6;
         const label = i === 0 ? "오늘" : DOW[dows[i]];
         const pp = d.precipitation_probability_max?.[i];
-        return `<div class="wx-day${we ? " we" : ""}"><span class="dw">${label}</span><span class="ic" role="img" aria-label="${tx}">${ic}</span>
+        return `<div class="wx-day${we ? " we" : ""}"><span class="dw">${label}</span><span class="ic wx-${wxIcon(d.weather_code[i])[2]}" role="img" aria-label="${tx}">${ic}</span>
           <span class="tx">${tx}</span><span class="tp">${Math.round(d.temperature_2m_max[i])}° <small>${Math.round(d.temperature_2m_min[i])}°</small></span>
-          ${pp >= 30 ? `<span class="pp"><i>☔ </i>${pp}%</span>` : ""}</div>`;
+          ${pp >= 30 ? `<span class="pp">${ICON.umbrella}${pp}%</span>` : ""}</div>`;
       }).join("");
       const wk = idx.filter((i) => dows[i] === 0 || dows[i] === 6);
       const look = wk.length ? wk : idx;
@@ -1003,8 +1066,8 @@ img { max-width: 100%; }
         : hi >= 30 ? `${when} 엄청 더워요, 물 챙기라냥 🧊`
         : `${when} 날씨 최고! 떠나자냥 🐾`;
       const city = state.index.cities.find((c) => c.name === cityName && c.hasData);
-      box.innerHTML = `<div class="wx-head"><h2>☀️ 이번 주 날씨</h2><span class="wx-src">Open-Meteo</span>${city ? `<a href="#${enc(city.id)}" data-city="${esc(city.id)}">${esc(name)} 여행지 →</a>` : ""}</div>
-        <div class="wx-regions" role="group" aria-label="지역">${GEO_OK ? `<button data-wx="geo" aria-pressed="${ri < 0}">📍 ${geo ? esc(geo.name) : "내 위치"}</button>` : ""}${WX_REGIONS.map((r, i) => `<button data-wx="${i}" aria-pressed="${i === ri}">${r[0]}</button>`).join("")}</div>
+      box.innerHTML = `<div class="wx-head"><h2>${ICON.sun}이번 주 날씨</h2><span class="wx-src">Open-Meteo</span>${city ? `<a href="#${enc(city.id)}" data-city="${esc(city.id)}">${esc(name)} 여행지 →</a>` : ""}</div>
+        <div class="wx-regions" role="group" aria-label="지역">${GEO_OK ? `<button data-wx="geo" aria-pressed="${ri < 0}">${ICON.pin}${geo ? esc(geo.name) : "내 위치"}</button>` : ""}${WX_REGIONS.map((r, i) => `<button data-wx="${i}" aria-pressed="${i === ri}">${r[0]}</button>`).join("")}</div>
         ${geoMsg ? `<p class="wx-note" role="status">${esc(geoMsg)}</p>` : ""}
         <div class="wx-days${idx.length > 4 ? " many" : ""}">${days}</div>
         <div class="wx-say"><img src="icons/mascot-160.png" alt=""><span>${say}</span></div>`;
@@ -1025,7 +1088,7 @@ img { max-width: 100%; }
       const b = e.target.closest("[data-wx]"); if (!b) return;
       const x = () => box.querySelector(".wx-regions").scrollLeft;
       if (b.dataset.wx === "geo") {
-        b.disabled = true; b.textContent = "📍 찾는 중…";
+        b.disabled = true; b.textContent = "위치 찾는 중…";
         locateCity().then(useCity).catch((err) => {
           geoMsg = err && err.code === 1 ? "위치 권한이 꺼져 있어요. 기기 설정에서 허용하거나 지역을 직접 골라 주세요." : "내 위치를 확인하지 못했어요. 지역을 직접 골라 주세요.";
         }).finally(() => { const px = x(); if (ri < 0 && !geo) ri = 0; draw(); box.querySelector(".wx-regions").scrollLeft = px; });
@@ -1110,9 +1173,12 @@ img { max-width: 100%; }
     } else if (e.target.id === "report-form") { e.preventDefault(); sendReport(e.target); }
   });
 
-  function toast(msg) {
-    const t = document.createElement("div"); t.className = "toast"; t.textContent = msg;
-    document.body.appendChild(t); setTimeout(() => t.remove(), 2200);
+  function toast(msg, action) {
+    document.querySelectorAll(".toast").forEach((x) => x.remove());
+    const t = document.createElement("div"); t.className = "toast"; t.setAttribute("role", "status");
+    t.textContent = msg;
+    if (action) { const a = document.createElement("a"); a.href = action.href; a.textContent = action.label; t.appendChild(a); }
+    document.body.appendChild(t); setTimeout(() => t.remove(), action ? 3600 : 2200);
   }
 
   // 다녀온 도시(도장): 이 휴대폰에만 저장
@@ -1157,7 +1223,7 @@ img { max-width: 100%; }
   const kakaoSearch = (q) => `https://map.kakao.com/?q=${enc(q)}`;
 
   // ── 사진 대체 그림: 이름으로 색을 정해 이니셜을 얹는다 ──
-  const ART_HUES = [166, 172, 160, 178, 154, 184, 168];
+  const ART_HUES = [168, 160, 178, 196, 12, 34, 186];
   function hash(s) { let h = 0; for (const ch of String(s)) h = (h * 31 + ch.codePointAt(0)) >>> 0; return h; }
   function artBg(seed) {
     const h = ART_HUES[hash(seed) % ART_HUES.length];
@@ -1165,7 +1231,7 @@ img { max-width: 100%; }
   }
   function art(seed, label, img) {
     const pic = img ? `<img src="${esc(img)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">` : "";
-    return `<div class="art" style="${artBg(seed)}"><img class="glyph" src="icons/mascot-160.png" alt="">${pic}</div>`;
+    return `<div class="art" style="${artBg(seed)}"><img class="glyph" src="icons/mascot-160.png" alt="">${label ? `<span class="art-label" aria-hidden="true">${esc(label)}</span>` : ""}${pic}</div>`;
   }
   const playIcon = `<svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M4 2.5v11l9-5.5z"/></svg>`;
 
@@ -1209,7 +1275,7 @@ img { max-width: 100%; }
   function audioItemHtml(it, i) {
     const script = esc(it.script || "");
     return `<div class="audio-item">
-      <h4>🎧 ${esc(it.audioTitle || it.title || "오디오 가이드")}</h4>
+      <h4>${ICON.audio}${esc(it.audioTitle || it.title || "오디오 가이드")}</h4>
       ${it.title && it.title !== it.audioTitle ? `<span class="addr">${esc(it.title)}</span>` : ""}
       ${it.audioUrl ? `<audio controls preload="none" src="${esc(it.audioUrl)}"></audio>` : `<p class="audio-note">이 항목은 소리 파일이 없어요.</p>`}
       ${script ? `<p class="script" id="aScript${i}">${script}</p><button type="button" class="more" data-script="${i}">더 보기</button>` : ""}
@@ -1221,7 +1287,7 @@ img { max-width: 100%; }
     const wrap = document.createElement("div");
     wrap.className = "audio-ov"; wrap.id = "audioOv";
     wrap.innerHTML = `<div class="audio-card" role="dialog" aria-modal="true" aria-label="${esc(name)} 오디오 가이드">
-      <div class="audio-head"><b>🎧 ${esc(name)} 오디오 가이드</b><button type="button" class="audio-x" aria-label="닫기">✕</button></div>
+      <div class="audio-head"><b>${ICON.audio}${esc(name)} 오디오 가이드</b><button type="button" class="audio-x" aria-label="닫기">${ICON.close}</button></div>
       <div class="audio-body"><p class="audio-note">불러오는 중…</p></div>
       <div class="audio-foot"></div></div>`;
     document.body.appendChild(wrap);
@@ -1323,8 +1389,8 @@ img { max-width: 100%; }
         <span>${state.half.regions.filter((r) => r.active).slice(0, 6).map((r) => esc(r.name.replace(/\(.*\)/, ""))).join(" · ")} 등 →</span>
       </button>` : ""}
       <div class="entry-row">
-        <a class="entry" href="#video"><b>🎬 영상 그대로 여행</b><span>유튜브 링크 → 코스 완성</span></a>
-        <a class="entry" href="#report"><b>📮 숨은 핫플 제보</b><span>나만 아는 곳 알려주기</span></a>
+        <a class="entry" href="#video"><b>${ICON.film}영상 그대로 여행</b><span>유튜브 링크 → 코스 완성</span></a>
+        <a class="entry" href="#report"><b>${ICON.report}숨은 핫플 제보</b><span>나만 아는 곳 알려주기</span></a>
       </div>
       <section id="home-festival"></section>
       <section id="weekly" class="weekly"></section>
@@ -1339,7 +1405,7 @@ img { max-width: 100%; }
         <h1>${mz("🔍", "tilt")}핫플 지도</h1>
         <p>동그라미가 클수록 요즘 유튜브에 많이 나오는 도시예요. 빨간 숫자는 전국 화제 장소 순위예요. 한 손가락으로 끌어서 옮기고, 두 손가락이나 +버튼으로 확대해요.</p>
       </section>
-      <section class="weekly map-sec" style="margin-top:14px">
+      <section class="weekly map-sec">
         <div class="weekly-head"><span class="wk" id="map-at"></span>
           <a class="wk-link" href="#crowd" data-view="crowd">👥 서울 인파지도 →</a></div>
         <div id="hotmap" class="hotmap" role="region" aria-label="전국 핫플 지도"><p class="map-wait">지도를 불러오는 중…</p></div>
@@ -1354,7 +1420,7 @@ img { max-width: 100%; }
           <span class="crowd-map-at" id="map-at" aria-live="polite"></span>
         </div>
       </section>
-      <section class="weekly map-sec crowd-map-sec" style="margin-top:7px">
+      <section class="weekly map-sec crowd-map-sec">
         <div id="hotmap" class="hotmap crowd-map" role="region" aria-label="서울 인파지도"><p class="map-wait">지도를 불러오는 중…</p></div>
         <div class="live-legend" aria-hidden="true">${LIVE_LV.map(([k, c]) => `<span><i style="background:${c}"></i>${k}</span>`).join("")}</div>
         <section id="live-compare" class="live-compare" aria-label="지역별 실시간 인구 비교">
@@ -1405,10 +1471,10 @@ img { max-width: 100%; }
         ${plan.length ? `<div class="plan-actions"><button class="btn-ghost" data-share-plan>코스 공유하기</button>
           <button class="linkbtn" data-clear-plan>모두 비우기</button></div>` : ""}
         ${planHTML(plan)}
-        <div class="entry-row"><a class="entry" href="#video"><b>🎬 영상으로 코스 만들기</b><span>본 영상 속 장소를 한 번에</span></a>
-          <a class="entry" href="#report"><b>📮 숨은 핫플 제보</b><span>어디냥에게 알려주기</span></a></div>
+        <div class="entry-row"><a class="entry" href="#video"><b>${ICON.film}영상으로 코스 만들기</b><span>본 영상 속 장소를 한 번에</span></a>
+          <a class="entry" href="#report"><b>${ICON.report}숨은 핫플 제보</b><span>어디냥에게 알려주기</span></a></div>
       </section>
-      <div class="weekly-head" style="margin-top:28px"><h2>도장깨기</h2></div>
+      <div class="weekly-head section-gap"><h2>도장깨기</h2></div>
       <section class="stamp-hero">
         <div class="stamp-count"><b>${n}</b><span>/ ${total}곳</span></div>
         <div class="stamp-level">${esc(levelOf(n))}${nx ? `<small>${nx[0] - n}곳 더 가면 '${esc(nx[1])}'</small>` : "<small>전국을 다 다녀왔어요!</small>"}</div>
@@ -1487,7 +1553,7 @@ img { max-width: 100%; }
         <h1>${mz("📋", "flip left")}더보기</h1>
         <p>어디갈래는 요즘 사람들이 실제로 찾는 국내 여행지를 빅데이터로 골라 보여주는 앱이에요.</p>
       </section>
-      <section class="weekly" id="stats-box" style="margin-top:18px"></section>
+      <section class="weekly stats-box" id="stats-box"></section>
       <div class="about">
         <div class="about-card"><h3>업데이트 현황</h3><ul>
           <li>정리된 도시: 전국 ${total}곳 중 ${ready}곳 (매일 새벽 자동으로 늘어나요)</li>
@@ -1508,6 +1574,11 @@ img { max-width: 100%; }
 
   // ── 전국 핫플 지도 (Leaflet + OpenStreetMap/CARTO 바탕지도) ──
   let mapData = null, leafletReady = null;
+  // 지도 실패: 이유와 다시 불러오기 버튼
+  function mapFail(box, retry, msg = "지도를 불러오지 못했어요. 인터넷 연결을 확인하고 다시 불러와 주세요.") {
+    box.innerHTML = `<div class="map-wait"><p>${msg}</p><button type="button" class="btn-ghost map-retry">다시 불러오기</button></div>`;
+    box.querySelector(".map-retry").addEventListener("click", () => { box.innerHTML = `<p class="map-wait">지도를 불러오는 중…</p>`; retry(); });
+  }
   function loadLeaflet() {
     if (window.L) return Promise.resolve();
     if (leafletReady) return leafletReady;
@@ -1517,7 +1588,7 @@ img { max-width: 100%; }
       document.head.appendChild(css);
       const js = document.createElement("script");
       js.src = "https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js";
-      js.onload = ok; js.onerror = fail;
+      js.onload = ok; js.onerror = () => { leafletReady = null; css.remove(); js.remove(); fail(new Error("leaflet")); };
       document.head.appendChild(js);
     });
     return leafletReady;
@@ -1533,7 +1604,7 @@ img { max-width: 100%; }
       if (!mapData || !mapData.cities.length) { box.closest(".map-sec").hidden = true; return; }
       await loadLeaflet();
     } catch {
-      box.innerHTML = `<p class="map-wait">지도를 불러오지 못했어요. 잠시 뒤 다시 열어 주세요.</p>`;
+      mapFail(box, renderMap);
       return;
     }
     if (!document.body.contains(box)) return;
@@ -1658,7 +1729,7 @@ img { max-width: 100%; }
     const ov = document.createElement("div");
     ov.className = "train-ov"; ov.id = "trainOv";
     ov.innerHTML = `<div class="train-card" role="dialog" aria-label="${esc(st)}역 다음 열차">
-      <div class="train-head"><b>🚇 ${esc(st)}역 다음 열차</b><button type="button" class="train-x" aria-label="닫기">×</button></div>
+      <div class="train-head"><b>${ICON.train}${esc(st)}역 다음 열차</b><button type="button" class="train-x" aria-label="닫기">${ICON.close}</button></div>
       <div id="trainBody"><p class="map-wait">불러오는 중…</p></div>
     </div>`;
     ov.addEventListener("click", (e) => { if (e.target === ov) closeTrain(); });
@@ -1687,10 +1758,8 @@ img { max-width: 100%; }
       await loadLeaflet();
     } catch { liveData = liveData || null; }
     if (!document.body.contains(box)) return;
-    if (!liveData || !window.L) {
-      box.innerHTML = `<p class="map-wait">실시간 인파 자료를 준비하고 있어요. 조금만 기다려 주세요!</p>`;
-      return;
-    }
+    if (!window.L) { mapFail(box, renderLiveMap); return; }
+    if (!liveData) { mapFail(box, renderLiveMap, "실시간 인파 자료를 아직 받지 못했어요. 잠시 뒤 다시 불러와 주세요."); return; }
     const at = new Date(liveData.at), age = (Date.now() - at) / 60000;
     const kstHeaderParts = (date) => Object.fromEntries(
       new Intl.DateTimeFormat("en-GB", {
@@ -1835,7 +1904,7 @@ img { max-width: 100%; }
           <span class="demo-note">남녀 비율과 연령대 비율은 각각 전체 인구를 기준으로 산출한 값입니다.</span>
         </div>
         <span>${esc((p.time || "").slice(-5))} 기준 · ${esc(p.cat)}</span>
-        ${isStation(p.name) ? `<button type="button" class="train-btn" data-train="${esc(p.name)}">🚇 다음 열차 보기 (양방향)</button>` : ""}
+        ${isStation(p.name) ? `<button type="button" class="train-btn" data-train="${esc(p.name)}">${ICON.train}다음 열차 보기 (양방향)</button>` : ""}
         </div>`;
     };
     // 서울 전체가 한눈에 보이는 축척(11)으로 시작 — 휴대폰·PC 모두 같은 축척
@@ -2006,7 +2075,7 @@ img { max-width: 100%; }
         const thumb = e.thumb || e.image;
         const go = hasCity.has(e.cityId) ? `#${enc(e.cityId)}` : (e.kakao ? `https://place.map.kakao.com/${enc(e.kakao)}` : ytSearch(e.city, e.name));
         const ext = !hasCity.has(e.cityId);
-        const stat = cur.key === "rising" && e.ratio ? `평소의 ${e.ratio}배` : `영상 ${e.n}편 · ${fmtViews(e.views)}회`;
+        const stat = cur.key === "rising" && e.ratio ? `<span>평소의 ${e.ratio}배</span>` : `<span>영상 ${e.n}편</span> · <span>${fmtViews(e.views)}회</span>`;
         return `<li class="rank-card">
           <a class="rthumb" href="${vid ? ytWatch(vid) : ytSearch(e.city, e.name)}" target="_blank" rel="noopener" aria-label="${esc(e.name)} 영상 보기" style="${artBg(e.name)}">
             <img class="rglyph" src="icons/mascot-160.png" alt="">
@@ -2061,7 +2130,7 @@ img { max-width: 100%; }
     if (!d) {
       app.innerHTML = `
         <section class="hero"><span class="prov">${esc(meta.province)}</span><h1>${esc(meta.name)}</h1>${stampBtn(meta.id)}${halfBanner(meta.id)}</section>
-        <div class="empty-card" style="margin-top:16px">
+        <div class="empty-card empty-city">
           <img class="empty-cat" src="icons/mascot-160.png" alt="">
           <h4>어디냥이 아직 둘러보는 중인 도시예요</h4>
           <p>관광공사 데이터가 수집되면 추천 코스와 관광지가 여기에 채워져요. 그동안 영상과 지도로 먼저 둘러보세요.</p>
@@ -2105,7 +2174,7 @@ img { max-width: 100%; }
         ${tabBtn("food", "맛집", d.restaurants.length || null)}
       </div>
       <section class="panel" id="panel" role="tabpanel"></section>
-      <div class="home-more"><a class="btn-ghost" href="#report=${enc(d.id)}" style="text-decoration:none">📮 ${esc(baseCity(d.name) || d.name)} 숨은 핫플 제보하기</a></div>
+      <div class="home-more"><a class="btn-ghost" href="#report=${enc(d.id)}" style="text-decoration:none">${ICON.report}${esc(baseCity(d.name) || d.name)} 숨은 핫플 제보하기</a></div>
       <p class="credit">${esc(d.credit || "관광정보: 한국관광공사 TourAPI · 영상: YouTube")} · 이동시간은 직선거리 기반 추정치예요. 정확한 경로는 카카오맵 길찾기로 확인하세요.</p>`;
     renderPanel();
     loadPassport().then((data) => {
@@ -2138,7 +2207,7 @@ img { max-width: 100%; }
   const citytourForCity = (cityId, data) => (data.items || []).filter((t) => t.cityId === cityId);
   function citytourBlockHtml(items) {
     return `<section class="passport-block">
-      <h2>🚌 시티투어</h2>
+      <h2>${ICON.bus}시티투어</h2>
       <p class="passport-sub">지자체가 운영하는 순회 관광버스예요. 예약·운행 여부는 문의처로 확인하세요.</p>
       ${items.map((t) => `<div class="passport-route">
         <b>${esc(t.course || "시티투어")}</b>
@@ -2164,7 +2233,7 @@ img { max-width: 100%; }
   const festivalsForCity = (cityId, data) => (data.items || []).filter((f) => f.cityId === cityId);
   const fmtFDate = (s) => s && s.length === 8 ? `${s.slice(4, 6)}.${s.slice(6, 8)}` : s || "";
   function festivalDday(f) {
-    const today = new Date().toISOString().slice(0, 10).replace(/-/g, "");
+    const today = todayKey();
     if (f.start <= today && (!f.end || f.end >= today)) return `<span class="rank hot">진행 중</span>`;
     if (f.start > today) return `<span class="rank">D-${Math.ceil((new Date(f.start.replace(/(\d{4})(\d{2})(\d{2})/, "$1-$2-$3")) - new Date(today.replace(/(\d{4})(\d{2})(\d{2})/, "$1-$2-$3"))) / 864e5)}</span>`;
     return "";
@@ -2181,7 +2250,7 @@ img { max-width: 100%; }
       </${tag}>`;
     };
     return `<section class="passport-block">
-      <h2>🎪 축제·행사</h2>
+      <h2>${ICON.tent}축제·행사</h2>
       <p class="passport-sub">앞으로 ${items.length}건의 축제·행사가 있어요.</p>
       <div class="fest-grid">${show.map(tile).join("")}</div>
       <p class="passport-src">출처: 한국관광공사 TourAPI 축제공연행사정보</p>
@@ -2194,7 +2263,7 @@ img { max-width: 100%; }
     if (!box) return;
     loadFestivals().then((data) => {
       if (!box.isConnected) return;
-      const today = new Date().toISOString().slice(0, 10).replace(/-/g, "");
+      const today = todayKey();
       const items = (data.items || []).filter((f) => !f.end || f.end >= today);
       if (!items.length) { box.hidden = true; return; }
       const sorted = [...items].sort((a, b) => (a.start || "").localeCompare(b.start || ""));
@@ -2217,10 +2286,12 @@ img { max-width: 100%; }
   }
 
   // ── 축제·문화행사 통합 (축제: 한국관광공사 TourAPI · 문화행사: 한국문화정보원) ──
-  const todayKey = () => new Date().toISOString().slice(0, 10).replace(/-/g, "");
+  // 날짜 키는 휴대폰 현지(한국) 날짜 기준 YYYYMMDD — toISOString(UTC)은 새벽 9시 전에 하루 밀린다
+  const ymdKey = (d) => `${d.getFullYear()}${String(d.getMonth() + 1).padStart(2, "0")}${String(d.getDate()).padStart(2, "0")}`;
+  const todayKey = () => ymdKey(new Date());
   const numOrNull = (v) => { const n = typeof v === "number" ? v : parseFloat(v); return Number.isFinite(n) ? n : null; };
   const cleanUrl = (v) => (v && v !== "None" ? v : "");
-  const KIND = { fest: { label: "축제", emoji: "🎪", color: "#12907A" }, cul: { label: "문화행사", emoji: "🎭", color: "#7B5EA7" } };
+  const KIND = { fest: { label: "축제", emoji: ICON.tent, color: "#0D7563" }, cul: { label: "문화행사", emoji: ICON.stage, color: "#6E4F9E" } };
   const isOngoingItem = (f, today) => f.start <= today && (!f.end || f.end >= today);
 
   let cultureData = null;
@@ -2249,7 +2320,7 @@ img { max-width: 100%; }
     const c = KIND[f.kind].color;
     return L.divIcon({
       className: "fe-pin",
-      html: `<span style="display:flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;font-size:14px;background:${ongoing ? c : "#fff"};border:2px solid ${c};box-shadow:0 1px 3px rgba(0,0,0,.3)">${KIND[f.kind].emoji}</span>`,
+      html: `<span style="display:flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;font-size:14px;background:${ongoing ? c : "#fff"};border:2px solid ${c};box-shadow:0 1px 3px rgba(0,0,0,.3);color:${ongoing ? "#fff" : c}">${KIND[f.kind].emoji}</span>`,
       iconSize: [28, 28], iconAnchor: [14, 14], popupAnchor: [0, -14],
     });
   }
@@ -2260,7 +2331,7 @@ img { max-width: 100%; }
     if (!box) return;
     const pts = items.filter((f) => f.lat != null && f.lng != null);
     if (!pts.length) { const sec = box.closest(".fest-map-sec"); if (sec) sec.hidden = true; return; }
-    try { await loadLeaflet(); } catch { box.innerHTML = `<p class="map-wait">지도를 불러오지 못했어요. 잠시 뒤 다시 열어 주세요.</p>`; return; }
+    try { await loadLeaflet(); } catch { mapFail(box, () => renderFestivalMap(items, today)); return; }
     if (!document.body.contains(box)) return;
     box.innerHTML = "";
     const map = L.map(box, { zoomControl: true, scrollWheelZoom: false, attributionControl: true, minZoom: 6, maxZoom: 15, dragging: true })
@@ -2362,7 +2433,7 @@ img { max-width: 100%; }
       </${tag}>`;
     };
     return `<section class="passport-block">
-      <h2>🎭 문화행사</h2>
+      <h2>${ICON.stage}문화행사</h2>
       <p class="passport-sub">앞으로 ${items.length}건의 공연·전시가 있어요.</p>
       <div class="fest-grid">${show.map(tile).join("")}</div>
       <p class="passport-src">출처: 한국문화정보원 한눈에보는문화정보</p>
@@ -2383,11 +2454,11 @@ img { max-width: 100%; }
     .filter((r) => r.sites.length);
   function passportBlockHtml(routes) {
     return `<section class="passport-block">
-      <h2>🏛️ 국가유산 방문코스</h2>
+      <h2>${ICON.landmark}국가유산 방문코스</h2>
       <p class="passport-sub">이 도시에 있는 방문코스 거점이에요. 도장을 찍으려면 방문자 여권을 챙겨 가세요.</p>
       ${routes.map((r) => `<div class="passport-route"><b>${esc(r.name)}</b><span>${r.sites.map((s) =>
-        `${esc(s.name)} <button type="button" class="audio-btn" style="margin:0 0 0 2px;padding:3px 8px;font-size: var(--fs-caption);vertical-align:1px" data-audio-kw="${esc(s.name.split(/\s+/).slice(-1)[0])}" data-audio-name="${esc(s.name)}">🎧</button>`).join(" · ")}</span></div>`).join("")}
-      <p class="passport-src">출처: 국가유산청 방문 캠페인 (kh.or.kr) · 🎧은 한국관광공사 오디 오디오 가이드예요</p>
+        `${esc(s.name)} <button type="button" class="audio-btn" style="margin:0 0 0 2px;padding:3px 8px;font-size: var(--fs-caption);vertical-align:1px" data-audio-kw="${esc(s.name.split(/\s+/).slice(-1)[0])}" data-audio-name="${esc(s.name)}">${ICON.audio}</button>`).join(" · ")}</span></div>`).join("")}
+      <p class="passport-src">출처: 국가유산청 방문 캠페인 (kh.or.kr) · 헤드폰 버튼은 한국관광공사 오디오 가이드예요</p>
     </section>`;
   }
   async function showCoursesPage() {
@@ -2400,7 +2471,7 @@ img { max-width: 100%; }
       <span class="meta">노선 ${data.routes.length}개 · 거점 ${data.routes.reduce((n, r) => n + r.sites.length, 0)}건 (중복 포함) · 거점을 누르면 그 도시로 가요</span></section>
       ${data.routes.map((r) => `<section class="passport-card"><h2>${esc(r.name)} <em>${r.sites.length}곳</em></h2>
         <ul>${r.sites.map((s) => `<li><a href="#${encodeURIComponent(s.cityId)}">${esc(s.name)}</a><span>${esc(s.city)}
-          <button type="button" class="audio-btn" style="margin-left:6px;padding:3px 8px;font-size: var(--fs-caption)" data-audio-kw="${esc(s.name.split(/\s+/).slice(-1)[0])}" data-audio-name="${esc(s.name)}">🎧</button></span></li>`).join("")}</ul></section>`).join("")}
+          <button type="button" class="audio-btn" style="margin-left:6px;padding:3px 8px;font-size: var(--fs-caption)" data-audio-kw="${esc(s.name.split(/\s+/).slice(-1)[0])}" data-audio-name="${esc(s.name)}">${ICON.audio}</button></span></li>`).join("")}</ul></section>`).join("")}
       <p class="credit">출처: 국가유산청 방문 캠페인 (kh.or.kr) · 방문자 여권 도장은 직접 현장에서 찍어야 해요.</p>`;
   }
   // 도시별 유튜브 조회수 Top 9 (최근 6개월 영상 중 그 장소가 나온 영상들의 조회수 합) — 3x3 그리드에 맞춤
@@ -2427,7 +2498,7 @@ img { max-width: 100%; }
           <button class="rbody" data-spot="${esc(s.id)}">
             <span class="rname">${esc(s.name)}</span>
             <span class="rmeta">${s.cat ? esc(s.cat) : (s.rank ? `인기 ${s.rank}위` : "관광지")}</span>
-            <span class="rstat">조회 ${fmtViews(s.yt.views)}회 · 영상 ${s.yt.n}편</span>
+            <span class="rstat"><span>조회 ${fmtViews(s.yt.views)}회</span> · <span>영상 ${s.yt.n}편</span></span>
           </button>
         </li>`;
       }).join("")}</ol>
@@ -2522,7 +2593,7 @@ img { max-width: 100%; }
           </div></li>`;
       }
     });
-    if (total.min) html += `<li class="estimate-note" style="list-style:none;padding-left:46px">이동만 약 ${fmtMin(total.min)} · ${fmtKm(total.km)}</li>`;
+    if (total.min) html += `<li class="estimate-note estimate-total">이동만 약 ${fmtMin(total.min)} · ${fmtKm(total.km)}</li>`;
     return html;
   }
 
@@ -2548,7 +2619,7 @@ img { max-width: 100%; }
     for (let gx = 20; gx < W; gx += 20) grid.push(`<line x1="${gx}" y1="0" x2="${gx}" y2="${H}"/>`);
     for (let gy = 20; gy < H; gy += 20) grid.push(`<line x1="0" y1="${gy}" x2="${W}" y2="${gy}"/>`);
     const first = pts[0], last = pts[pts.length - 1];
-    return `<figure class="sketch" style="margin:0">
+    return `<figure class="sketch">
       <svg viewBox="0 0 ${W} ${H}" role="img" aria-label="코스 동선 스케치">
         <g stroke="var(--line)" stroke-width="1" fill="none">${grid.join("")}</g>
         <polyline points="${P.map((p) => `${p.x.toFixed(1)},${p.y.toFixed(1)}`).join(" ")}" fill="none" stroke="var(--celadon)" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
@@ -2585,7 +2656,7 @@ img { max-width: 100%; }
       ].join("");
       return `<article class="spot" id="spot-${esc(s.id)}">
         <a class="photo" href="${href}" target="_blank" rel="noopener" aria-label="${esc(s.name)} 영상 보기">
-          ${art(s.id, s.name, s.image)}
+          ${art(s.id, "", s.image)}
           <span class="play">${playIcon}${v.length ? `영상 ${s.yt ? s.yt.n : v.length}편` : "영상 찾기"}</span>
         </a>
         <div class="body">
@@ -2603,7 +2674,7 @@ img { max-width: 100%; }
             ${heartBtn(s)}
             <a href="${igTag(s.name)}" target="_blank" rel="noopener">인스타그램 #${esc(s.name.replace(/\s+/g, ""))} ↗</a>
             <a href="${kakaoPin(s)}" target="_blank" rel="noopener">${s.kakao ? "카카오맵·리뷰" : "지도"} ↗</a>
-            ${s.lat != null ? `<button type="button" class="audio-btn" data-audio-lat="${s.lat}" data-audio-lng="${s.lng}" data-audio-name="${esc(s.name)}">🎧 오디오 가이드</button>` : ""}
+            ${s.lat != null ? `<button type="button" class="audio-btn" data-audio-lat="${s.lat}" data-audio-lng="${s.lng}" data-audio-name="${esc(s.name)}">${ICON.audio}오디오 가이드</button>` : ""}
           </div>
         </div>
       </article>`;
@@ -2673,9 +2744,14 @@ img { max-width: 100%; }
     if (t.dataset.heart) {
       const d = state.city, s = d && d.spotMap.get(t.dataset.heart);
       if (!s) return;
-      if (inPlan(s.id)) plan = plan.filter((p) => p.id !== s.id);
-      else { plan.push(planItem(s, d)); toast(`'${s.name}'을(를) 내 코스에 담았어요`); }
-      savePlan(); t.outerHTML = heartBtn(s); return;
+      const adding = !inPlan(s.id);
+      if (adding) { plan.push(planItem(s, d)); toast(`'${s.name}' 담았어요`, { href: "#me", label: "내 여행 보기" }); }
+      else plan = plan.filter((p) => p.id !== s.id);
+      savePlan();
+      t.classList.toggle("on", adding); t.setAttribute("aria-pressed", adding);
+      t.setAttribute("aria-label", `${s.name} ${adding ? "코스에서 빼기" : "코스에 담기"}`);
+      t.querySelector("span").textContent = adding ? "담음" : "담기";
+      return;
     }
     if (t.dataset.unheart) { plan = plan.filter((p) => p.id !== t.dataset.unheart); savePlan(); showMePage(); return; }
     if ("sharePlan" in t.dataset) { sharePlan(); return; }
