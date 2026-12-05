@@ -10,11 +10,11 @@
 <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/sun-typeface/SUIT@2/fonts/static/woff2/SUIT.css">
 <style>
 [hidden]{display:none!important}
-:root{--paper:#F2F4F6;--surface:#fff;--ink:#191F28;--muted:#6B7684;--line:#E5E8EB;--green:#12907A;--soft:#DFF2EB;--display:"SUIT","Apple SD Gothic Neo","Malgun Gothic",sans-serif;--body:"IBM Plex Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif}
+:root{--paper:#F2F4F6;--surface:#fff;--ink:#191F28;--muted:#5E6875;--line:#E5E8EB;--green:#0D7563;--soft:#DFF2EB;--display:"SUIT","Apple SD Gothic Neo","Malgun Gothic",sans-serif;--body:"IBM Plex Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif}
 *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.55 var(--body);-webkit-font-smoothing:antialiased}
 header{height:58px;background:#fff;display:flex;align-items:center;padding:0 max(16px,calc((100% - 980px)/2));border-bottom:1px solid var(--line)}
 header a{color:var(--green);text-decoration:none;font:700 26px var(--display)}
-main{max-width:980px;margin:auto;padding:22px 14px calc(70px + env(safe-area-inset-bottom,0px) + 20px)}.kicker{font-size:11px;font-weight:700;letter-spacing:.13em;color:var(--green)}
+main{max-width:980px;margin:auto;padding:22px 14px calc(70px + env(safe-area-inset-bottom,0px) + 20px)}
 h1{font:36px/1.2 var(--display);font-weight: 700;margin:4px 0}.lead{margin:0;color:var(--muted);font-size:14px}
 .switch{display:flex;gap:8px;margin:20px 0 12px}.switch>button{border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:13px;padding:11px 17px;font:600 14px var(--body);cursor:pointer}.switch>button.active{background:var(--green);border-color:var(--green);color:white}
 .switch{flex-wrap:wrap}
@@ -42,17 +42,18 @@ h1{font:36px/1.2 var(--display);font-weight: 700;margin:4px 0}.lead{margin:0;col
 .bb-item svg{width:23px;height:23px}
 .bb-item:active{transform:scale(.93)}
 .bb-item.active{color:var(--green)}
+.switch>button{display:inline-flex;align-items:center;gap:6px}.switch .i{width:17px;height:17px}
 </style>
 </head>
 <body>
 <header><a href="./">어디갈래</a></header>
 <main>
-<div class="kicker">TRAIN & TRANSIT</div><h1>열차정보</h1>
+<h1>열차정보</h1>
 <p class="lead">전국 철도와 수도권 지하철 위를 달리는 열차를 지도에서 살펴보세요.</p>
 <div class="switch" role="tablist" aria-label="교통수단 선택">
-<button id="metroBtn" class="active" type="button" role="tab" aria-selected="true">🚇 수도권 지하철</button>
-<button id="nationalBtn" type="button" role="tab" aria-selected="false">🚄 전국 철도</button>
-<button id="favBtn" class="fav-btn" type="button" aria-expanded="false" aria-controls="favPanel">⭐ 즐겨찾는 역</button>
+<button id="metroBtn" class="active" type="button" role="tab" aria-selected="true"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3.5" width="14" height="13" rx="3.5"/><path d="M5 10.5h14M9 16.5 7 20.5M15 16.5l2 4M9 13.5h.01M15 13.5h.01"/></svg>수도권 지하철</button>
+<button id="nationalBtn" type="button" role="tab" aria-selected="false"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15.5c0-5 4-9 10-9h3.5l2.5 4v5Z"/><path d="M4 15.5h16M7 19.5h10M12 6.5v4h8"/></svg>전국 철도</button>
+<button id="favBtn" class="fav-btn" type="button" aria-expanded="false" aria-controls="favPanel"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 4 2.4 4.9 5.4.8-3.9 3.8.9 5.4L12 16.4 7.2 18.9l.9-5.4-3.9-3.8 5.4-.8Z"/></svg>즐겨찾는 역</button>
 <div class="favinline" id="favPanel" hidden role="group" aria-label="즐겨찾는 역">
   <span class="fav-list" id="favList"></span>
   <form class="fav-add" id="favForm" autocomplete="off" title="역을 누르면 도착정보가 바로 열려요. 도착정보 창의 ☆ 버튼으로도 등록할 수 있어요.">
