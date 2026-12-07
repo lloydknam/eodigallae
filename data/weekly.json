@@ -1,10 +1,33 @@
 {
- "week": "2026-W49",
- "updatedAt": "2026-12-07T07:29:00+09:00",
+ "week": "2026-W50",
+ "updatedAt": "2026-12-07T09:39:02+09:00",
  "videos": 426,
  "citiesWithData": 229,
  "lists": {
   "youtube": [
+   {
+    "name": "전북 전주 한옥마을",
+    "city": "전주시",
+    "province": "전북특별자치도",
+    "cityId": "a37-s12",
+    "spotId": "264284",
+    "kakao": null,
+    "cat": "",
+    "kind": "spot",
+    "n": 4,
+    "views": 50322,
+    "score": 29.72,
+    "thumb": "https://i.ytimg.com/vi/XwKaJUEEuAM/hqdefault.jpg",
+    "image": "https://tong.visitkorea.or.kr/cms/resource_photo/67/3516667_image2_1.jpg",
+    "video": {
+     "id": "XwKaJUEEuAM",
+     "title": "[VLOG]1박2일 전주기차여행🚊,부지런하게 먹는 겨울여행⛄️❄️, 전주한옥마을 숙소와 맛집탐방🍽️",
+     "channel": "다솜룸",
+     "views": 19955
+    },
+    "base_n": 50,
+    "change": "new"
+   },
    {
     "name": "경주 황리단길",
     "city": "경주시",
@@ -14,156 +37,41 @@
     "kakao": "1124130238",
     "cat": "",
     "kind": "spot",
-    "n": 4,
-    "views": 59629,
-    "score": 32.88,
-    "thumb": "https://i.ytimg.com/vi/nVoVE6_AX-s/hqdefault.jpg",
+    "n": 3,
+    "views": 363395,
+    "score": 26.48,
+    "thumb": "https://i.ytimg.com/vi/pS71Nk5S8Jo/hqdefault.jpg",
     "image": "https://tong.visitkorea.or.kr/cms/resource/62/3480062_image2_1.jpg",
     "video": {
-     "id": "nVoVE6_AX-s",
-     "title": "경주 1박2일 여행코스 추천 📍 족욕 있는 동남아 감성 신상숙소, 황리단길 맛집, 월정교 야경, 교촌한옥마을 보물찾기",
-     "channel": "여행윤Tripyun",
-     "views": 38918
+     "id": "pS71Nk5S8Jo",
+     "title": "경주 현지인들은 황리단길 말고 여기 갑니다!!",
+     "channel": "투밥스",
+     "views": 208661
     },
     "base_n": 60,
-    "change": "new"
+    "change": -1
    },
    {
-    "name": "강화도",
-    "city": "강화군",
-    "province": "인천",
-    "cityId": "a2-s1",
-    "spotId": "hd29b5ce9c2883f0b7e90f79071a2ca82",
-    "kakao": null,
-    "cat": "",
-    "kind": "spot",
-    "n": 3,
-    "views": 121891,
-    "score": 28.77,
-    "thumb": "https://i.ytimg.com/vi/ZrK5tLSmhm0/hqdefault.jpg",
-    "image": "",
-    "video": {
-     "id": "ZrK5tLSmhm0",
-     "title": "텐션 Never Die🔥권또또쌤과 트리플에스(tripleS) 학생들, 강화도에서 보물을 찾다?!⭐️ | 고향극장 Ep.11 강화도 수학여행 | 강화루지, 전등사, 여행꿀팁",
-     "channel": "한국관광공사TV",
-     "views": 79985
-    },
-    "base_n": 98,
-    "change": "new"
-   },
-   {
-    "name": "양평 두물머리",
-    "city": "양평군",
-    "province": "경기도",
-    "cityId": "a31-s19",
-    "spotId": "128918",
-    "kakao": null,
-    "cat": "",
-    "kind": "spot",
-    "n": 3,
-    "views": 4742,
-    "score": 24.95,
-    "thumb": "https://i.ytimg.com/vi/k6nvLLeQNi0/hqdefault.jpg",
-    "image": "https://tong.visitkorea.or.kr/cms/resource/60/4122260_image2_1.jpg",
-    "video": {
-     "id": "k6nvLLeQNi0",
-     "title": "양평 가볼만한곳 TOP10 🌿 서울 근교 당일치기 코스 추천! #양평여행 #양평가볼만한곳 #두물머리 #용문사",
-     "channel": "TOP10",
-     "views": 1737
-    },
-    "base_n": 41,
-    "change": "new"
-   },
-   {
-    "name": "세량지",
-    "city": "화순군",
-    "province": "전라남도",
-    "cityId": "a38-s24",
-    "spotId": "1915088",
-    "kakao": null,
-    "cat": "",
-    "kind": "spot",
-    "n": 7,
-    "views": 7871,
-    "score": 21.34,
-    "thumb": "https://i.ytimg.com/vi/adTUccxHqOo/hqdefault.jpg",
-    "image": "https://tong.visitkorea.or.kr/cms/resource/74/3583374_image2_1.jpg",
-    "video": {
-     "id": "adTUccxHqOo",
-     "title": "CNN 선정 50곳 중 하나는 이곳에",
-     "channel": "부런게름 BG Travel",
-     "views": 1405
-    },
-    "base_n": 7,
-    "change": "new"
-   },
-   {
-    "name": "화순고인돌유적지",
-    "city": "화순군",
-    "province": "전라남도",
-    "cityId": "a38-s24",
-    "spotId": "h68ec8f60f44e5c79564282d194da39bf",
-    "kakao": null,
-    "cat": "",
-    "kind": "spot",
-    "n": 7,
-    "views": 7871,
-    "score": 21.34,
-    "thumb": "https://i.ytimg.com/vi/adTUccxHqOo/hqdefault.jpg",
-    "image": "",
-    "video": {
-     "id": "adTUccxHqOo",
-     "title": "CNN 선정 50곳 중 하나는 이곳에",
-     "channel": "부런게름 BG Travel",
-     "views": 1405
-    },
-    "base_n": 14,
-    "change": "new"
-   },
-   {
-    "name": "세계 거석테마파크",
-    "city": "화순군",
-    "province": "전라남도",
-    "cityId": "a38-s24",
-    "spotId": "3081778",
-    "kakao": null,
-    "cat": "",
-    "kind": "spot",
-    "n": 7,
-    "views": 7871,
-    "score": 21.34,
-    "thumb": "https://i.ytimg.com/vi/adTUccxHqOo/hqdefault.jpg",
-    "image": "https://tong.visitkorea.or.kr/cms/resource/74/3081774_image2_1.jpg",
-    "video": {
-     "id": "adTUccxHqOo",
-     "title": "CNN 선정 50곳 중 하나는 이곳에",
-     "channel": "부런게름 BG Travel",
-     "views": 1405
-    },
-    "base_n": 1,
-    "change": "new"
-   },
-   {
-    "name": "온빛자연휴양림",
-    "city": "논산시",
+    "name": "태안해양치유센터",
+    "city": "태안군",
     "province": "충청남도",
-    "cityId": "a34-s3",
-    "spotId": "2752308",
-    "kakao": "767198371",
+    "cityId": "a34-s14",
+    "spotId": "4058104",
+    "kakao": "1999592713",
     "cat": "",
     "kind": "spot",
-    "n": 3,
-    "views": 67043,
-    "score": 19.52,
-    "thumb": "https://i.ytimg.com/vi/YWF0PehAfLQ/hqdefault.jpg",
-    "image": "https://tong.visitkorea.or.kr/cms/resource/89/4110589_image2_1.jpg",
+    "n": 2,
+    "views": 172986,
+    "score": 19.68,
+    "thumb": "https://i.ytimg.com/vi/vFSvMacKcpE/hqdefault.jpg",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/79/4094579_image2_1.jpg",
     "video": {
-     "id": "YWF0PehAfLQ",
-     "title": "[노아시스] 외국인들 기절하는 현실판 동화마을 #한국여행",
-     "channel": "노아시스 (Knoasis)",
-     "views": 57937
+     "id": "vFSvMacKcpE",
+     "title": "국내 온천 여행보다 좋은 1박 하며 밥 3번 먹는 태안 해양치유센터",
+     "channel": "파파트래블(PAPATRAVEL)",
+     "views": 109469
     },
-    "base_n": 16,
+    "base_n": 11,
     "change": "new"
    },
    {
@@ -175,41 +83,133 @@
     "kakao": null,
     "cat": "",
     "kind": "spot",
-    "n": 3,
-    "views": 7181,
-    "score": 17.02,
-    "thumb": "https://i.ytimg.com/vi/dXJJ5-CDAkE/hqdefault.jpg",
+    "n": 2,
+    "views": 232063,
+    "score": 16.17,
+    "thumb": "https://i.ytimg.com/vi/pS71Nk5S8Jo/hqdefault.jpg",
     "image": "https://tong.visitkorea.or.kr/cms/resource_photo/88/3020488_image2_1.JPG",
     "video": {
-     "id": "dXJJ5-CDAkE",
-     "title": "일본보다 좋은 꼭 가봐야 하는 국내 여행지 TOP7 (이루연 아나운서)",
-     "channel": "이루연 On Air",
-     "views": 4457
+     "id": "pS71Nk5S8Jo",
+     "title": "경주 현지인들은 황리단길 말고 여기 갑니다!!",
+     "channel": "투밥스",
+     "views": 208661
     },
     "base_n": 22,
-    "change": "new"
+    "change": 4
    },
    {
-    "name": "안목해변",
-    "city": "강릉시",
-    "province": "강원특별자치도",
-    "cityId": "a32-s1",
-    "spotId": "127722",
+    "name": "다랭이마을",
+    "city": "남해군",
+    "province": "경상남도",
+    "cityId": "a36-s5",
+    "spotId": "127778",
     "kakao": null,
     "cat": "",
     "kind": "spot",
     "n": 3,
-    "views": 28291,
-    "score": 14.81,
-    "thumb": "https://i.ytimg.com/vi/4rkyLeWWdLg/hqdefault.jpg",
-    "image": "https://tong.visitkorea.or.kr/cms/resource/39/4145139_image2_1.jpg",
+    "views": 54583,
+    "score": 15.64,
+    "thumb": "https://i.ytimg.com/vi/HsTiBvHC0rU/hqdefault.jpg",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/88/3302988_image2_1.jpg",
     "video": {
-     "id": "4rkyLeWWdLg",
-     "title": "겨울에 가야 진짜 예쁜 국내 감성 여행지 TOP 7. 인생 사진 찍기 좋은 겨울 여행 명소 추천",
-     "channel": "아름다운인생",
-     "views": 18301
+     "id": "HsTiBvHC0rU",
+     "title": "일행 눈치 안 보고 내 걸음대로 쉬어 가는 혼자 떠나기 좋은 국내 여행지 11곳 #국내여행추천 #혼자여행 #힐링여행",
+     "channel": "오늘의 기준",
+     "views": 39335
     },
-    "base_n": 10,
+    "base_n": 32,
+    "change": "new"
+   },
+   {
+    "name": "경암동 철길마을",
+    "city": "군산시",
+    "province": "전북특별자치도",
+    "cityId": "a37-s2",
+    "spotId": "2605528",
+    "kakao": null,
+    "cat": "",
+    "kind": "spot",
+    "n": 3,
+    "views": 33928,
+    "score": 15.5,
+    "thumb": "https://i.ytimg.com/vi/vm9M0UsqTIQ/hqdefault.jpg",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/50/3080250_image2_1.JPG",
+    "video": {
+     "id": "vm9M0UsqTIQ",
+     "title": "📸 군산 당일치기(with 맘) | 연탄불에 쥐포랑 막창 구워먹기🥮 | 순짬뽕을 아시나요 | 자만추 가게 다 성공! | 이성당, 보리당, 초원사진관, 군산과자조합",
+     "channel": "두조람 DuJoram",
+     "views": 20730
+    },
+    "base_n": 18,
+    "change": "new"
+   },
+   {
+    "name": "초원사진관",
+    "city": "군산시",
+    "province": "전북특별자치도",
+    "cityId": "a37-s2",
+    "spotId": "2605927",
+    "kakao": null,
+    "cat": "",
+    "kind": "spot",
+    "n": 2,
+    "views": 68525,
+    "score": 15.31,
+    "thumb": "https://i.ytimg.com/vi/kbGIMFKZums/hqdefault.jpg",
+    "image": "https://tong.visitkorea.or.kr/cms/resource_photo/57/3052357_image2_1.jpg",
+    "video": {
+     "id": "kbGIMFKZums",
+     "title": "군산에서 보내는 완벽한 하루! 🏞️",
+     "channel": "NH농협생명",
+     "views": 47795
+    },
+    "base_n": 30,
+    "change": "new"
+   },
+   {
+    "name": "익산 미륵사지",
+    "city": "익산시",
+    "province": "전북특별자치도",
+    "cityId": "a37-s9",
+    "spotId": "127977",
+    "kakao": null,
+    "cat": "",
+    "kind": "spot",
+    "n": 2,
+    "views": 44691,
+    "score": 14.91,
+    "thumb": "https://i.ytimg.com/vi/Lev8NZKA4Os/hqdefault.jpg",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/07/4070307_image2_1.jpg",
+    "video": {
+     "id": "Lev8NZKA4Os",
+     "title": "먹다 끝난 1박2일 익산 여행🍜 인생 콩나물국밥 별미집, 대일분식, 태백칼국수, 어스언더파크, 카페이리, 미륵사지, 블루본즈, 차와 (익산엔 정말 특이한 카페가 많다)",
+     "channel": "Darby 다비",
+     "views": 38449
+    },
+    "base_n": 32,
+    "change": "new"
+   },
+   {
+    "name": "송지호바다하늘길",
+    "city": "고성군",
+    "province": "강원특별자치도",
+    "cityId": "a32-s2",
+    "spotId": "hede0112e3b7cbc59c91c7bb04822617f",
+    "kakao": null,
+    "cat": "",
+    "kind": "spot",
+    "n": 2,
+    "views": 33658,
+    "score": 12.68,
+    "thumb": "https://i.ytimg.com/vi/twU1vMlFQjg/hqdefault.jpg",
+    "image": "",
+    "video": {
+     "id": "twU1vMlFQjg",
+     "title": "고성 맛있성  #고성여행 #여행브이로그",
+     "channel": "들숨날숨신숨",
+     "views": 31836
+    },
+    "base_n": 18,
     "change": "new"
    }
   ],
@@ -233,7 +233,8 @@
      "title": "📍군산 당일치기 여행",
      "channel": "니즈남",
      "views": 469809
-    }
+    },
+    "change": 0
    },
    {
     "name": "아차가",
@@ -254,7 +255,8 @@
      "title": "찜닭 말고 쪼림닭❗️매운식혜❗️ 두번가도 먹을거, 볼게 넘치는 1박2일 안동여행😋",
      "channel": "소풍족",
      "views": 120623
-    }
+    },
+    "change": 2
    },
    {
     "name": "카페산",
@@ -275,7 +277,8 @@
      "title": "단양 1박2일 여행, 맛집부터 명소까지 알차게 놀고 먹는 코스",
      "channel": "여행가보고서",
      "views": 26934
-    }
+    },
+    "change": -1
    },
    {
     "name": "커피창고로",
@@ -296,7 +299,8 @@
      "title": "목포여행 가시면 이것만 보고가세요 ! 😏",
      "channel": "슈가토끼",
      "views": 243400
-    }
+    },
+    "change": -1
    },
    {
     "name": "이치니산도",
@@ -317,7 +321,8 @@
      "title": "경주여행 가기전 봐야할 황리단길 맛집 BEST 5",
      "channel": "맛집한끼",
      "views": 72511
-    }
+    },
+    "change": 0
    },
    {
     "name": "무우루",
@@ -338,7 +343,8 @@
      "title": "​지쳐있던 나를 완벽하게 힐링시켜준 나혼자 구례 여행 🌳 소목집•소식다료 차실•무우루•텐텐치킨•드르륵•오목눈이풀숲•평화식당•사성암•천은사",
      "channel": "쟐쟐 ZALZAL",
      "views": 103855
-    }
+    },
+    "change": 0
    },
    {
     "name": "온다인",
@@ -359,7 +365,8 @@
      "title": "광주 근교 장성 뷰좋은 초대형 베이커리카페  온다인",
      "channel": "깜슈슈",
      "views": 2294
-    }
+    },
+    "change": 0
    },
    {
     "name": "월향재",
@@ -380,7 +387,8 @@
      "title": "[VLOG] 사랑의 도시 남원여행₊˚⊹♡ㅣ1박2일 완벽코스ㅣ명문제과 웨이팅🍞 | (오징어볶음•그랑깨•경방루•현지인 맛집•월향재•빈타이•소품샵 )ㅣ서도역ㅣ광한루원ㅣ이대로만 가세요⭐️",
      "channel": "조아데이_JOA",
      "views": 2800
-    }
+    },
+    "change": 0
    },
    {
     "name": "무가보",
@@ -401,7 +409,8 @@
      "title": "나혼자 2박3일 목포여행🐙 현지 맛집만 섭렵하고 다닌 뚜벅이여행・맛집,카페,숙소추천",
      "channel": "현주zip",
      "views": 40993
-    }
+    },
+    "change": 0
    }
   ],
   "steady": [
@@ -424,7 +433,8 @@
      "title": "60년 넘게 강화도 다닌 82세 선우용여의 찐 단골 코스 최초공개 (게맛집,스파)",
      "channel": "순풍 선우용여",
      "views": 1247621
-    }
+    },
+    "change": 0
    },
    {
     "name": "경주 황리단길",
@@ -445,7 +455,8 @@
      "title": "[4K]외국인 관광객이 몰리는 요즘 경주|외국인들은 경주에서 뭘 할까? 불국사•대릉원•황리단길•동궁과 월지 |Gyeongju, Korea's Ancient Capital",
      "channel": "더시티tv",
      "views": 506794
-    }
+    },
+    "change": 0
    },
    {
     "name": "순천만국가정원",
@@ -466,7 +477,8 @@
      "title": "멤버랑 둘이서 여행? 쉽지 않아 | 카세로그 Ep.1",
      "channel": "EXO",
      "views": 252639
-    }
+    },
+    "change": 0
    },
    {
     "name": "전북 전주 한옥마을",
@@ -487,7 +499,8 @@
      "title": "완벽한 전주👏🏻 커피도시임☕️ 체코전 반응, 전주맛집, 물갈비, 콩나물국밥, 전주카페, 육일식당, 한옥마을",
      "channel": "yoovlog",
      "views": 419126
-    }
+    },
+    "change": 0
    },
    {
     "name": "영월 청령포",
@@ -508,7 +521,8 @@
      "title": "🔥요즘 핫한 영월 여행🔥 관광객은 모르는 현지인 맛집 풀코스 풍자가 직접 완주했습니다. | 또간집 EP.105",
      "channel": "스튜디오 수제",
      "views": 1256275
-    }
+    },
+    "change": 0
    },
    {
     "name": "공주 공산성",
@@ -529,7 +543,8 @@
      "title": "한 번도 궁금하지 않았는데 상상과 다른 공주",
      "channel": "로드50 Road50",
      "views": 325008
-    }
+    },
+    "change": 0
    },
    {
     "name": "광명동굴",
@@ -550,7 +565,8 @@
      "title": "경기도 광명 산자락에서 무심코 지나치는 이 동굴 입구, 광명동굴",
      "channel": "센이의 도토리창고",
      "views": 466647
-    }
+    },
+    "change": 0
    },
    {
     "name": "양평 두물머리",
@@ -571,7 +587,8 @@
      "title": "이번 가을 양평에 꼭 와야 하는 이유!",
      "channel": "햄튜브",
      "views": 40023
-    }
+    },
+    "change": 0
    },
    {
     "name": "수원 화성",
@@ -592,176 +609,81 @@
      "title": "요즘 핫플 수원화성 vs 다른 성곽: 무엇이 이 요새를 최강으로 만들었나?",
      "channel": "3D 역사 이렇게 쉬울수가",
      "views": 237080
-    }
+    },
+    "change": 0
    }
   ],
   "rising": [
    {
-    "name": "세계 거석테마파크",
-    "city": "화순군",
-    "province": "전라남도",
-    "cityId": "a38-s24",
-    "spotId": "3081778",
+    "name": "심학산 둘레길",
+    "city": "파주시",
+    "province": "경기도",
+    "cityId": "a31-s27",
+    "spotId": "2777952",
     "kakao": null,
     "cat": "",
     "kind": "spot",
-    "n": 7,
-    "views": 7871,
-    "score": 21.34,
-    "thumb": "https://i.ytimg.com/vi/adTUccxHqOo/hqdefault.jpg",
-    "image": "https://tong.visitkorea.or.kr/cms/resource/74/3081774_image2_1.jpg",
-    "video": {
-     "id": "adTUccxHqOo",
-     "title": "CNN 선정 50곳 중 하나는 이곳에",
-     "channel": "부런게름 BG Travel",
-     "views": 1405
-    },
-    "base_n": 1,
-    "ratio": 13.0,
-    "change": "new"
-   },
-   {
-    "name": "세량지",
-    "city": "화순군",
-    "province": "전라남도",
-    "cityId": "a38-s24",
-    "spotId": "1915088",
-    "kakao": null,
-    "cat": "",
-    "kind": "spot",
-    "n": 7,
-    "views": 7871,
-    "score": 21.34,
-    "thumb": "https://i.ytimg.com/vi/adTUccxHqOo/hqdefault.jpg",
-    "image": "https://tong.visitkorea.or.kr/cms/resource/74/3583374_image2_1.jpg",
-    "video": {
-     "id": "adTUccxHqOo",
-     "title": "CNN 선정 50곳 중 하나는 이곳에",
-     "channel": "부런게름 BG Travel",
-     "views": 1405
-    },
-    "base_n": 7,
-    "ratio": 9.1,
-    "change": "new"
-   },
-   {
-    "name": "화순고인돌유적지",
-    "city": "화순군",
-    "province": "전라남도",
-    "cityId": "a38-s24",
-    "spotId": "h68ec8f60f44e5c79564282d194da39bf",
-    "kakao": null,
-    "cat": "",
-    "kind": "spot",
-    "n": 7,
-    "views": 7871,
-    "score": 21.34,
-    "thumb": "https://i.ytimg.com/vi/adTUccxHqOo/hqdefault.jpg",
-    "image": "",
-    "video": {
-     "id": "adTUccxHqOo",
-     "title": "CNN 선정 50곳 중 하나는 이곳에",
-     "channel": "부런게름 BG Travel",
-     "views": 1405
-    },
-    "base_n": 14,
-    "ratio": 6.7,
-    "change": "new"
-   },
-   {
-    "name": "동백섬",
-    "city": "해운대구",
-    "province": "부산",
-    "cityId": "a6-s16",
-    "spotId": "k8257954",
-    "kakao": "8257954",
-    "cat": "관광명소",
-    "kind": "kakao",
     "n": 2,
-    "views": 2983221,
-    "score": 12.48,
-    "thumb": "https://i.ytimg.com/vi/avsm8qHKYKE/hqdefault.jpg",
+    "views": 2647,
+    "score": 12.5,
+    "thumb": "https://i.ytimg.com/vi/hHmHz9La2i0/hqdefault.jpg",
     "image": "",
     "video": {
-     "id": "avsm8qHKYKE",
-     "title": "누워서 전국일주하는 2박 399만원 기차여행은 어떨까?",
-     "channel": "더들리",
-     "views": 2959102
+     "id": "hHmHz9La2i0",
+     "title": "#shorts #심학산 둘레길에서 만난 고양이 힐링 #일상#파주여행#경기도여행#심학산#심학산둘레길#고양이#길고양이#브이로그#힐링#선화공주채널#가볼만한곳",
+     "channel": "선화공주 채널",
+     "views": 1357
     },
     "base_n": 0,
     "ratio": 4.0,
     "change": "new"
    },
    {
-    "name": "분천역산타마을",
-    "city": "봉화군",
-    "province": "경상북도",
-    "cityId": "a35-s8",
-    "spotId": "h228e0a5b949ddd6ff2de7b566813d661",
+    "name": "김녕해수욕장",
+    "city": "제주시",
+    "province": "제주특별자치도",
+    "cityId": "a39-s4",
+    "spotId": "129400",
     "kakao": null,
     "cat": "",
     "kind": "spot",
     "n": 2,
-    "views": 406795,
-    "score": 11.46,
-    "thumb": "https://i.ytimg.com/vi/Q3HUhzsMA0I/hqdefault.jpg",
-    "image": "",
+    "views": 2955,
+    "score": 6.33,
+    "thumb": "https://i.ytimg.com/vi/saNq56HLdRo/hqdefault.jpg",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/80/4107980_image2_1.JPG",
     "video": {
-     "id": "Q3HUhzsMA0I",
-     "title": "[노아시스] 스위스보다 더 예쁜 한국 기차 여행",
-     "channel": "노아시스 (Knoasis)",
-     "views": 382676
-    },
-    "base_n": 1,
-    "ratio": 3.7,
-    "change": "new"
-   },
-   {
-    "name": "영흥수목원",
-    "city": "수원시",
-    "province": "경기도",
-    "cityId": "a31-s13",
-    "spotId": "2998800",
-    "kakao": null,
-    "cat": "",
-    "kind": "spot",
-    "n": 2,
-    "views": 19331,
-    "score": 8.67,
-    "thumb": "https://i.ytimg.com/vi/tno8_PUByZY/hqdefault.jpg",
-    "image": "https://tong.visitkorea.or.kr/cms/resource/47/4093547_image2_1.jpg",
-    "video": {
-     "id": "tno8_PUByZY",
-     "title": "겨울 당일치기 여행 BEST 6 | 밖은 영하인데 유리문 안은 봄, 백 년 넘은 궁궐 온실부터 사막여우 사는 기차역 앞 온실까지",
-     "channel": "꽃길여행TV",
-     "views": 17348
+     "id": "saNq56HLdRo",
+     "title": "제주도 15년 단골 맛집! 매번 가는 제주 맛집!",
+     "channel": "쟁뱅준 JangBang",
+     "views": 1755
     },
     "base_n": 2,
     "ratio": 3.5,
     "change": "new"
    },
    {
-    "name": "안목해변",
-    "city": "강릉시",
-    "province": "강원특별자치도",
-    "cityId": "a32-s1",
-    "spotId": "127722",
+    "name": "약천사",
+    "city": "파주시",
+    "province": "경기도",
+    "cityId": "a31-s27",
+    "spotId": "h8695b2de3cc23c156b366608d9b89885",
     "kakao": null,
     "cat": "",
     "kind": "spot",
-    "n": 3,
-    "views": 28291,
-    "score": 14.81,
-    "thumb": "https://i.ytimg.com/vi/4rkyLeWWdLg/hqdefault.jpg",
-    "image": "https://tong.visitkorea.or.kr/cms/resource/39/4145139_image2_1.jpg",
+    "n": 2,
+    "views": 2607,
+    "score": 12.47,
+    "thumb": "https://i.ytimg.com/vi/YJbr2jHfRtA/hqdefault.jpg",
+    "image": "",
     "video": {
-     "id": "4rkyLeWWdLg",
-     "title": "겨울에 가야 진짜 예쁜 국내 감성 여행지 TOP 7. 인생 사진 찍기 좋은 겨울 여행 명소 추천",
-     "channel": "아름다운인생",
-     "views": 18301
+     "id": "YJbr2jHfRtA",
+     "title": "#shorts #일상#심학산#소원명당#약천사#경기도여행#파주여행#국내여행#주말여행#약천사#소원명당#가볼만한곳#선화공주채널#브이로그#사찰여행 #여행 #유튜버",
+     "channel": "선화공주 채널",
+     "views": 1317
     },
-    "base_n": 10,
-    "ratio": 3.4,
+    "base_n": 4,
+    "ratio": 3.1,
     "change": "new"
    },
    {
@@ -774,234 +696,139 @@
     "cat": "",
     "kind": "spot",
     "n": 2,
-    "views": 15419,
-    "score": 8.44,
-    "thumb": "https://i.ytimg.com/vi/TuVeTddIsOc/hqdefault.jpg",
+    "views": 607497,
+    "score": 11.29,
+    "thumb": "https://i.ytimg.com/vi/C4oAPNr7ub0/hqdefault.jpg",
     "image": "https://tong.visitkorea.or.kr/cms/resource/56/4066656_image2_1.jpg",
     "video": {
-     "id": "TuVeTddIsOc",
-     "title": "\"다시는 안 갑니다\" 한국 손님 떠나고 텅 빈 바가지 관광지 몰락 TOP 7 (울릉도는 21% 줄었습니다)",
-     "channel": "숨은설계",
-     "views": 13843
+     "id": "C4oAPNr7ub0",
+     "title": "\"영수증 보고 또 옵니다\" 바가지 싹 없애고 손님 미어터지는 국내 여행지 TOP 7",
+     "channel": "경제상담소",
+     "views": 596534
     },
     "base_n": 4,
     "ratio": 3.1,
-    "change": "new"
+    "change": 4
    },
    {
-    "name": "여수예술랜드",
-    "city": "여수시",
-    "province": "전라남도",
-    "cityId": "a38-s13",
-    "spotId": "2638438",
-    "kakao": "160059283",
+    "name": "곽지해수욕장",
+    "city": "제주시",
+    "province": "제주특별자치도",
+    "cityId": "a39-s4",
+    "spotId": "127870",
+    "kakao": null,
     "cat": "",
     "kind": "spot",
     "n": 2,
-    "views": 32518,
-    "score": 9.55,
-    "thumb": "https://i.ytimg.com/vi/L0sZSkHej8c/hqdefault.jpg",
-    "image": "",
+    "views": 2955,
+    "score": 6.33,
+    "thumb": "https://i.ytimg.com/vi/saNq56HLdRo/hqdefault.jpg",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/30/3053130_image2_1.jpg",
     "video": {
-     "id": "L0sZSkHej8c",
-     "title": "12월 꼭 가봐야할 겨울여행지, 12월 가볼만한곳, 국내여행지추천, 겨울여행지 추천, 눈꽃산행,",
-     "channel": "여행나라",
-     "views": 24119
+     "id": "saNq56HLdRo",
+     "title": "제주도 15년 단골 맛집! 매번 가는 제주 맛집!",
+     "channel": "쟁뱅준 JangBang",
+     "views": 1755
     },
     "base_n": 4,
     "ratio": 3.1,
     "change": "new"
-   }
-  ],
-  "halfprice": [
+   },
    {
-    "name": "안동 하회마을",
-    "city": "안동시",
-    "province": "경상북도",
-    "cityId": "a35-s11",
-    "spotId": "894027",
+    "name": "아침고요수목원",
+    "city": "가평군",
+    "province": "경기도",
+    "cityId": "a31-s1",
+    "spotId": "126668",
+    "kakao": "17560326",
+    "cat": "",
+    "kind": "spot",
+    "n": 2,
+    "views": 2368,
+    "score": 7.08,
+    "thumb": "https://i.ytimg.com/vi/vkHo2ITpsS4/hqdefault.jpg",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/38/4079238_image2_1.jpg",
+    "video": {
+     "id": "vkHo2ITpsS4",
+     "title": "놓치면 아쉬운 경기도 겨울 축제 #겨울여행 #경기도가볼만한곳 #주말나들이",
+     "channel": "모엘",
+     "views": 1222
+    },
+    "base_n": 6,
+    "ratio": 2.7,
+    "change": "new"
+   },
+   {
+    "name": "수주팔봉",
+    "city": "충주시",
+    "province": "충청북도",
+    "cityId": "a33-s11",
+    "spotId": "129465",
     "kakao": null,
     "cat": "",
     "kind": "spot",
-    "n": 38,
-    "views": 874373,
-    "score": 1119.8,
-    "thumb": "https://i.ytimg.com/vi/GSUBt1MylGc/hqdefault.jpg",
-    "image": "https://tong.visitkorea.or.kr/cms/resource_photo/75/3415175_image2_1.jpg",
+    "n": 2,
+    "views": 1405,
+    "score": 8.27,
+    "thumb": "https://i.ytimg.com/vi/iO9leud6ORA/hqdefault.jpg",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/93/4125993_image2_1.jpg",
     "video": {
-     "id": "GSUBt1MylGc",
-     "title": "부모님 모시고 안동여행, 탈춤도 보고 간고등어 뜯고~[2026 안동탈춤페스티벌]",
-     "channel": "흥삶이네 Heungsam's Life",
-     "views": 184300
-    }
+     "id": "iO9leud6ORA",
+     "title": "충주 가볼만한곳 TOP10",
+     "channel": "TOP10",
+     "views": 1306
+    },
+    "base_n": 6,
+    "ratio": 2.7,
+    "change": "new"
    },
    {
-    "name": "월영교",
-    "city": "안동시",
-    "province": "경상북도",
-    "cityId": "a35-s11",
-    "spotId": "988449",
+    "name": "허브아일랜드",
+    "city": "포천시",
+    "province": "경기도",
+    "cityId": "a31-s29",
+    "spotId": "127695",
     "kakao": null,
     "cat": "",
     "kind": "spot",
-    "n": 39,
-    "views": 503149,
-    "score": 1061.62,
-    "thumb": "https://i.ytimg.com/vi/UKgGdRj34Ro/hqdefault.jpg",
-    "image": "https://tong.visitkorea.or.kr/cms/resource_photo/85/4062785_image2_1.jpg",
+    "n": 2,
+    "views": 2513,
+    "score": 7.14,
+    "thumb": "https://i.ytimg.com/vi/4FctojQgers/hqdefault.jpg",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/47/3575647_image2_1.jpg",
     "video": {
-     "id": "UKgGdRj34Ro",
-     "title": "찜닭 말고 쪼림닭❗️매운식혜❗️ 두번가도 먹을거, 볼게 넘치는 1박2일 안동여행😋",
-     "channel": "소풍족",
-     "views": 120623
-    }
+     "id": "4FctojQgers",
+     "title": "포천겨울여행",
+     "channel": "포천마케터 최은경",
+     "views": 1291
+    },
+    "base_n": 7,
+    "ratio": 2.6,
+    "change": "new"
    },
    {
-    "name": "감악산(거창)",
-    "city": "거창군",
-    "province": "경상남도",
-    "cityId": "a36-s2",
-    "spotId": "1576464",
-    "kakao": null,
-    "cat": "",
-    "kind": "spot",
-    "n": 35,
-    "views": 767048,
-    "score": 914.87,
-    "thumb": "https://i.ytimg.com/vi/PyDsJxjTJ5s/hqdefault.jpg",
-    "image": "https://tong.visitkorea.or.kr/cms/resource/93/4007893_image2_1.jpg",
-    "video": {
-     "id": "PyDsJxjTJ5s",
-     "title": "★특별한 가을과 함께 하는 2026 거창방문의 해★",
-     "channel": "거창군",
-     "views": 212635
-    }
-   },
-   {
-    "name": "밀양 영남루",
-    "city": "밀양시",
-    "province": "경상남도",
-    "cityId": "a36-s7",
-    "spotId": "126206",
-    "kakao": null,
-    "cat": "",
-    "kind": "spot",
-    "n": 34,
-    "views": 546941,
-    "score": 857.89,
-    "thumb": "https://i.ytimg.com/vi/BZ8dFlPWMoY/hqdefault.jpg",
-    "image": "https://tong.visitkorea.or.kr/cms/resource/77/4069277_image2_1.jpg",
-    "video": {
-     "id": "BZ8dFlPWMoY",
-     "title": "6시간 걸려 도착한 동화같은 숙소🏠🌿세 아이와 밀양 여행 💜",
-     "channel": "이현이도이서맘",
-     "views": 96596
-    }
-   },
-   {
-    "name": "불갑사(영광)",
-    "city": "영광군",
+    "name": "향일암(여수)",
+    "city": "여수시",
     "province": "전라남도",
-    "cityId": "a38-s16",
-    "spotId": "126349",
+    "cityId": "a38-s13",
+    "spotId": "127715",
     "kakao": null,
     "cat": "",
     "kind": "spot",
-    "n": 21,
-    "views": 35703,
-    "score": 432.35,
-    "thumb": "https://i.ytimg.com/vi/53iTW4RBv0E/hqdefault.jpg",
-    "image": "https://tong.visitkorea.or.kr/cms/resource/34/4057234_image2_1.jpg",
+    "n": 2,
+    "views": 10632,
+    "score": 8.48,
+    "thumb": "https://i.ytimg.com/vi/VqssV7T7hKc/hqdefault.jpg",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/91/4077491_image2_1.JPG",
     "video": {
-     "id": "53iTW4RBv0E",
-     "title": "불갑산상사화축제 전남 영광 가볼만한곳 불갑사 전국노래자랑 가수 라인업 일정",
-     "channel": "All Trip 호미숙 여행작가",
-     "views": 6873
-    }
-   },
-   {
-    "name": "수선사",
-    "city": "산청군",
-    "province": "경상남도",
-    "cityId": "a36-s9",
-    "spotId": "2661541",
-    "kakao": "1882623780",
-    "cat": "",
-    "kind": "spot",
-    "n": 21,
-    "views": 66911,
-    "score": 381.4,
-    "thumb": "https://i.ytimg.com/vi/vMHAClEKpXM/hqdefault.jpg",
-    "image": "https://tong.visitkorea.or.kr/cms/resource/41/3491141_image2_1.jpg",
-    "video": {
-     "id": "vMHAClEKpXM",
-     "title": "지금 당장 가봐야 할 가장 아름다운 사찰 /8월 국내여행지 추천 /사찰여행 /국내여행 추천 /산청여행 /경남여행 #8월국내여행지추천 #국내여행 #아름다운사찰",
-     "channel": "Jay쌤여행TV",
-     "views": 15136
-    }
-   },
-   {
-    "name": "거창 별바람언덕",
-    "city": "거창군",
-    "province": "경상남도",
-    "cityId": "a36-s2",
-    "spotId": "2796956",
-    "kakao": null,
-    "cat": "",
-    "kind": "spot",
-    "n": 21,
-    "views": 436702,
-    "score": 354.72,
-    "thumb": "https://i.ytimg.com/vi/PyDsJxjTJ5s/hqdefault.jpg",
-    "image": "https://tong.visitkorea.or.kr/cms/resource/69/4007869_image2_1.jpg",
-    "video": {
-     "id": "PyDsJxjTJ5s",
-     "title": "★특별한 가을과 함께 하는 2026 거창방문의 해★",
-     "channel": "거창군",
-     "views": 212635
-    }
-   },
-   {
-    "name": "거창창포원",
-    "city": "거창군",
-    "province": "경상남도",
-    "cityId": "a36-s2",
-    "spotId": "2755874",
-    "kakao": "2023584048",
-    "cat": "",
-    "kind": "spot",
-    "n": 22,
-    "views": 1052098,
-    "score": 342.77,
-    "thumb": "https://i.ytimg.com/vi/sUuXC_snlHc/hqdefault.jpg",
-    "image": "https://tong.visitkorea.or.kr/cms/resource/48/4111648_image2_1.jpg",
-    "video": {
-     "id": "sUuXC_snlHc",
-     "title": "거창에 왔으니 거창하게 놀아보자  [낭만부부]",
-     "channel": "김해준",
-     "views": 585899
-    }
-   },
-   {
-    "name": "상사화축제",
-    "city": "영광군",
-    "province": "전라남도",
-    "cityId": "a38-s16",
-    "spotId": "h78928f96fa49a31144e6df98b4ab2a0d",
-    "kakao": null,
-    "cat": "",
-    "kind": "spot",
-    "n": 18,
-    "views": 33577,
-    "score": 324.16,
-    "thumb": "https://i.ytimg.com/vi/53iTW4RBv0E/hqdefault.jpg",
-    "image": "",
-    "video": {
-     "id": "53iTW4RBv0E",
-     "title": "불갑산상사화축제 전남 영광 가볼만한곳 불갑사 전국노래자랑 가수 라인업 일정",
-     "channel": "All Trip 호미숙 여행작가",
-     "views": 6873
-    }
+     "id": "VqssV7T7hKc",
+     "title": "🗺 KTX 여수 시티투어 당일 코스",
+     "channel": "이야기꾼",
+     "views": 7485
+    },
+    "base_n": 7,
+    "ratio": 2.6,
+    "change": "new"
    }
   ]
  }
