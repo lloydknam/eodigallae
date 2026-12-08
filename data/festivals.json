@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-06",
- "count": 101,
+ "updatedAt": "2026-12-08",
+ "count": 95,
  "items": [
   {
    "id": "tour-3481597",
@@ -228,21 +228,6 @@
    "source": "tour"
   },
   {
-   "id": "tour-4062805",
-   "title": "충북 괴산 우주특별시：별별탐사대",
-   "start": "20260430",
-   "end": "20261206",
-   "addr": "충청북도 괴산군 괴산읍 충민로검승1길 6",
-   "tel": "043-299-9314",
-   "lat": 36.8053358842675,
-   "lng": 127.824356316082,
-   "image": "https://tong.visitkorea.or.kr/cms/resource/07/4063007_image2_1.jpg",
-   "homepage": null,
-   "cityId": "a33-s1",
-   "city": "괴산군",
-   "source": "tour"
-  },
-  {
    "id": "tour-2720203",
    "title": "2026 서울거리공연 구석구석라이브",
    "start": "20260501",
@@ -348,21 +333,6 @@
    "source": "tour"
   },
   {
-   "id": "tour-4127713",
-   "title": "《소장품, 시대의 장면들》",
-   "start": "20261016",
-   "end": "20261206",
-   "addr": "서울특별시 종로구 동숭길 3 (동숭동)",
-   "tel": "02-760-4850",
-   "lat": 37.5805022888,
-   "lng": 127.0032561826,
-   "image": "https://tong.visitkorea.or.kr/cms/resource/18/4127718_image2_1.jpg",
-   "homepage": null,
-   "cityId": "a1-s23",
-   "city": "종로구",
-   "source": "tour"
-  },
-  {
    "id": "tour-2789700",
    "title": "운정호수공원 불꽃축제",
    "start": "20261031",
@@ -405,21 +375,6 @@
    "homepage": null,
    "cityId": "a1-s24",
    "city": "중구",
-   "source": "tour"
-  },
-  {
-   "id": "tour-4115275",
-   "title": "쿼드, 연극의 질문들：〈화염〉",
-   "start": "20261114",
-   "end": "20261206",
-   "addr": "서울특별시 종로구 동숭길 122 (동숭동)",
-   "tel": "1577-0369",
-   "lat": 37.5836990003,
-   "lng": 127.0037166586,
-   "image": "https://tong.visitkorea.or.kr/cms/resource/01/4115301_image2_1.png",
-   "homepage": null,
-   "cityId": "a1-s23",
-   "city": "종로구",
    "source": "tour"
   },
   {
@@ -633,21 +588,6 @@
    "source": "tour"
   },
   {
-   "id": "tour-2915307",
-   "title": "유성온천 크리스마스축제",
-   "start": "20261204",
-   "end": "20261206",
-   "addr": "대전광역시 유성구 어은로 27 (봉명동)",
-   "tel": "042-611-6134",
-   "lat": 36.3606844978,
-   "lng": 127.3576881513,
-   "image": "https://tong.visitkorea.or.kr/cms/resource/18/4181818_image2_1.jpg",
-   "homepage": null,
-   "cityId": "a3-s4",
-   "city": "유성구",
-   "source": "tour"
-  },
-  {
    "id": "tour-1762432",
    "title": "양평빙송어축제",
    "start": "20261205",
@@ -660,21 +600,6 @@
    "homepage": null,
    "cityId": "a31-s19",
    "city": "양평군",
-   "source": "tour"
-  },
-  {
-   "id": "tour-4095478",
-   "title": "부산브릿지마라톤",
-   "start": "20261206",
-   "end": "20261206",
-   "addr": "부산광역시 해운대구 APEC로 55 (우동)",
-   "tel": "070-4111-5620",
-   "lat": 35.1690637155,
-   "lng": 129.1360182683,
-   "image": "https://tong.visitkorea.or.kr/cms/resource/64/4095564_image2_1.png",
-   "homepage": null,
-   "cityId": "a6-s16",
-   "city": "해운대구",
    "source": "tour"
   },
   {
@@ -708,63 +633,18 @@
    "source": "tour"
   },
   {
-   "id": "tour-1139979",
-   "title": "논산양촌곶감축제",
-   "start": "20261211",
-   "end": "20261213",
-   "addr": "충청남도 논산시 양촌면 양촌리",
-   "tel": "041-730-2982, 2952, 2928",
-   "lat": 36.1292554317,
-   "lng": 127.2473630035,
-   "image": "https://tong.visitkorea.or.kr/cms/resource/26/4167626_image2_1.JPG",
-   "homepage": null,
-   "cityId": "a34-s3",
-   "city": "논산시",
-   "source": "tour"
-  },
-  {
-   "id": "tour-2930662",
-   "title": "부안 설(雪)숭어축제",
-   "start": "20261211",
-   "end": "20261212",
-   "addr": "전북특별자치도 부안군 부안읍 서외리",
-   "tel": "010-4679-3810",
-   "lat": 35.727202,
-   "lng": 126.731234,
-   "image": "https://tong.visitkorea.or.kr/cms/resource/01/4181801_image2_1.jpg",
-   "homepage": null,
-   "cityId": "a37-s6",
-   "city": "부안군",
-   "source": "tour"
-  },
-  {
    "id": "tour-3073454",
    "title": "서울라이트 광화문",
    "start": "20261211",
    "end": "20270110",
-   "addr": "서울특별시 종로구 세종대로 지하172 (세종로)",
+   "addr": "서울특별시 종로구 세종로 1-68",
    "tel": "02-2133-1936",
-   "lat": 37.5716228233,
-   "lng": 126.9767879926,
-   "image": "https://tong.visitkorea.or.kr/cms/resource/13/4184213_image2_1.jpg",
+   "lat": 37.5724321,
+   "lng": 126.976902,
+   "image": "https://tong.visitkorea.or.kr/cms/resource/53/4187853_image2_1.png",
    "homepage": null,
    "cityId": "a1-s23",
    "city": "종로구",
-   "source": "tour"
-  },
-  {
-   "id": "tour-1095732",
-   "title": "서울빛초롱축제",
-   "start": "20261211",
-   "end": "20270131",
-   "addr": "서울특별시 중구 태평로1가",
-   "tel": "02-3788-8168",
-   "lat": 37.569204,
-   "lng": 126.977633,
-   "image": "https://tong.visitkorea.or.kr/cms/resource/35/4147235_image2_1.jpg",
-   "homepage": null,
-   "cityId": "a1-s24",
-   "city": "중구",
    "source": "tour"
   },
   {
@@ -978,6 +858,21 @@
    "source": "tour"
   },
   {
+   "id": "tour-3315407",
+   "title": "2026 제5차 제물포웨이브마켓",
+   "start": "20261219",
+   "end": "20261220",
+   "addr": "인천광역시 제물포구 월미로 33 (북성동1가)",
+   "tel": "010-9265-3796",
+   "lat": 37.4760834131,
+   "lng": 126.6146527143,
+   "image": "https://tong.visitkorea.or.kr/cms/resource/34/4188834_image2_1.jpg",
+   "homepage": null,
+   "cityId": "a2-s10",
+   "city": "중구",
+   "source": "tour"
+  },
+  {
    "id": "std-5240000-한겨울분천산타마을축제-20261219",
    "title": "한겨울 분천 산타마을 축제",
    "start": "20261219",
@@ -1096,6 +991,21 @@
    "cityId": "a31-s29",
    "city": "포천시",
    "source": "tour"
+  },
+  {
+   "id": "std-3460000-제8회수성빛예술제-20261224",
+   "title": "제8회 수성빛예술제",
+   "start": "20261224",
+   "end": "20270103",
+   "addr": "대구광역시 수성구 두산동 512",
+   "tel": "053-668-1504",
+   "lat": 35.827641,
+   "lng": 128.617725,
+   "image": null,
+   "homepage": "http://sslaf.kr/",
+   "cityId": "a4-s1",
+   "city": "남구",
+   "source": "std"
   },
   {
    "id": "std-6270000-제8회수성빛예술제-20261224",
