@@ -1,6 +1,6 @@
 {
  "week": "2026-W50",
- "updatedAt": "2026-12-09T10:21:26+09:00",
+ "updatedAt": "2026-12-10T14:47:56+09:00",
  "videos": 426,
  "citiesWithData": 229,
  "lists": {
@@ -286,16 +286,16 @@
     "kakao": "520387007",
     "cat": "카페",
     "kind": "kakao",
-    "n": 16,
-    "views": 515982,
-    "score": 190.18,
+    "n": 17,
+    "views": 629226,
+    "score": 225.34,
     "thumb": "https://i.ytimg.com/vi/roBc9gjzvkk/hqdefault.jpg",
     "image": "https://i.ytimg.com/vi/roBc9gjzvkk/hqdefault.jpg",
     "video": {
      "id": "roBc9gjzvkk",
      "title": "목포여행 가시면 이것만 보고가세요 ! 😏",
      "channel": "슈가토끼",
-     "views": 243400
+     "views": 248632
     }
    },
    {
@@ -383,24 +383,24 @@
     }
    },
    {
-    "name": "무가보",
-    "city": "목포시",
-    "province": "전라남도",
-    "cityId": "a38-s8",
-    "spotId": "k383560823",
-    "kakao": "383560823",
+    "name": "어스언더파크 익산",
+    "city": "익산시",
+    "province": "전북특별자치도",
+    "cityId": "a37-s9",
+    "spotId": "k930090313",
+    "kakao": "930090313",
     "cat": "카페",
     "kind": "kakao",
-    "n": 11,
-    "views": 80106,
-    "score": 93.84,
-    "thumb": "https://i.ytimg.com/vi/AmBYq8Vna8M/hqdefault.jpg",
-    "image": "https://i.ytimg.com/vi/AmBYq8Vna8M/hqdefault.jpg",
+    "n": 10,
+    "views": 450622,
+    "score": 89.88,
+    "thumb": "https://i.ytimg.com/vi/ehfvB9cN2Us/hqdefault.jpg",
+    "image": "https://i.ytimg.com/vi/ehfvB9cN2Us/hqdefault.jpg",
     "video": {
-     "id": "AmBYq8Vna8M",
-     "title": "나혼자 2박3일 목포여행🐙 현지 맛집만 섭렵하고 다닌 뚜벅이여행・맛집,카페,숙소추천",
-     "channel": "현주zip",
-     "views": 40993
+     "id": "ehfvB9cN2Us",
+     "title": "익산 현지인이 끝까지 숨기고 싶은 맛집 4곳 다녀왔습니다",
+     "channel": "둘시네아 dulcinea",
+     "views": 351352
     }
    }
   ],
@@ -414,16 +414,16 @@
     "kakao": null,
     "cat": "",
     "kind": "spot",
-    "n": 98,
-    "views": 3643056,
-    "score": 7816.05,
+    "n": 96,
+    "views": 5251069,
+    "score": 8342.48,
     "thumb": "https://i.ytimg.com/vi/hMoXzO0yjB4/hqdefault.jpg",
     "image": "",
     "video": {
      "id": "hMoXzO0yjB4",
      "title": "60년 넘게 강화도 다닌 82세 선우용여의 찐 단골 코스 최초공개 (게맛집,스파)",
      "channel": "순풍 선우용여",
-     "views": 1247621
+     "views": 1259745
     }
    },
    {
@@ -448,27 +448,6 @@
     }
    },
    {
-    "name": "순천만국가정원",
-    "city": "순천시",
-    "province": "전라남도",
-    "cityId": "a38-s11",
-    "spotId": "1919548",
-    "kakao": "25052480",
-    "cat": "",
-    "kind": "spot",
-    "n": 50,
-    "views": 1040047,
-    "score": 1826.24,
-    "thumb": "https://i.ytimg.com/vi/bMhybJJHaF4/hqdefault.jpg",
-    "image": "",
-    "video": {
-     "id": "bMhybJJHaF4",
-     "title": "멤버랑 둘이서 여행? 쉽지 않아 | 카세로그 Ep.1",
-     "channel": "EXO",
-     "views": 252639
-    }
-   },
-   {
     "name": "전북 전주 한옥마을",
     "city": "전주시",
     "province": "전북특별자치도",
@@ -487,6 +466,27 @@
      "title": "완벽한 전주👏🏻 커피도시임☕️ 체코전 반응, 전주맛집, 물갈비, 콩나물국밥, 전주카페, 육일식당, 한옥마을",
      "channel": "yoovlog",
      "views": 419126
+    }
+   },
+   {
+    "name": "순천만국가정원",
+    "city": "순천시",
+    "province": "전라남도",
+    "cityId": "a38-s11",
+    "spotId": "1919548",
+    "kakao": "25052480",
+    "cat": "",
+    "kind": "spot",
+    "n": 49,
+    "views": 1072062,
+    "score": 1695.43,
+    "thumb": "https://i.ytimg.com/vi/bMhybJJHaF4/hqdefault.jpg",
+    "image": "",
+    "video": {
+     "id": "bMhybJJHaF4",
+     "title": "멤버랑 둘이서 여행? 쉽지 않아 | 카세로그 Ep.1",
+     "channel": "EXO",
+     "views": 260902
     }
    },
    {
