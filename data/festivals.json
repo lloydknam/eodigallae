@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-09",
- "count": 94,
+ "updatedAt": "2026-12-10",
+ "count": 95,
  "items": [
   {
    "id": "tour-3481597",
@@ -196,21 +196,6 @@
    "cityId": "a31-s27",
    "city": "파주시",
    "source": "tour"
-  },
-  {
-   "id": "std-6500000-계절이들리는원도심2026버스킹있는날in제주시-20260401",
-   "title": "계절이 들리는 원도심 (2026 버스킹 있는 날 in 제주시)",
-   "start": "20260401",
-   "end": "20261209",
-   "addr": "제주특별자치도 제주시 중앙로14길 18",
-   "tel": "064-800-9171",
-   "lat": 33.5115881998,
-   "lng": 126.5225645107,
-   "image": null,
-   "homepage": null,
-   "cityId": "a39-s4",
-   "city": "제주시",
-   "source": "std"
   },
   {
    "id": "tour-4058556",
@@ -618,6 +603,21 @@
    "source": "tour"
   },
   {
+   "id": "tour-1139979",
+   "title": "논산양촌곶감축제",
+   "start": "20261211",
+   "end": "20261213",
+   "addr": "충청남도 논산시 양촌면 양촌리",
+   "tel": "041-730-2982, 2952, 2928",
+   "lat": 36.1292554317,
+   "lng": 127.2473630035,
+   "image": "https://tong.visitkorea.or.kr/cms/resource/26/4167626_image2_1.JPG",
+   "homepage": null,
+   "cityId": "a34-s3",
+   "city": "논산시",
+   "source": "tour"
+  },
+  {
    "id": "tour-3073454",
    "title": "서울라이트 광화문",
    "start": "20261211",
@@ -630,6 +630,21 @@
    "homepage": null,
    "cityId": "a1-s23",
    "city": "종로구",
+   "source": "tour"
+  },
+  {
+   "id": "tour-1095732",
+   "title": "서울빛초롱축제",
+   "start": "20261211",
+   "end": "20270131",
+   "addr": "서울특별시 중구 태평로1가",
+   "tel": "02-3788-8168",
+   "lat": 37.569204,
+   "lng": 126.977633,
+   "image": "https://tong.visitkorea.or.kr/cms/resource/35/4147235_image2_1.jpg",
+   "homepage": null,
+   "cityId": "a1-s24",
+   "city": "중구",
    "source": "tour"
   },
   {
@@ -1211,7 +1226,7 @@
    "tel": "033-336-4000",
    "lat": 37.633179513,
    "lng": 128.5569912325,
-   "image": "https://tong.visitkorea.or.kr/cms/resource/81/4002581_image2_1.jpg",
+   "image": "https://tong.visitkorea.or.kr/cms/resource/08/4234408_image2_1.JPG",
    "homepage": null,
    "cityId": "a32-s15",
    "city": "평창군",
