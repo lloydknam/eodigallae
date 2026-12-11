@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10",
+ "updatedAt": "2026-12-11",
  "count": 95,
  "items": [
   {
@@ -963,21 +963,6 @@
    "source": "tour"
   },
   {
-   "id": "tour-2933428",
-   "title": "울산 성남동 눈꽃축제",
-   "start": "20261224",
-   "end": "20261227",
-   "addr": "울산광역시 중구 젊음의거리 15 (성남동)",
-   "tel": "010-4825-0560",
-   "lat": 35.5535380301,
-   "lng": 129.3173082015,
-   "image": "https://tong.visitkorea.or.kr/cms/resource/64/3586264_image2_1.jpg",
-   "homepage": null,
-   "cityId": "a7-s1",
-   "city": "중구",
-   "source": "tour"
-  },
-  {
    "id": "tour-2802702",
    "title": "포천백운계곡 동장군축제",
    "start": "20261224",
@@ -1216,6 +1201,21 @@
    "cityId": "a36-s1",
    "city": "거제시",
    "source": "std"
+  },
+  {
+   "id": "tour-674004",
+   "title": "광진구 아차산 새해맞이 축제",
+   "start": "20270101",
+   "end": "20270101",
+   "addr": "서울특별시 광진구 워커힐로 127 (광장동)",
+   "tel": "02-450-7596",
+   "lat": 37.5518970832,
+   "lng": 127.1012457289,
+   "image": "https://tong.visitkorea.or.kr/cms/resource/47/4254347_image2_1.jpg",
+   "homepage": null,
+   "cityId": "a1-s6",
+   "city": "광진구",
+   "source": "tour"
   },
   {
    "id": "tour-386053",
