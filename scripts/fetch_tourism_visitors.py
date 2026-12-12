@@ -83,13 +83,21 @@ def fetch_chunk(endpoint, start, end, key):
         if not isinstance(body, dict):
             raise RuntimeError(f"{endpoint} {start}~{end}: response body missing")
         items = body.get("items", {})
-        batch = items.get("item", []) if isinstance(items, dict) else items
-        if batch is None:
+        if items is None or items == "":
+            batch = []
+        elif isinstance(items, dict):
+            batch = items.get("item", [])
+        else:
+            batch = items
+        if batch is None or batch == "":
             batch = []
         if isinstance(batch, dict):
             batch = [batch]
         if not isinstance(batch, list):
-            raise RuntimeError(f"{endpoint} {start}~{end}: unexpected items format")
+            raise RuntimeError(
+                f"{endpoint} {start}~{end}: unexpected items format "
+                f"(items type={type(items).__name__}, value={str(items)[:300]!r})"
+            )
 
         if total is None:
             total = int(body.get("totalCount", 0) or 0)
