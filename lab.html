@@ -20,10 +20,9 @@
   <div class="field"><label for="date">기준일</label><input id="date" type="date"></div>
   <div class="field"><label for="category">방문자 구분</label><select id="category"><option value="all">전체</option><option value="외지인">외지인</option><option value="외국인">외국인</option><option value="현지인">현지인</option></select></div>
  </div>
- <div class="keyrow"><input id="apiKey" type="password" autocomplete="off" placeholder="공공데이터포털 서비스키 입력"><button class="btn secondary" id="saveKey">키 저장</button></div>
- <p class="hint">공공데이터포털에서 API 활용신청 후 발급받은 인증키를 입력하세요. 키는 이 브라우저에 저장되며, 조회 시 공공데이터포털 API로 직접 전달됩니다. 별도 중계 서버에는 저장하지 않습니다.</p>
- <div class="actions"><button class="btn" id="load">방문자 데이터 조회</button><button class="btn secondary" id="clearKey">키 삭제</button><button class="btn secondary" id="trendBtn">최근 7일 추이 보기</button></div>
- <div class="status" id="status" role="status">서비스키를 입력한 뒤 조회해 주세요.</div>
+ <div class="actions"><button class="btn" id="load">방문자 데이터 조회</button><button class="btn secondary" id="trendBtn">최근 7일 추이 보기</button></div>
+ <p class="hint">인증키는 GitHub Actions 비밀 저장소에서 관리하며, 이 페이지에는 조회 결과만 전달됩니다.</p>
+ <div class="status" id="status" role="status">조회할 날짜를 선택한 뒤 방문자 데이터를 불러오세요.</div>
 </section>
 <section class="panel"><div class="stats"><div class="stat"><small>표시 지역</small><b id="count">—</b></div><div class="stat"><small>방문자 수 합계*</small><b id="total">—</b></div><div class="stat"><small>최다 방문 지역</small><b id="top">—</b></div></div><p class="hint">* 선택한 행정구역 단위와 방문자 구분 내 지역별 수치 합계입니다. 시도와 시군구 수치는 별도 집계 기준이므로 서로 합산하지 않습니다.</p></section>
 <section class="panel">
@@ -42,7 +41,6 @@
 (()=> {
  const $=id=>document.getElementById(id),fmt=n=>Number(n||0).toLocaleString("ko-KR",{maximumFractionDigits:0}),now=new Date(),defaultDate=new Date(now.getTime()-3*86400000).toISOString().slice(0,10);
  $("date").value=defaultDate;
- try{$("apiKey").value=localStorage.getItem("eodigallae_tour_visitor_key")||""}catch{}
  const map=L.map("map",{scrollWheelZoom:false}).setView([36.25,127.8],7);
  L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:12,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(map);
  const geoLayer=L.geoJSON(null,{style:f=>styleFor(f),onEachFeature:(f,l)=>l.on("click",()=>showPopup(f,l))}).addTo(map);
@@ -78,21 +76,12 @@
   if(!Array.isArray(items))items=items?[items]:[];
   return items;
  }
- async function fetchDays(key,endpoint,start,end){
-  const url="https://apis.data.go.kr/B551011/DataLabService/"+endpoint;
-  let all=[],page=1,total=Infinity;
-  while(all.length<total&&page<=30){
-   const u=new URL(url);
-   const rawKey=(()=>{try{return decodeURIComponent(key)}catch{return key}})();
-   Object.entries({serviceKey:rawKey,numOfRows:1000,pageNo:page,MobileOS:"ETC",MobileApp:"EodigallaeLab",startYmd:start,endYmd:end,_type:"json"}).forEach(([k,v])=>u.searchParams.set(k,v));
-   const res=await fetch(u.toString());const body=await res.text();
-   if(!res.ok)throw Error("API 접속 오류 ("+res.status+")");
-   let j;try{j=JSON.parse(body)}catch{const msg=body.replace(/<[^>]*>/g," ").replace(/\s+/g," ").trim().slice(0,160);throw Error("JSON 응답이 아닙니다. "+msg)}
-   const rows=parseRows(j);all.push(...rows);
-   total=Number(j?.response?.body?.totalCount??all.length);
-   if(!rows.length||rows.length<1000)break;page++;
-  }
-  return all;
+ async function fetchCached(date,level){
+  const ymd=date.replaceAll("-","");
+  const res=await fetch("data/visitor/"+ymd+"-"+level+".json?v="+Date.now());
+  if(!res.ok)throw Error("해당 날짜의 저장 데이터가 없습니다. GitHub Actions에서 'Update tourism visitor data'를 실행해 주세요.");
+  const data=await res.json();
+  return Array.isArray(data.items)?data.items:[];
  }
  function categoryName(r){return String(r.touDivNm??r.toudivnm??"").trim()}
  function selectedRows(raw,level,cat){
@@ -127,38 +116,39 @@
   status("조회 완료 · "+fmt(rows.length)+"개 지역의 데이터를 지도에 표시했습니다.");
   setTimeout(()=>map.invalidateSize(),120);
  }
- $("saveKey").onclick=()=>{try{localStorage.setItem("eodigallae_tour_visitor_key",$("apiKey").value.trim());status("서비스키를 이 브라우저에 저장했습니다.")}catch{status("브라우저 저장을 사용할 수 없습니다.")}};
- $("clearKey").onclick=()=>{try{localStorage.removeItem("eodigallae_tour_visitor_key")}catch{}$("apiKey").value="";status("저장된 서비스키를 삭제했습니다.")};
  $("load").onclick=async()=>{
-  const key=$("apiKey").value.trim(),date=$("date").value,level=$("level").value,cat=$("category").value;
-  if(!key){status("공공데이터포털 서비스키를 입력해 주세요.");$("apiKey").focus();return}
+  const date=$("date").value,level=$("level").value,cat=$("category").value;
   if(!date){status("기준일을 선택해 주세요.");return}
   $("load").disabled=true;
   try{
-   await loadGeo();const ymd=date.replaceAll("-",""),endpoint=level==="district"?"locgoRegnVisitrDDList":"metcoRegnVisitrDDList";
-   status("한국관광공사 방문자 데이터를 조회하고 있습니다…");
-   const raw=await fetchDays(key,endpoint,ymd,ymd);
-   if(!raw.length)throw Error("해당 날짜의 자료가 없습니다. 날짜를 변경해 다시 조회해 주세요.");
+   await loadGeo();status("저장된 방문자 데이터를 불러오는 중…");
+   const raw=await fetchCached(date,level);
+   if(!raw.length)throw Error("해당 날짜의 자료가 없습니다. GitHub Actions에서 데이터 수집을 실행했는지 확인해 주세요.");
    const rows=selectedRows(raw,level,cat);
    if(!rows.length)throw Error("선택한 방문자 구분의 자료가 없습니다. 구분을 전체로 바꿔 확인해 주세요.");
    setRows(rows,level,date);
-  }catch(e){status("조회 실패: "+e.message+" · 활용신청 승인 여부와 서비스키를 확인해 주세요.")}
+  }catch(e){status("조회 실패: "+e.message)}
   finally{$("load").disabled=false}
  };
  $("trendBtn").onclick=async()=>{
-  const key=$("apiKey").value.trim(),end=$("date").value,level=$("level").value,cat=$("category").value;
-  if(!key||!end){status("서비스키와 기준일을 먼저 입력해 주세요.");return}
+  const end=$("date").value,level=$("level").value,cat=$("category").value;
+  if(!end){status("기준일을 먼저 선택해 주세요.");return}
   $("trendBtn").disabled=true;$("trendPanel").hidden=false;
   try{
-   const endDate=new Date(end+"T12:00:00"),startDate=new Date(endDate);startDate.setDate(startDate.getDate()-6);
-   const ymd=d=>d.toISOString().slice(0,10).replaceAll("-","");
-   const endpoint=level==="district"?"locgoRegnVisitrDDList":"metcoRegnVisitrDDList";
-   status("최근 7일 자료를 불러오는 중…");
-   const raw=await fetchDays(key,endpoint,ymd(startDate),ymd(endDate));
-   const days=new Map();
-   for(const r of raw){const d=String(r.baseYmd??r.baseymd??"");const c=categoryName(r);if(cat!=="all"&&!c.includes(cat))continue;days.set(d,(days.get(d)||0)+Number(r.touNum??r.tounum??0))}
-   drawTrend([...days.entries()].sort((a,b)=>a[0].localeCompare(b[0])));
-   $("trendCaption").textContent=days.size+"일 데이터 · "+(cat==="all"?"전체":cat);
+   const endDate=new Date(end+"T12:00:00"),days=[];
+   status("최근 7일 저장 데이터를 불러오는 중…");
+   for(let i=6;i>=0;i--){
+    const d=new Date(endDate);d.setDate(d.getDate()-i);
+    const date=d.toISOString().slice(0,10),raw=await fetchCached(date,level);
+    const sum=raw.reduce((acc,r)=>{
+     const catName=categoryName(r);
+     if(cat!=="all"&&!catName.includes(cat))return acc;
+     return acc+Number(r.touNum??r.tounum??0);
+    },0);
+    days.push([date.replaceAll("-",""),sum]);
+   }
+   drawTrend(days);
+   $("trendCaption").textContent="7일 데이터 · "+(cat==="all"?"전체":cat);
    status("최근 7일 추이 조회 완료");
   }catch(e){status("추이 조회 실패: "+e.message)}
   finally{$("trendBtn").disabled=false}
@@ -176,6 +166,6 @@
  $("resetView").onclick=()=>map.setView([36.25,127.8],7);
  $("level").onchange=()=>{if(currentRows.length)status("지도 단위를 변경했습니다. 다시 조회해 주세요.")};
  $("category").onchange=()=>{if(currentRows.length)status("방문자 구분을 변경했습니다. 다시 조회해 주세요.")};
- loadGeo().then(()=>{status("행정구역 경계를 준비했습니다. 서비스키를 입력하고 조회해 주세요.")}).catch(e=>status(e.message));
+ loadGeo().then(()=>{status("행정구역 경계를 준비했습니다. 기준일을 선택하고 조회해 주세요.")}).catch(e=>status(e.message));
 })();
 </script></body></html>
