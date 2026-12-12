@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>실험실 · 어디갈래</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&family=Jua&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<style>
+:root{--paper:#f2f4f6;--surface:#fff;--ink:#191f28;--muted:#66717d;--line:#e5e8eb;--green:#0d7563;--soft:#dff2eb;--coral:#c93a26;font-family:"IBM Plex Sans KR",sans-serif;color:var(--ink);background:var(--paper)}
+*{box-sizing:border-box}body{margin:0}a{color:inherit}.wrap{max-width:760px;margin:auto;padding:14px 14px 40px}.top{display:flex;align-items:center;justify-content:space-between;gap:12px;background:#fff;padding:12px max(14px,calc((100vw - 760px)/2));border-bottom:1px solid var(--line)}.brand{font:24px Jua;color:var(--green);text-decoration:none}.back{font-size:14px;color:var(--muted);text-decoration:none}
+.hero{padding:20px 4px 14px}.eyebrow{font-size:12px;font-weight:700;color:var(--green);letter-spacing:.08em}.hero h1{font:32px Jua;margin:5px 0}.hero p{margin:0;color:var(--muted);font-size:14px;line-height:1.55}
+.panel{background:var(--surface);border-radius:20px;padding:16px;margin:12px 0;box-shadow:0 2px 10px #1b273012}.controls{display:grid;grid-template-columns:1fr 1fr;gap:10px}.field{display:grid;gap:5px}.field label{font-size:12px;color:var(--muted);font-weight:600}.field input,.field select{width:100%;height:42px;border:1px solid var(--line);border-radius:11px;padding:0 10px;font:inherit;background:#fff;color:var(--ink)}.keyrow{display:flex;gap:8px;margin-top:10px}.keyrow input{flex:1;min-width:0;height:42px;border:1px solid var(--line);border-radius:11px;padding:0 10px;font:inherit}.btn{border:0;border-radius:11px;padding:0 16px;background:var(--green);color:white;font:600 14px inherit;cursor:pointer;min-height:42px}.btn.secondary{background:var(--soft);color:var(--green)}.hint{font-size:11px;color:var(--muted);line-height:1.5;margin:8px 0 0}.status{font-size:13px;color:var(--muted);margin:10px 2px 0;min-height:20px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.stat{background:#f7f9f8;border-radius:13px;padding:11px}.stat small{display:block;color:var(--muted);font-size:11px}.stat b{display:block;font-size:19px;margin-top:3px;font-variant-numeric:tabular-nums}.maphead{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px}.maphead h2{font:20px Jua;margin:0}.maphead span{font-size:11px;color:var(--muted)}#map{height:520px;border-radius:16px;overflow:hidden;background:#edf2ef}.legend{display:flex;align-items:center;gap:7px;font-size:11px;color:var(--muted);margin:10px 0}.grad{height:8px;flex:1;border-radius:99px;background:linear-gradient(90deg,#d8eee5,#78c9a7,#f2b35b,#d94b3d)}.ranklist{display:grid;gap:7px}.rankrow{display:grid;grid-template-columns:28px 1fr auto;align-items:center;gap:8px;padding:9px 10px;border:1px solid var(--line);border-radius:12px;background:#fff}.rankrow .n{font-size:12px;color:var(--muted);font-weight:700}.rankrow b{font-size:14px}.rankrow small{display:block;color:var(--muted);font-size:11px}.rankrow strong{font-size:14px;font-variant-numeric:tabular-nums}.notice{font-size:12px;line-height:1.6;color:#626d78;background:#f7f8f8;padding:12px;border-radius:12px}.leaflet-popup-content{font-family:"IBM Plex Sans KR",sans-serif}.leaflet-container{font-family:inherit}
+@media(max-width:560px){.wrap{padding:10px 10px 28px}.top{padding:10px 12px}.controls{grid-template-columns:1fr 1fr}.stats{gap:6px}.stat{padding:9px}.stat b{font-size:16px}#map{height:460px}.hero h1{font-size:29px}}
+</style>
+</head>
+<body>
+<header class="top"><a class="brand" href="index.html">어디갈래</a><a class="back" href="index.html">← 여행으로 돌아가기</a></header>
+<main class="wrap">
+<section class="hero"><div class="eyebrow">WHERE TO GO · LAB</div><h1>실험실</h1><p>관광 빅데이터로 읽는 전국의 방문 흐름. 지역별 방문자 분포를 지도 위에서 살펴보세요.</p></section>
+<section class="panel">
+ <div class="controls">
+  <div class="field"><label for="level">지도 단위</label><select id="level"><option value="metro">시도별</option><option value="district" selected>시군구별</option></select></div>
+  <div class="field"><label for="date">기준일</label><input id="date" type="date"></div>
+ </div>
+ <div class="keyrow"><input id="apiKey" type="password" autocomplete="off" placeholder="공공데이터포털 서비스키 입력"><button class="btn secondary" id="saveKey">키 저장</button></div>
+ <p class="hint">서비스키는 이 브라우저에만 저장됩니다. 공공데이터포털에서 해당 API 활용신청 후 발급받은 인증키를 입력하세요.</p>
+ <div style="display:flex;gap:8px;margin-top:12px"><button class="btn" id="load">방문자 데이터 조회</button><button class="btn secondary" id="clearKey">키 삭제</button></div>
+ <div class="status" id="status" role="status">서비스키를 입력한 뒤 조회해 주세요.</div>
+</section>
+<section class="panel">
+ <div class="stats"><div class="stat"><small>표시 지역</small><b id="count">—</b></div><div class="stat"><small>방문자 합계*</small><b id="total">—</b></div><div class="stat"><small>최다 방문 지역</small><b id="top">—</b></div></div>
+ <p class="hint">* 선택한 지도 단위의 지역별 수치를 단순 합산한 참고값입니다. 시도와 시군구 자료는 서로 다른 집계 기준이므로 교차 합산하지 않습니다.</p>
+</section>
+<section class="panel">
+ <div class="maphead"><h2 id="mapTitle">전국 시군구 방문자 분포</h2><span id="mapDate">기준일 미선택</span></div>
+ <div id="map" aria-label="전국 지역별 방문자 지도"></div>
+ <div class="legend"><span>적음</span><div class="grad"></div><span>많음</span></div>
+ <p class="hint">원 크기와 색은 지역별 방문자 수를 나타냅니다. 원을 누르면 상세 수치를 확인할 수 있습니다.</p>
+</section>
+<section class="panel"><div class="maphead"><h2>방문자 상위 지역</h2><span>조회 결과 기준</span></div><div class="ranklist" id="ranking"><p class="hint">데이터 조회 후 순위가 표시됩니다.</p></div></section>
+<section class="notice"><b>데이터 해석 유의사항</b><br>한국관광공사 데이터는 KT·SK텔레콤 이동통신 데이터를 기반으로 한 추정 방문자 수이며 관광객 수와 동일하지 않습니다. 동일인이 2박 3일 머무르면 일자별로 3명으로 집계될 수 있습니다. 시도와 시군구의 집계 기준도 서로 달라 합산할 수 없습니다. 이 지도는 지역별 상대적 분포를 살펴보기 위한 참고자료입니다.<br><br>출처: 한국관광공사 「빅데이터 지역별 방문자수_GW」 · <a href="https://www.data.go.kr/data/15101972/openapi.do" target="_blank" rel="noopener">공공데이터포털 API 명세</a></section>
+</main>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+(() => {
+ const $=id=>document.getElementById(id), fmt=n=>Number(n||0).toLocaleString("ko-KR",{maximumFractionDigits:0}), today=new Date();
+ const kst=new Date(today.getTime()-2*86400000), iso=kst.toISOString().slice(0,10);
+ $("date").value=iso;
+ try{$("apiKey").value=localStorage.getItem("eodigallae_tour_visitor_key")||""}catch{}
+ const map=L.map("map",{scrollWheelZoom:false}).setView([36.35,127.8],7);
+ L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:12,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(map);
+ let layer=L.layerGroup().addTo(map), cities=[];
+ fetch("data/cities.json").then(r=>r.json()).then(j=>{cities=j.cities||[]}).catch(()=>{});
+ const setStatus=t=>$("status").textContent=t;
+ $("saveKey").onclick=()=>{try{localStorage.setItem("eodigallae_tour_visitor_key",$("apiKey").value.trim());setStatus("서비스키를 이 브라우저에 저장했습니다.")}catch{setStatus("브라우저 저장을 사용할 수 없습니다.")}};
+ $("clearKey").onclick=()=>{try{localStorage.removeItem("eodigallae_tour_visitor_key")}catch{}$("apiKey").value="";setStatus("저장된 서비스키를 삭제했습니다.")};
+ function pickRows(j){let x=j?.response?.body?.items?.item??j?.response?.body?.items??j?.items?.item??j?.items??[];if(!Array.isArray(x))x=x?[x]:[];return x}
+ function unwrap(j){if(j?.response?.header?.resultCode && j.response.header.resultCode!=="0000")throw Error(j.response.header.resultMsg||"API 응답 오류");if(j?.response?.header?.resultCode==="00")throw Error(j.response.header.resultMsg||"API 응답 오류");return pickRows(j)}
+ async function fetchAll(endpoint,key,ymd){
+  let all=[],page=1,total=Infinity;
+  while(all.length<total&&page<=20){
+   const u=new URL("https://apis.data.go.kr/B551011/DataLabService/"+endpoint);
+   Object.entries({serviceKey:key,numOfRows:1000,pageNo:page,MobileOS:"ETC",MobileApp:"EodigallaeLab",startYmd:ymd,endYmd:ymd,_type:"json"}).forEach(([k,v])=>u.searchParams.set(k,v));
+   const r=await fetch(u);if(!r.ok)throw Error("API 접속 오류 ("+r.status+")");
+   const j=await r.json();const rows=unwrap(j);all.push(...rows);
+   total=Number(j?.response?.body?.totalCount??all.length);if(!rows.length)break;page++;
+  }return all;
+ }
+ const val=(r,...keys)=>{for(const k of keys)if(r[k]!=null&&r[k]!=="")return r[k];return ""};
+ function normalize(rows,level){
+  const m=new Map();
+  for(const r of rows){
+   const name=level==="metro"?val(r,"areaNm","areanm"):val(r,"signguNm","signgunm");
+   const code=level==="metro"?val(r,"areaCode","areacode"):val(r,"signguCode","signgucode");
+   if(!name)continue;
+   const key=String(code||name), old=m.get(key)||{name,code:key,value:0,province:val(r,"areaNm","areanm")};
+   old.value+=Number(val(r,"touNum","tounum","visitorCnt","visitrCo")||0);m.set(key,old);
+  }
+  return [...m.values()].sort((a,b)=>b.value-a.value);
+ }
+ function color(v,max){const p=max?Math.sqrt(v/max):0;return p>.78?"#d94b3d":p>.52?"#ef9650":p>.25?"#78c9a7":"#d8eee5"}
+ function show(rows,level,ymd){
+  layer.clearLayers();const max=Math.max(...rows.map(x=>x.value),1);
+  const loc=level==="district"?cities.map(c=>({name:c.name,province:c.province,center:c.center,code:(c.ldong||[])[0]})):[];
+  const lookup=new Map(loc.map(x=>[String(x.code),x]));
+  let mapped=0;
+  for(const r of rows){
+   let p=null;
+   if(level==="district"){
+    p=lookup.get(String(r.code))||loc.find(x=>x.name===r.name&&x.province===r.province)||loc.find(x=>x.name===r.name);
+    if(!p?.center)continue;
+   }else{
+    const centers={"서울특별시":[37.5665,126.978],"부산광역시":[35.1796,129.0756],"대구광역시":[35.8714,128.6014],"인천광역시":[37.4563,126.7052],"광주광역시":[35.1595,126.8526],"대전광역시":[36.3504,127.3845],"울산광역시":[35.5384,129.3114],"세종특별자치시":[36.4801,127.289],"경기도":[37.4138,127.5183],"강원특별자치도":[37.8228,128.1555],"충청북도":[36.8,127.7],"충청남도":[36.5184,126.8],"전북특별자치도":[35.7175,127.153],"전라남도":[34.8679,126.991],"경상북도":[36.4919,128.8889],"경상남도":[35.4606,128.2132],"제주특별자치도":[33.489,126.498]};
+    const n=r.name.replace(/(시|도)$/,"");const k=Object.keys(centers).find(x=>x===r.name||x.startsWith(n)||n.startsWith(x.replace(/(특별자치도|특별자치시|광역시|특별시|도)$/,"")));
+    p={center:centers[r.name]||centers[k]};if(!p.center)continue;
+   }
+   const radius=level==="district"?Math.max(5,Math.min(17,5+12*Math.sqrt(r.value/max))):Math.max(10,Math.min(28,10+18*Math.sqrt(r.value/max)));
+   const marker=L.circleMarker(p.center,{radius,fillColor:color(r.value,max),color:"#fff",weight:1.5,fillOpacity:.88}).bindPopup("<b>"+r.name+"</b><br>방문자 수: <b>"+fmt(r.value)+"명</b><br><small>"+ymd+"</small>");
+   marker.addTo(layer);mapped++;
+  }
+  $("count").textContent=fmt(rows.length)+"곳";$("total").textContent=fmt(rows.reduce((a,b)=>a+b.value,0));$("top").textContent=rows[0]?.name||"—";
+  $("mapTitle").textContent="전국 "+(level==="district"?"시군구":"시도")+" 방문자 분포";$("mapDate").textContent=ymd;
+  $("ranking").innerHTML=rows.slice(0,15).map((r,i)=>'<div class="rankrow"><span class="n">'+String(i+1).padStart(2,"0")+'</span><div><b>'+r.name+'</b><small>'+(r.province||"전국")+'</small></div><strong>'+fmt(r.value)+'명</strong></div>').join("")||'<p class="hint">표시할 데이터가 없습니다.</p>';
+  setStatus("조회 완료 · API 응답 "+fmt(rows.length)+"개 지역 / 지도 표시 "+fmt(mapped)+"곳");
+  setTimeout(()=>map.invalidateSize(),100);
+ }
+ $("load").onclick=async()=>{
+  const key=$("apiKey").value.trim(),date=$("date").value,level=$("level").value;
+  if(!key){setStatus("공공데이터포털 서비스키를 입력해 주세요.");$("apiKey").focus();return}
+  if(!date){setStatus("기준일을 선택해 주세요.");return}
+  const ymd=date.replaceAll("-","");
+  setStatus("한국관광공사 데이터를 불러오는 중…");$("load").disabled=true;
+  try{
+   const endpoint=level==="metro"?"metcoRegnVisitrDDList":"locgoRegnVisitrDDList";
+   const raw=await fetchAll(endpoint,key,ymd);
+   if(!raw.length)throw Error("해당 날짜의 데이터가 없습니다. 기준일을 바꿔 다시 조회해 주세요.");
+   const rows=normalize(raw,level);if(!rows.length)throw Error("응답 데이터의 지역명·방문자 항목을 확인할 수 없습니다.");
+   show(rows,level,date);
+  }catch(e){setStatus("조회 실패: "+e.message+" · 서비스키의 활용신청·승인 상태와 기준일을 확인해 주세요.");}
+  finally{$("load").disabled=false}
+ };
+ $("level").onchange=()=>{if($("count").textContent!=="—")setStatus("지도 단위를 변경했습니다. 다시 조회해 주세요.")};
+})();
+</script>
+</body></html>
