@@ -10,12 +10,14 @@ on:
   workflow_dispatch:
     inputs:
       start_date:
-        description: "시작일 (YYYYMMDD, 비우면 최근 7일)"
+        description: "시작일 (YYYYMMDD)"
         required: false
+        default: "20260902"
         type: string
       end_date:
-        description: "종료일 (YYYYMMDD, 비우면 어제)"
+        description: "종료일 (YYYYMMDD)"
         required: false
+        default: "20260902"
         type: string
 
 permissions:
