@@ -4,8 +4,10 @@ import argparse
 import datetime as dt
 import json
 import os
+import time
 from pathlib import Path
 from urllib.parse import unquote, urlencode
+from urllib.error import URLError
 from urllib.request import Request, urlopen
 from zoneinfo import ZoneInfo
 
@@ -46,8 +48,25 @@ def fetch_chunk(endpoint, start, end, key):
         }
         url = f"{BASE}/{endpoint}?{urlencode(params)}"
         req = Request(url, headers={"User-Agent": "EodigallaeLab/1.0"})
-        with urlopen(req, timeout=60) as response:
-            payload = json.loads(response.read().decode("utf-8-sig"))
+        # Public-data endpoints can be intermittently slow; retry connection/timeouts.
+        for attempt in range(1, 6):
+            try:
+                with urlopen(req, timeout=120) as response:
+                    payload = json.loads(response.read().decode("utf-8-sig"))
+                break
+            except (TimeoutError, URLError) as exc:
+                if attempt == 5:
+                    raise RuntimeError(
+                        f"{endpoint} {start}~{end}: connection failed after "
+                        f"{attempt} attempts: {exc}"
+                    ) from exc
+                wait = min(15 * attempt, 60)
+                print(
+                    f"  Connection attempt {attempt}/5 failed: {exc}; "
+                    f"retrying in {wait}s",
+                    flush=True,
+                )
+                time.sleep(wait)
 
         response_data = payload.get("response")
         if not isinstance(response_data, dict):
