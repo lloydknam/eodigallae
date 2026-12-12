@@ -7,20 +7,36 @@ import os
 from pathlib import Path
 from urllib.parse import unquote, urlencode
 from urllib.request import Request, urlopen
+from zoneinfo import ZoneInfo
 
 BASE = "https://apis.data.go.kr/B551011/DataLabService"
 OUT = Path("data/visitor")
+PAGE_SIZE = 1000
+MAX_PAGES = 100
+KST = ZoneInfo("Asia/Seoul")
 
-def ymd(d):
-    return d.strftime("%Y%m%d")
 
-def fetch(endpoint, start, end, key):
+def ymd(day):
+    return day.strftime("%Y%m%d")
+
+
+def date_chunks(start, end):
+    """Yield inclusive chunks of at most 31 calendar days."""
+    cursor = start
+    while cursor <= end:
+        chunk_end = min(cursor + dt.timedelta(days=30), end)
+        yield cursor, chunk_end
+        cursor = chunk_end + dt.timedelta(days=1)
+
+
+def fetch_chunk(endpoint, start, end, key):
     rows = []
     page = 1
-    while page <= 100:
+    total = None
+    while page <= MAX_PAGES:
         params = {
             "serviceKey": unquote(key),
-            "numOfRows": 1000,
+            "numOfRows": PAGE_SIZE,
             "pageNo": page,
             "MobileOS": "ETC",
             "MobileApp": "EodigallaeLab",
@@ -32,56 +48,118 @@ def fetch(endpoint, start, end, key):
         req = Request(url, headers={"User-Agent": "EodigallaeLab/1.0"})
         with urlopen(req, timeout=60) as response:
             payload = json.loads(response.read().decode("utf-8-sig"))
-        header = payload.get("response", {}).get("header", {})
-        code = str(header.get("resultCode", "0000"))
+
+        response_data = payload.get("response")
+        if not isinstance(response_data, dict):
+            raise RuntimeError(f"{endpoint} {start}~{end}: response object missing: {payload}")
+        header = response_data.get("header", {})
+        code = str(header.get("resultCode", ""))
         if code not in ("0000", "00"):
-            raise RuntimeError(f"{endpoint}: API {code} {header.get('resultMsg', '')}")
-        body = payload.get("response", {}).get("body", {})
+            raise RuntimeError(
+                f"{endpoint} {start}~{end}: API {code or 'UNKNOWN'} "
+                f"{header.get('resultMsg', 'No result message')}"
+            )
+
+        body = response_data.get("body", {})
+        if not isinstance(body, dict):
+            raise RuntimeError(f"{endpoint} {start}~{end}: response body missing")
         items = body.get("items", {})
         batch = items.get("item", []) if isinstance(items, dict) else items
+        if batch is None:
+            batch = []
         if isinstance(batch, dict):
             batch = [batch]
-        if not batch:
-            break
+        if not isinstance(batch, list):
+            raise RuntimeError(f"{endpoint} {start}~{end}: unexpected items format")
+
+        if total is None:
+            total = int(body.get("totalCount", 0) or 0)
         rows.extend(batch)
-        total = int(body.get("totalCount", len(rows)) or len(rows))
-        if len(rows) >= total or len(batch) < 1000:
+        print(
+            f"  {endpoint} {start}~{end}: page {page}, "
+            f"{len(batch)} rows (totalCount={total})"
+        )
+
+        if not batch or len(rows) >= total or len(batch) < PAGE_SIZE:
             break
         page += 1
+    else:
+        raise RuntimeError(f"{endpoint} {start}~{end}: exceeded {MAX_PAGES} pages")
+
+    if total and len(rows) < total:
+        raise RuntimeError(
+            f"{endpoint} {start}~{end}: incomplete pagination "
+            f"({len(rows)} of {total} rows)"
+        )
     return rows
+
+
+def fetch(endpoint, start, end, key):
+    all_rows = []
+    for chunk_start, chunk_end in date_chunks(start, end):
+        print(f"Fetching {endpoint}: {ymd(chunk_start)}~{ymd(chunk_end)}")
+        all_rows.extend(fetch_chunk(endpoint, ymd(chunk_start), ymd(chunk_end), key))
+    return all_rows
+
 
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--start", required=True)
     parser.add_argument("--end", required=True)
     args = parser.parse_args()
+
     key = os.environ.get("TOUR_API_KEY", "").strip()
     if not key:
         raise SystemExit("Missing GitHub Actions secret: TOUR_API_KEY")
-    start = dt.datetime.strptime(args.start, "%Y%m%d").date()
-    end = dt.datetime.strptime(args.end, "%Y%m%d").date()
-    if end < start or (end - start).days > 30:
-        raise SystemExit("Date range must be chronological and no longer than 31 days.")
+
+    try:
+        start = dt.datetime.strptime(args.start, "%Y%m%d").date()
+        end = dt.datetime.strptime(args.end, "%Y%m%d").date()
+    except ValueError as exc:
+        raise SystemExit(f"Dates must use YYYYMMDD format: {exc}")
+
+    today_kst = dt.datetime.now(KST).date()
+    if end < start:
+        raise SystemExit("End date must not be earlier than start date.")
+    if end > today_kst:
+        raise SystemExit(f"End date cannot be in the future (KST today: {ymd(today_kst)}).")
+
+    day_count = (end - start).days + 1
+    print(f"Requested range: {ymd(start)}~{ymd(end)} ({day_count} days)")
     OUT.mkdir(parents=True, exist_ok=True)
-    for level, endpoint in (("district", "locgoRegnVisitrDDList"), ("metro", "metcoRegnVisitrDDList")):
-        records = fetch(endpoint, ymd(start), ymd(end), key)
+
+    for level, endpoint in (
+        ("district", "locgoRegnVisitrDDList"),
+        ("metro", "metcoRegnVisitrDDList"),
+    ):
+        records = fetch(endpoint, start, end, key)
         grouped = {}
         for row in records:
             day = str(row.get("baseYmd", row.get("baseymd", ""))).replace("-", "")
-            if len(day) != 8:
-                continue
-            grouped.setdefault(day, []).append(row)
-        for offset in range((end - start).days + 1):
+            if len(day) == 8 and day.isdigit():
+                grouped.setdefault(day, []).append(row)
+
+        written_rows = 0
+        for offset in range(day_count):
             day = ymd(start + dt.timedelta(days=offset))
+            items = grouped.get(day, [])
             target = OUT / f"{day}-{level}.json"
             data = {
                 "date": day,
                 "level": level,
                 "fetchedAt": dt.datetime.now(dt.timezone.utc).isoformat(),
-                "items": grouped.get(day, []),
+                "items": items,
             }
-            target.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
-            print(f"{target}: {len(data['items'])} rows")
+            target.write_text(
+                json.dumps(data, ensure_ascii=False, separators=(",", ":")) + "\n",
+                encoding="utf-8",
+            )
+            written_rows += len(items)
+        print(
+            f"Completed {level}: {day_count} files, "
+            f"{written_rows} rows across {len(grouped)} dates"
+        )
+
 
 if __name__ == "__main__":
     main()
