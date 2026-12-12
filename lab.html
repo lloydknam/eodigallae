@@ -22,7 +22,7 @@
  </div>
  <div class="actions"><button class="btn" id="load">방문자 데이터 조회</button><button class="btn secondary" id="trendBtn">최근 7일 추이 보기</button></div>
  <p class="hint">인증키는 GitHub Actions 비밀 저장소에서 관리하며, 이 페이지에는 조회 결과만 전달됩니다.</p>
- <div class="status" id="status" role="status">조회할 날짜를 선택한 뒤 방문자 데이터를 불러오세요.</div>
+ <div class="status" id="status" role="status">최근 확인된 제공일(2026-09-02)을 기준으로 조회할 수 있습니다.</div>
 </section>
 <section class="panel"><div class="stats"><div class="stat"><small>표시 지역</small><b id="count">—</b></div><div class="stat"><small>방문자 수 합계*</small><b id="total">—</b></div><div class="stat"><small>최다 방문 지역</small><b id="top">—</b></div></div><p class="hint">* 선택한 행정구역 단위와 방문자 구분 내 지역별 수치 합계입니다. 시도와 시군구 수치는 별도 집계 기준이므로 서로 합산하지 않습니다.</p></section>
 <section class="panel">
@@ -39,7 +39,7 @@
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script>
 (()=> {
- const $=id=>document.getElementById(id),fmt=n=>Number(n||0).toLocaleString("ko-KR",{maximumFractionDigits:0}),now=new Date(),defaultDate=new Date(now.getTime()-3*86400000).toISOString().slice(0,10);
+ const $=id=>document.getElementById(id),fmt=n=>Number(n||0).toLocaleString("ko-KR",{maximumFractionDigits:0}),now=new Date(),defaultDate="2026-09-02";
  $("date").value=defaultDate;
  const map=L.map("map",{scrollWheelZoom:false}).setView([36.25,127.8],7);
  L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:12,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(map);
