@@ -1,0 +1,58 @@
+name: Update tourism visitor data
+
+on:
+  schedule:
+    - cron: "20 19 * * *" # 04:20 KST daily
+  workflow_dispatch:
+    inputs:
+      start_date:
+        description: "시작일 (YYYYMMDD, 비우면 최근 7일)"
+        required: false
+        type: string
+      end_date:
+        description: "종료일 (YYYYMMDD, 비우면 어제)"
+        required: false
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tourism-visitor-data
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Select date range
+        id: dates
+        shell: bash
+        run: |
+          END="${{ inputs.end_date }}"
+          START="${{ inputs.start_date }}"
+          if [ -z "$END" ]; then END=$(date -u -d "yesterday" +%Y%m%d); fi
+          if [ -z "$START" ]; then START=$(date -u -d "$END - 6 days" +%Y%m%d); fi
+          echo "start=$START" >> "$GITHUB_OUTPUT"
+          echo "end=$END" >> "$GITHUB_OUTPUT"
+
+      - name: Fetch Korea Tourism Organization data
+        env:
+          TOUR_API_KEY: ${{ secrets.TOUR_API_KEY }}
+        run: |
+          python3 scripts/fetch_tourism_visitors.py --start "${{ steps.dates.outputs.start }}" --end "${{ steps.dates.outputs.end }}"
+
+      - name: Commit daily JSON data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/visitor/
+          if git diff --cached --quiet; then
+            echo "No visitor data changes."
+          else
+            git commit -m "Update tourism visitor data"
+            git push
+          fi
