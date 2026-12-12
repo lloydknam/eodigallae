@@ -1,6 +1,6 @@
 {
  "week": "2026-W50",
- "updatedAt": "2026-12-11T16:44:01+09:00",
+ "updatedAt": "2026-12-12T16:47:26+09:00",
  "videos": 426,
  "citiesWithData": 229,
  "lists": {
@@ -469,6 +469,27 @@
     }
    },
    {
+    "name": "영월 청령포",
+    "city": "영월군",
+    "province": "강원특별자치도",
+    "cityId": "a32-s8",
+    "spotId": "125785",
+    "kakao": null,
+    "cat": "",
+    "kind": "spot",
+    "n": 48,
+    "views": 2325206,
+    "score": 1791.49,
+    "thumb": "https://i.ytimg.com/vi/nxukV1yfvCA/hqdefault.jpg",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/80/3564080_image2_1.jpg",
+    "video": {
+     "id": "nxukV1yfvCA",
+     "title": "🔥요즘 핫한 영월 여행🔥 관광객은 모르는 현지인 맛집 풀코스 풍자가 직접 완주했습니다. | 또간집 EP.105",
+     "channel": "스튜디오 수제",
+     "views": 1265174
+    }
+   },
+   {
     "name": "순천만국가정원",
     "city": "순천시",
     "province": "전라남도",
@@ -487,27 +508,6 @@
      "title": "멤버랑 둘이서 여행? 쉽지 않아 | 카세로그 Ep.1",
      "channel": "EXO",
      "views": 260902
-    }
-   },
-   {
-    "name": "영월 청령포",
-    "city": "영월군",
-    "province": "강원특별자치도",
-    "cityId": "a32-s8",
-    "spotId": "125785",
-    "kakao": null,
-    "cat": "",
-    "kind": "spot",
-    "n": 46,
-    "views": 2234329,
-    "score": 1584.59,
-    "thumb": "https://i.ytimg.com/vi/nxukV1yfvCA/hqdefault.jpg",
-    "image": "https://tong.visitkorea.or.kr/cms/resource/80/3564080_image2_1.jpg",
-    "video": {
-     "id": "nxukV1yfvCA",
-     "title": "🔥요즘 핫한 영월 여행🔥 관광객은 모르는 현지인 맛집 풀코스 풍자가 직접 완주했습니다. | 또간집 EP.105",
-     "channel": "스튜디오 수제",
-     "views": 1256275
     }
    },
    {
