@@ -60,10 +60,19 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: |
           if [ -n "${{ github.event.inputs.cities }}" ]; then
-            python scripts/collect.py --cities "${{ github.event.inputs.cities }}"
+            python scripts/collect.py --cities "${{ github.event.inputs.cities }}" --tour-max-calls 760
           else
-            python scripts/collect.py --batch "${{ github.event.inputs.batch || '70' }}"
+            python scripts/collect.py --batch "${{ github.event.inputs.batch || '70' }}" --tour-max-calls 760
           fi
+
+      - name: 소개정보·숙박 수집 (KorService2 하루 한도 중 나머지 220회)
+        if: steps.guard.outputs.skip != '1'
+        continue-on-error: true
+        env:
+          TOURAPI_KEY: ${{ secrets.TOURAPI_KEY }}
+          INTRO_MAX_CALLS: "150"
+          STAY_MAX_CALLS: "30"
+        run: python scripts/extras.py
 
       - name: 꾸준한 인기·숨은 핫플 갱신
         if: steps.guard.outputs.skip != '1'

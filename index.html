@@ -825,6 +825,18 @@ img { max-width: 100%; }
   const crowdLevel = (v) => (v >= 70 ? ["혼잡", "busy"] : v >= 40 ? ["보통", "mid"] : ["여유", "calm"]);
   const DOW = ["일", "월", "화", "수", "목", "금", "토"];
   const ymdDate = (ymd) => new Date(+ymd.slice(0, 4), +ymd.slice(4, 6) - 1, +ymd.slice(6, 8));
+  // 소개정보(이용시간·휴무·주차·요금): scripts/extras.py가 채운 spot.info 를 한 줄로
+  function infoHTML(sp) {
+    const i = sp?.info;
+    if (!i) return "";
+    const parts = [];
+    if (i.hours) parts.push(`이용 ${i.hours}`);
+    if (i.closed) parts.push(`휴무 ${i.closed}`);
+    if (i.parking) parts.push(`주차 ${i.parking}`);
+    if (i.fee) parts.push(`요금 ${i.fee}`);
+    if (i.menu) parts.push(`대표메뉴 ${i.menu}`);
+    return parts.length ? `<span class="addr">${esc(parts.join(" · "))}</span>` : "";
+  }
   function crowdHTML(spotId) {
     const days = state.city?.crowd?.[spotId];
     if (!days || !days.length) return "";
@@ -2574,6 +2586,7 @@ img { max-width: 100%; }
             ${s.note ? `<span class="note">${esc(s.note)}</span>` : ""}
             <h4>${esc(sp.name)}${sp.hot ? `<span class="rank hot">요즘 뜨는 ${sp.hot}위</span>` : ""}${sp.rank ? `<span class="rank">인기 ${sp.rank}위</span>` : ""}</h4>
             ${sp.desc ? `<p class="desc">${esc(sp.desc)}</p>` : ""}
+            ${infoHTML(sp)}
             ${crowdHTML(sp.id)}
             <div class="links">
               <a href="${video ? ytWatch(video.id) : ytSearch(state.city.name, sp.name)}" target="_blank" rel="noopener">${video ? "영상 보기" : "영상 찾기"} ↗</a>
@@ -2666,6 +2679,7 @@ img { max-width: 100%; }
           ${s.yt ? `<span class="buzz">최근 영상 ${s.yt.n}편 · 조회 ${fmtViews(s.yt.views)}회</span>` : ""}
           ${crowdHTML(s.id)}
           ${s.desc ? `<p class="desc">${esc(s.desc)}</p>` : ""}
+          ${infoHTML(s)}
           ${v.length > 1 ? `<ul class="vids">${v.slice(1, 4).map((x) => `<li><a href="${ytWatch(x.id)}" target="_blank" rel="noopener">
               <span class="th">${x.thumb ? `<img src="${esc(x.thumb)}" alt="" loading="lazy" onerror="this.remove()">` : ""}</span>
               <span><span class="t">${esc(x.title)}</span><span class="c">${esc(x.channel)} · ${esc(x.published)}${x.views ? ` · 조회 ${fmtViews(x.views)}` : ""}</span></span></a></li>`).join("")}</ul>` : ""}
