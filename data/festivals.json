@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-11",
- "count": 95,
+ "updatedAt": "2026-12-12",
+ "count": 94,
  "items": [
   {
    "id": "tour-3481597",
@@ -168,21 +168,6 @@
    "source": "tour"
   },
   {
-   "id": "tour-3488655",
-   "title": "2026 문화가 있는 날 청춘마이크",
-   "start": "20260312",
-   "end": "20261211",
-   "addr": "전남광주통합특별시 북구 하서로 50 (운암동)",
-   "tel": "062-412-1197",
-   "lat": 35.1814560887758,
-   "lng": 126.884278856104,
-   "image": "https://tong.visitkorea.or.kr/cms/resource/85/4039885_image2_1.jpg",
-   "homepage": null,
-   "cityId": "a5-s4",
-   "city": "북구",
-   "source": "tour"
-  },
-  {
    "id": "tour-3488421",
    "title": "2026 국립극장 쏙쏙들이페스티벌",
    "start": "20260314",
@@ -301,21 +286,6 @@
    "cityId": "a32-s13",
    "city": "춘천시",
    "source": "std"
-  },
-  {
-   "id": "tour-4098134",
-   "title": "유성온날",
-   "start": "20260814",
-   "end": "20261211",
-   "addr": "대전광역시 유성구 온천로 89 (봉명동)",
-   "tel": "042-383-6855042-672-6857",
-   "lat": 36.3548338694,
-   "lng": 127.3478052748,
-   "image": "https://tong.visitkorea.or.kr/cms/resource/30/4098430_image2_1.jpg",
-   "homepage": null,
-   "cityId": "a3-s4",
-   "city": "유성구",
-   "source": "tour"
   },
   {
    "id": "tour-2789700",
@@ -1050,6 +1020,21 @@
    "homepage": null,
    "cityId": "a34-s8",
    "city": "서천군",
+   "source": "tour"
+  },
+  {
+   "id": "tour-2642299",
+   "title": "전주제야축제",
+   "start": "20261231",
+   "end": "20270101",
+   "addr": "전북특별자치도 전주시 완산구 노송광장로 10 (서노송동)",
+   "tel": "063-281-2682",
+   "lat": 35.8240945439,
+   "lng": 127.1480436894,
+   "image": "https://tong.visitkorea.or.kr/cms/resource/16/4257416_image2_1.jpg",
+   "homepage": null,
+   "cityId": "a37-s12",
+   "city": "전주시",
    "source": "tour"
   },
   {
