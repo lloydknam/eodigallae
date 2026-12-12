@@ -50,7 +50,7 @@
  const status=t=>$("status").textContent=t;
  const norm=s=>String(s||"").replace(/특별자치도|특별자치시|특별시|광역시|도|시$/g,"").replace(/\s/g,"").trim();
  const fmtVal=(v)=>fmt(Math.round(Number(v)||0));
- const featureName=f=>f.properties.FULL_NM||((f.properties.SIDO_NM||"")+" "+(f.properties.SIG_KOR_NM||"")).trim();
+ const featureName=f=>f.properties.FULL_NM||f.properties.CTP_KOR_NM||((f.properties.SIDO_NM||"")+" "+(f.properties.SIG_KOR_NM||"")).trim();
  function styleFor(f){
   const name=featureName(f), row=rowMap.get(name)||rowMap.get(norm(name));
   if(!row)return{color:"#fff",weight:.7,fillColor:"#e9eeeb",fillOpacity:.72};
