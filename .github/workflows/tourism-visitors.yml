@@ -34,10 +34,11 @@ jobs:
         run: |
           END="${{ inputs.end_date }}"
           START="${{ inputs.start_date }}"
-          if [ -z "$END" ]; then END=$(date -u -d "yesterday" +%Y%m%d); fi
-          if [ -z "$START" ]; then START=$(date -u -d "$END - 6 days" +%Y%m%d); fi
+          if [ -z "$END" ]; then END=$(TZ=Asia/Seoul date -d "yesterday" +%Y%m%d); fi
+          if [ -z "$START" ]; then START=$(TZ=Asia/Seoul date -d "$END - 6 days" +%Y%m%d); fi
           echo "start=$START" >> "$GITHUB_OUTPUT"
           echo "end=$END" >> "$GITHUB_OUTPUT"
+          echo "Selected KST date range: $START ~ $END"
 
       - name: Fetch Korea Tourism Organization data
         env:
