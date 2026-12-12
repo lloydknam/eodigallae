@@ -1,6 +1,10 @@
 name: Update tourism visitor data
 
 on:
+  push:
+    paths:
+      - "scripts/fetch_tourism_visitors.py"
+      - ".github/workflows/tourism-visitors.yml"
   schedule:
     - cron: "20 19 * * *" # 04:20 KST daily
   workflow_dispatch:
