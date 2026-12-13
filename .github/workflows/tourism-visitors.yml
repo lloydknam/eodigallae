@@ -57,14 +57,16 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/visitor/
+          # 일별 파일만 커밋한다(index.json은 여러 실행이 같이 고쳐서 충돌이 나므로 제외)
+          git add data/visitor/*-district.json data/visitor/*-metro.json
           if git diff --cached --quiet; then
             echo "No visitor data changes."
           else
             git commit -m "Update tourism visitor data"
-            # 여러 실행이 동시에 푸시할 수 있으므로 rebase 후 재시도
             for i in 1 2 3 4 5 6; do
-              git pull --rebase -q origin main && git push && break
+              git checkout -- data/visitor/index.json 2>/dev/null || true
+              if git pull --rebase -q origin main && git push -q; then break; fi
+              git rebase --abort 2>/dev/null || true
               sleep $((i * 3))
             done
           fi
