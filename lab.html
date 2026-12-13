@@ -55,7 +55,7 @@
 (()=> {
  const $=id=>document.getElementById(id),fmt=n=>Number(n||0).toLocaleString("ko-KR",{maximumFractionDigits:0}),now=new Date(),defaultDate="2026-09-02";
  let dateList=[];
- const map=L.map("map",{scrollWheelZoom:false,zoomControl:false,minZoom:6,maxBounds:[[32.8,123.8],[38.7,131.3]],maxBoundsViscosity:1}).setView([36.25,127.8],7);L.control.zoom({position:"topleft"}).addTo(map);
+ const map=L.map("map",{scrollWheelZoom:false,zoomControl:false,minZoom:6,maxBounds:[[32.8,123.8],[38.7,131.3]],maxBoundsViscosity:1}).setView([36.25,127.8],7);L.control.zoom({position:"bottomright"}).addTo(map);
  // 배경 타일 없이 행정구역 경계만 표시(해역 경계선·주변국 지도 제거)
  const geoLayer=L.geoJSON(null,{style:f=>styleFor(f),onEachFeature:(f,l)=>l.on("click",()=>showPopup(f,l))}).addTo(map);
  const coastLayer=L.geoJSON(null,{style:()=>({color:"#6f8078",weight:1.1,fill:false}),interactive:false}).addTo(map);
@@ -196,7 +196,7 @@
  $("allView").onclick=()=>{const b=geoLayer.getBounds();if(b.isValid())map.fitBounds(b,{padding:[12,12]})};
  $("resetView").onclick=()=>map.setView([36.25,127.8],7);
  let playing=false;
- async function drawDate(ymd){const t0=progressStart();try{const date=toDash(ymd),level=$("level").value,cat=$("category").value;await loadGeo();const raw=await fetchCached(date,level);const rows=selectedRows(raw,level,cat);if(rows.length)setRows(rows,level,date)}finally{progressDone(t0)}}
+ async function drawDate(ymd){const date=toDash(ymd),level=$("level").value,cat=$("category").value;await loadGeo();const raw=await fetchCached(date,level);const rows=selectedRows(raw,level,cat);if(rows.length)setRows(rows,level,date)}
  function stopPlay(){playing=false;$("playBtn").textContent="▶ 재생"}
  async function playAll(){
   if(!dateList.length)return;
