@@ -118,14 +118,14 @@
   }
   return [...groups.values()].sort((a,b)=>b.value-a.value);
  }
- function setRows(rows,level,date){
+ function setRows(rows,level,date,keepView){
   currentRows=rows;rowMap=new Map();rowByCode=new Map();rowByKey=new Map();
   for(const r of rows){rowMap.set(r.name,r);rowMap.set(norm(r.name),r);if(r.code)rowByCode.set(r.code,r);if(r.district)rowByKey.set(r.sido+"|"+r.district,r)}
   selectedFeature=null;
   const geo=level==="district"?geoDistrict:geoMetro;
   geoLayer.clearLayers();geoLayer.addData(geo);geoLayer.setStyle(styleFor);
   coastLayer.clearLayers();coastLayer.addData(geoMetro);
-  const bounds=geoLayer.getBounds();if(bounds.isValid())map.fitBounds(bounds,{padding:[12,12]});
+  if(!keepView){const bounds=geoLayer.getBounds();if(bounds.isValid())map.fitBounds(bounds,{padding:[12,12]})}
   $("count").textContent=fmt(rows.length)+"곳";
   $("total").textContent=fmtVal(rows.reduce((a,b)=>a+b.value,0));
   $("top").textContent=rows[0]?.name.split(" ").slice(-1)[0]||"—";
@@ -196,7 +196,7 @@
  $("allView").onclick=()=>{const b=geoLayer.getBounds();if(b.isValid())map.fitBounds(b,{padding:[12,12]})};
  $("resetView").onclick=()=>map.setView([36.25,127.8],7);
  let playing=false;
- async function drawDate(ymd){const date=toDash(ymd),level=$("level").value,cat=$("category").value;await loadGeo();const raw=await fetchCached(date,level);const rows=selectedRows(raw,level,cat);if(rows.length)setRows(rows,level,date)}
+ async function drawDate(ymd){const date=toDash(ymd),level=$("level").value,cat=$("category").value;await loadGeo();const raw=await fetchCached(date,level);const rows=selectedRows(raw,level,cat);if(rows.length)setRows(rows,level,date,true)}
  function stopPlay(){playing=false;$("playBtn").textContent="▶ 재생"}
  async function playAll(){
   if(!dateList.length)return;
@@ -228,6 +228,7 @@
  const strip=$("dstrip");
  strip.addEventListener("pointerdown",stopPlay);
  const WK=["일","월","화","수","목","금","토"];
+ const HOL={"20260101":"신정","20260216":"설 연휴","20260217":"설날","20260218":"설 연휴","20260301":"삼일절","20260302":"대체공휴일","20260505":"어린이날","20260524":"부처님오신날","20260525":"대체공휴일","20260603":"지방선거","20260606":"현충일","20260815":"광복절","20260817":"대체공휴일","20260924":"추석 연휴","20260925":"추석","20260926":"추석 연휴","20261003":"개천절","20261005":"대체공휴일","20261009":"한글날","20261225":"성탄절"};
  const fmtLabel=d=>{const y=+d.slice(0,4),m=+d.slice(4,6),dd=+d.slice(6,8);return y+"."+String(m).padStart(2,"0")+"."+String(dd).padStart(2,"0")+" ("+WK[new Date(y,m-1,dd).getDay()]+")"};
  const toDash=d=>d.slice(0,4)+"-"+d.slice(4,6)+"-"+d.slice(6,8);
  function chipAt(){
@@ -236,7 +237,7 @@
   return best;
  }
  function markChip(c){strip.querySelectorAll(".dchip").forEach(x=>{x.classList.toggle("on",x===c);x.setAttribute("aria-selected",x===c)})}
- function previewDate(ymd){$("dlabel").textContent=fmtLabel(ymd)}
+ function previewDate(ymd){const l=$("dlabel");l.textContent=fmtLabel(ymd)+(HOL[ymd]?" · "+HOL[ymd]:"");l.style.color=HOL[ymd]?"#d4382f":""}
  function selectDate(ymd,{load=true}={}){
   $("date").value=toDash(ymd);
   previewDate(ymd);
