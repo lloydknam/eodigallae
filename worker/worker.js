@@ -12,6 +12,9 @@
 //   TELEGRAM_TOKEN    (제보용) 텔레그램 봇 토큰
 //   TELEGRAM_CHAT_ID  (제보용) 제보를 받을 채팅 ID
 //   ODII_KEY          한국관광공사 오디(Odii) 오디오 가이드 인증키 (공공데이터포털)
+//   GH_TOKEN          (인파지도 실행용) lloydknam/eodigallae 저장소의 actions:write 권한 토큰
+//
+// 예약 작업(Cron Triggers): */10 * * * *  → 인파지도(live.yml) 워크플로를 10분마다 직접 실행시킨다.
 //
 // 카카오 정책: 장소 좌표·주소는 저장하지 않고 요청 때마다 실시간으로 조회해 바로 돌려준다.
 
@@ -141,6 +144,25 @@ async function handleVideo(env, url) {
   };
 }
 
+// 인파지도 워크플로를 직접 실행시킨다. GitHub 예약 실행은 몇 시간씩 밀리는 일이 있어서 Cron으로 보완한다.
+// 실행 중이거나 대기 중인 실행이 있으면 건너뛴다(같은 concurrency 그룹은 새 실행이 이전 루프를 끊기 때문).
+const GH_REPO = "lloydknam/eodigallae";
+const LIVE_WF = "live.yml";
+async function dispatchLive(env) {
+  if (!env.GH_TOKEN) return { skipped: "GH_TOKEN이 없어요." };
+  const H = { Authorization: `Bearer ${env.GH_TOKEN}`, Accept: "application/vnd.github+json",
+              "X-GitHub-Api-Version": "2022-11-28", "User-Agent": "eodigallae-worker" };
+  const base = `https://api.github.com/repos/${GH_REPO}/actions/workflows/${LIVE_WF}`;
+  const count = async (status) => {
+    const r = await fetch(`${base}/runs?status=${status}&per_page=1`, { headers: H });
+    return r.ok ? (await r.json()).total_count || 0 : 0;
+  };
+  if ((await count("in_progress")) + (await count("queued"))) return { skipped: "이미 실행 중" };
+  const r = await fetch(`${base}/dispatches`, { method: "POST",
+    headers: { ...H, "Content-Type": "application/json" }, body: JSON.stringify({ ref: "main" }) });
+  return { dispatched: r.status };   // 성공하면 204
+}
+
 async function handleReport(env, body) {
   const clean = (s, n) => String(s || "").replace(/[<>]/g, "").trim().slice(0, n);
   if (body.website) return { ok: true };   // 스팸 봇용 숨은 칸
@@ -238,6 +260,11 @@ async function handleStory(env, { mapX, mapY, radius, keyword }) {
 }
 
 export default {
+  // Cron Triggers: 10분마다 인파지도 실행
+  async scheduled(event, env, ctx) {
+    ctx.waitUntil(dispatchLive(env).then((r) => console.log("live dispatch", JSON.stringify(r))));
+  },
+
   async fetch(request, env, ctx) {
     const origin = request.headers.get("Origin") || "";
     if (request.method === "OPTIONS") return new Response(null, { headers: cors(origin) });
