@@ -20,6 +20,7 @@
  <div class="sectionhead"><h2 id="mapTitle">전국 시군구 방문자 분포</h2><span id="mapDate">시군구 기준</span></div>
  <div class="mapwrap">
   <div id="map" aria-label="전국 시군구별 방문자 분포 지도"></div>
+  <div class="zoomctl" style="position:absolute;right:10px;top:50%;transform:translateY(-50%);z-index:900;display:flex;flex-direction:column;background:#fff;border-radius:6px;box-shadow:0 1px 5px rgba(0,0,0,.25);overflow:hidden"><button id="zin" aria-label="확대" style="width:34px;height:34px;border:0;background:#fff;font-size:20px;line-height:1;cursor:pointer">+</button><button id="zout" aria-label="축소" style="width:34px;height:34px;border:0;border-top:1px solid #ccc;background:#fff;font-size:20px;line-height:1;cursor:pointer">−</button></div>
   <div class="mload" id="mload" hidden><div class="mload-box"><div class="mload-txt">방문자 데이터 불러오는 중…</div><div class="pbar"><div class="pfill" id="mfill"></div></div></div></div>
   <div class="mapctl left">
    <div class="seg" id="segLevel" role="group" aria-label="지도 단위"><button data-v="district" class="on">시군구</button><button data-v="metro">시도</button></div>
@@ -55,7 +56,7 @@
 (()=> {
  const $=id=>document.getElementById(id),fmt=n=>Number(n||0).toLocaleString("ko-KR",{maximumFractionDigits:0}),now=new Date(),defaultDate="2026-09-02";
  let dateList=[];
- const map=L.map("map",{scrollWheelZoom:false,zoomControl:false,minZoom:6,maxBounds:[[32.8,123.8],[38.7,131.3]],maxBoundsViscosity:1}).setView([36.25,127.8],7);L.control.zoom({position:"bottomright"}).addTo(map);
+ const map=L.map("map",{scrollWheelZoom:false,zoomControl:false,minZoom:6,maxBounds:[[32.8,123.8],[38.7,131.3]],maxBoundsViscosity:1}).setView([36.25,127.8],7);$("zin").onclick=()=>map.zoomIn();$("zout").onclick=()=>map.zoomOut();
  // 배경 타일 없이 행정구역 경계만 표시(해역 경계선·주변국 지도 제거)
  const geoLayer=L.geoJSON(null,{style:f=>styleFor(f),onEachFeature:(f,l)=>l.on("click",()=>showPopup(f,l))}).addTo(map);
  const coastLayer=L.geoJSON(null,{style:()=>({color:"#6f8078",weight:1.1,fill:false}),interactive:false}).addTo(map);
