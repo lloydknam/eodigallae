@@ -48,7 +48,7 @@
 (()=> {
  const $=id=>document.getElementById(id),fmt=n=>Number(n||0).toLocaleString("ko-KR",{maximumFractionDigits:0}),now=new Date(),defaultDate="2026-09-02";
  let dateList=[];
- const map=L.map("map",{scrollWheelZoom:false,zoomControl:false}).setView([36.25,127.8],7);L.control.zoom({position:"bottomright"}).addTo(map);
+ const map=L.map("map",{scrollWheelZoom:false,zoomControl:false,minZoom:6,maxBounds:[[32.8,123.8],[38.7,131.3]],maxBoundsViscosity:1}).setView([36.25,127.8],7);L.control.zoom({position:"bottomright"}).addTo(map);
  L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:12,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(map);
  const geoLayer=L.geoJSON(null,{style:f=>styleFor(f),onEachFeature:(f,l)=>l.on("click",()=>showPopup(f,l))}).addTo(map);
  let geoDistrict=null,geoMetro=null,currentRows=[],rowMap=new Map(),rowByCode=new Map(),rowByKey=new Map(),selectedFeature=null,viewBounds=null;
