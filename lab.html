@@ -246,7 +246,7 @@
  }
  function centerChip(c,smooth){if(c)strip.scrollTo({left:c.offsetLeft+c.offsetWidth/2-strip.clientWidth/2,behavior:smooth?"smooth":"auto"})}
  function buildStrip(list){
-  strip.innerHTML=list.map(d=>`<button class="dchip" data-d="${d}" role="option" aria-selected="false"><b>${d.slice(6,8)}</b>${d.slice(0,4)}.${d.slice(4,6)}</button>`).join("");
+  strip.innerHTML=list.map(d=>`<button class="dchip" data-d="${d}" role="option" aria-selected="false"><b>${d.slice(6,8)}</b></button>`).join("");
   strip.querySelectorAll(".dchip").forEach(c=>c.onclick=()=>{centerChip(c,true)});
  }
  let scrollTimer=null,lastPicked=null;
