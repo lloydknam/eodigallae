@@ -171,6 +171,8 @@ def main():
             day = ymd(start + dt.timedelta(days=offset))
             items = grouped.get(day, [])
             target = OUT / f"{day}-{level}.json"
+            if not items:          # 자료가 없는 날은 파일을 만들지 않는다(빈 날짜가 선택지에 뜨지 않게)
+                continue
             data = {
                 "date": day,
                 "level": level,
@@ -188,5 +190,19 @@ def main():
         )
 
 
+def update_index():
+    """실제 자료가 있는 날짜 목록을 data/visitor/index.json으로 남긴다(실험실 날짜 선택용)."""
+    dates = set()
+    for f in OUT.glob("*-district.json"):
+        try:
+            if json.loads(f.read_text(encoding="utf-8")).get("items"):
+                dates.add(f.name.split("-")[0])
+        except (OSError, ValueError):
+            continue
+    payload = {"dates": sorted(dates), "updatedAt": dt.datetime.now(dt.timezone.utc).isoformat()}
+    (OUT / "index.json").write_text(json.dumps(payload, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
+
+
 if __name__ == "__main__":
     main()
+    update_index()
