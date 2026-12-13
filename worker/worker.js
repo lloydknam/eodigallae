@@ -153,14 +153,15 @@ async function dispatchLive(env) {
   const H = { Authorization: `Bearer ${env.GH_TOKEN}`, Accept: "application/vnd.github+json",
               "X-GitHub-Api-Version": "2022-11-28", "User-Agent": "eodigallae-worker" };
   const base = `https://api.github.com/repos/${GH_REPO}/actions/workflows/${LIVE_WF}`;
-  const count = async (status) => {
-    const r = await fetch(`${base}/runs?status=${status}&per_page=1`, { headers: H });
-    return r.ok ? (await r.json()).total_count || 0 : 0;
-  };
-  if ((await count("in_progress")) + (await count("queued"))) return { skipped: "이미 실행 중" };
+  // 최근 실행 5건 중 20분 안에 시작했고 아직 안 끝난 것이 있으면 건너뛴다(멈춰 버린 실행이 영영 막지 않도록 20분 제한).
+  const lr = await fetch(`${base}/runs?per_page=5`, { headers: H });
+  if (!lr.ok) return { error: `실행 목록 조회 실패 ${lr.status}`, body: (await lr.text()).slice(0, 200) };
+  const runs = (await lr.json()).workflow_runs || [];
+  const busy = runs.find((x) => x.status !== "completed" && Date.now() - Date.parse(x.created_at) < 20 * 60e3);
+  if (busy) return { skipped: "이미 실행 중", run: busy.id, status: busy.status, at: busy.created_at };
   const r = await fetch(`${base}/dispatches`, { method: "POST",
     headers: { ...H, "Content-Type": "application/json" }, body: JSON.stringify({ ref: "main" }) });
-  return { dispatched: r.status };   // 성공하면 204
+  return r.status === 204 ? { dispatched: 204 } : { error: `실행 요청 실패 ${r.status}`, body: (await r.text()).slice(0, 200) };
 }
 
 async function handleReport(env, body) {
