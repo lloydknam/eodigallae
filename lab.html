@@ -252,7 +252,7 @@
   return best;
  }
  function markChip(c){strip.querySelectorAll(".dchip").forEach(x=>{x.classList.toggle("on",x===c);x.setAttribute("aria-selected",x===c)})}
- function previewDate(ymd){const l=$("dlabel");l.textContent=fmtLabel(ymd)+(HOL[ymd]?" · "+HOL[ymd]:"");l.style.color=HOL[ymd]?"#d4382f":""}
+ function previewDate(ymd){const l=$("dlabel");l.textContent=fmtLabel(ymd)+(HOL[ymd]?" · "+HOL[ymd]:"");const red=HOL[ymd]||new Date(+ymd.slice(0,4),+ymd.slice(4,6)-1,+ymd.slice(6,8)).getDay()===0;l.style.color=red?"#d4382f":""}
  function selectDate(ymd,{load=true}={}){
   $("date").value=toDash(ymd);
   previewDate(ymd);
