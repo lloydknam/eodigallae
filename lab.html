@@ -55,6 +55,7 @@
  const map=L.map("map",{scrollWheelZoom:false,zoomControl:false,minZoom:6,maxBounds:[[32.8,123.8],[38.7,131.3]],maxBoundsViscosity:1}).setView([36.25,127.8],7);L.control.zoom({position:"topleft"}).addTo(map);
  // 배경 타일 없이 행정구역 경계만 표시(해역 경계선·주변국 지도 제거)
  const geoLayer=L.geoJSON(null,{style:f=>styleFor(f),onEachFeature:(f,l)=>l.on("click",()=>showPopup(f,l))}).addTo(map);
+ const coastLayer=L.geoJSON(null,{style:()=>({color:"#6f8078",weight:1.1,fill:false}),interactive:false}).addTo(map);
  let geoDistrict=null,geoMetro=null,currentRows=[],rowMap=new Map(),rowByCode=new Map(),rowByKey=new Map(),selectedFeature=null,viewBounds=null;
  const status=t=>$("status").textContent=t;
  const norm=s=>String(s||"").replace(/특별자치도|특별자치시|특별시|광역시|도|시$/g,"").replace(/\s/g,"").trim();
@@ -118,6 +119,7 @@
   selectedFeature=null;
   const geo=level==="district"?geoDistrict:geoMetro;
   geoLayer.clearLayers();geoLayer.addData(geo);geoLayer.setStyle(styleFor);
+  coastLayer.clearLayers();coastLayer.addData(geoMetro);
   const bounds=geoLayer.getBounds();if(bounds.isValid())map.fitBounds(bounds,{padding:[12,12]});
   $("count").textContent=fmt(rows.length)+"곳";
   $("total").textContent=fmtVal(rows.reduce((a,b)=>a+b.value,0));
