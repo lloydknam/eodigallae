@@ -201,7 +201,9 @@
  async function playAll(){
   if(!dateList.length)return;
   playing=true;$("playBtn").textContent="■ 정지";
-  for(const d of dateList){
+  const cur=strip.querySelector(".dchip.on")?.dataset.d;
+  let start=cur?dateList.indexOf(cur):-1;if(start<0)start=0;
+  for(const d of dateList.slice(start)){
    if(!playing)break;
    const c=strip.querySelector(`.dchip[data-d="${d}"]`);markChip(c);centerChip(c,true);
    selectDate(d,{load:false});
