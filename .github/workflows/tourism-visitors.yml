@@ -42,7 +42,26 @@ jobs:
           END="${{ inputs.end_date }}"
           START="${{ inputs.start_date }}"
           if [ -z "$END" ]; then END=$(TZ=Asia/Seoul date -d "yesterday" +%Y%m%d); fi
-          if [ -z "$START" ]; then START=$(TZ=Asia/Seoul date -d "$END - 6 days" +%Y%m%d); fi
+          if [ -z "$START" ]; then
+            # 자동 실행: 저장된 마지막 날짜 다음 날부터 어제까지 받는다(빠진 날짜를 자동으로 메운다)
+            # 한 번에 최대 90일까지만 거슬러 올라간다
+            START=$(python3 - "$END" <<'PY'
+          import datetime as dt
+          import json
+          import sys
+
+          end = dt.datetime.strptime(sys.argv[1], "%Y%m%d").date()
+          floor = end - dt.timedelta(days=90)
+          try:
+              with open("data/visitor/index.json", encoding="utf-8") as f:
+                  last = max(json.load(f)["dates"])
+              start = dt.datetime.strptime(last, "%Y%m%d").date() + dt.timedelta(days=1)
+          except (OSError, ValueError, KeyError):
+              start = end - dt.timedelta(days=6)
+          print(min(max(start, floor), end).strftime("%Y%m%d"))
+          PY
+          )
+          fi
           echo "start=$START" >> "$GITHUB_OUTPUT"
           echo "end=$END" >> "$GITHUB_OUTPUT"
           echo "Selected KST date range: $START ~ $END"
@@ -53,20 +72,27 @@ jobs:
         run: |
           python3 scripts/fetch_tourism_visitors.py --start "${{ steps.dates.outputs.start }}" --end "${{ steps.dates.outputs.end }}"
 
-      - name: Commit daily JSON data
+      - name: Commit daily JSON data and date index
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          # 일별 파일만 커밋한다(index.json은 여러 실행이 같이 고쳐서 충돌이 나므로 제외)
+          # 일별 파일을 먼저 커밋하고, pull 후에 index.json(실험실 날짜 목록)을 현재 파일 기준으로 다시 만든다
           git add data/visitor/*-district.json data/visitor/*-metro.json
           if git diff --cached --quiet; then
             echo "No visitor data changes."
-          else
-            git commit -m "Update tourism visitor data"
-            for i in 1 2 3 4 5 6; do
-              git checkout -- data/visitor/index.json 2>/dev/null || true
-              if git pull --rebase -q origin main && git push -q; then break; fi
-              git rebase --abort 2>/dev/null || true
-              sleep $((i * 3))
-            done
+            git checkout -- data/visitor/index.json 2>/dev/null || true
+            exit 0
           fi
+          git commit -m "Update tourism visitor data"
+          git checkout -- data/visitor/index.json 2>/dev/null || true
+          for i in 1 2 3 4 5 6; do
+            if git pull --rebase -q origin main; then
+              python3 -c "import sys; sys.path.insert(0, 'scripts'); import fetch_tourism_visitors as f; f.update_index()"
+              git add data/visitor/index.json
+              if ! git diff --cached --quiet; then git commit -q -m "Update visitor date index"; fi
+              if git push -q; then exit 0; fi
+            fi
+            git rebase --abort 2>/dev/null || true
+            sleep $((i * 3))
+          done
+          exit 1
