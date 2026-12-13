@@ -30,7 +30,7 @@
   </div>
   <div class="datebar" aria-label="기준일 선택">
    <div class="dlabel" id="dlabel">—</div>
-   <div class="drow"><button class="dnav" id="dprev" aria-label="이전 날짜">‹</button><div class="dstrip" id="dstrip" role="listbox" aria-label="기준일 목록"></div><button class="dnav" id="dnext" aria-label="다음 날짜">›</button></div>
+   <div class="drow"><button class="dnav" id="dprevM" aria-label="이전 달">«</button><button class="dnav" id="dprev" aria-label="이전 날짜">‹</button><div class="dstrip" id="dstrip" role="listbox" aria-label="기준일 목록"></div><button class="dnav" id="dnext" aria-label="다음 날짜">›</button><button class="dnav" id="dnextM" aria-label="다음 달">»</button></div>
   </div>
  </div>
  <div class="maptools"><button class="chip active" id="allView">전국 보기</button><button class="chip" id="resetView">지도 초기화</button></div>
@@ -218,6 +218,19 @@
   if(i<0||i>=list.length)return;
   centerChip(list[i],true);
  }
+ function stepMonth(delta){
+  stopPlay();
+  const cur=strip.querySelector(".dchip.on");if(!cur)return;
+  const d=cur.dataset.d,y=+d.slice(0,4),m=+d.slice(4,6),dd=+d.slice(6,8);
+  const t=new Date(y,m-1+delta,1),ty=t.getFullYear(),tm=t.getMonth()+1;
+  const last=new Date(ty,tm,0).getDate();
+  const target=+(ty+String(tm).padStart(2,"0")+String(Math.min(dd,last)).padStart(2,"0"));
+  let best=null,bd=Infinity;
+  for(const c of strip.querySelectorAll(".dchip")){const diff=Math.abs(+c.dataset.d-target);if(diff<bd){bd=diff;best=c}}
+  if(best&&best!==cur)centerChip(best,true);
+ }
+ $("dprevM").onclick=()=>stepMonth(-1);
+ $("dnextM").onclick=()=>stepMonth(1);
  $("dprev").onclick=()=>stepDate(-1);
  $("dnext").onclick=()=>stepDate(1);
  function setSeg(id,btn,key){stopPlay();document.querySelectorAll("#"+id+" button").forEach(x=>x.classList.toggle("on",x===btn));$(key).value=btn.dataset.v;runLoad()}
