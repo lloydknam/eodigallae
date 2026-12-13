@@ -44,13 +44,14 @@
  const map=L.map("map",{scrollWheelZoom:false}).setView([36.25,127.8],7);
  L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:12,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(map);
  const geoLayer=L.geoJSON(null,{style:f=>styleFor(f),onEachFeature:(f,l)=>l.on("click",()=>showPopup(f,l))}).addTo(map);
- let geoDistrict=null,geoMetro=null,currentRows=[],rowMap=new Map(),selectedFeature=null,viewBounds=null;
+ let geoDistrict=null,geoMetro=null,currentRows=[],rowMap=new Map(),rowByCode=new Map(),rowByKey=new Map(),selectedFeature=null,viewBounds=null;
  const status=t=>$("status").textContent=t;
  const norm=s=>String(s||"").replace(/특별자치도|특별자치시|특별시|광역시|도|시$/g,"").replace(/\s/g,"").trim();
  const fmtVal=(v)=>fmt(Math.round(Number(v)||0));
  const featureName=f=>f.properties.FULL_NM||f.properties.CTP_KOR_NM||((f.properties.SIDO_NM||"")+" "+(f.properties.SIG_KOR_NM||"")).trim();
+ function rowFor(f){const p=f.properties,code=p.SIG_CD||p.CTPRVN_CD||"";return rowByCode.get(code)||rowByKey.get((p.CTPRVN_CD||"")+"|"+(p.SIG_KOR_NM||""))||rowMap.get(featureName(f))||rowMap.get(norm(featureName(f)))}
  function styleFor(f){
-  const name=featureName(f), row=rowMap.get(name)||rowMap.get(norm(name));
+  const name=featureName(f), row=rowFor(f);
   if(!row)return{color:"#fff",weight:.7,fillColor:"#e9eeeb",fillOpacity:.72};
   const vals=currentRows.map(x=>x.value).filter(v=>v>0).sort((a,b)=>a-b),max=vals[vals.length-1]||1;
   const p=Math.sqrt(row.value/max);
@@ -58,7 +59,7 @@
   return{color:"#fff",weight:selectedFeature===name?2.5:.8,fillColor:fill,fillOpacity:selectedFeature===name?1:.9};
  }
  function showPopup(f,l){
-  const name=featureName(f),r=rowMap.get(name)||rowMap.get(norm(name));
+  const name=featureName(f),r=rowFor(f);
   if(!r){l.bindPopup("<b>"+name+"</b><br>해당 날짜의 방문자 자료가 없습니다.").openPopup();return}
   selectedFeature=name;geoLayer.setStyle(styleFor);
   l.bindPopup("<b>"+name+"</b><br>방문자 수 <strong>"+fmtVal(r.value)+"명</strong><br><span style='color:#697582'>"+r.parts.map(x=>x.name+" "+fmtVal(x.value)+"명").join("<br>")+"</span><br><small>"+$("date").value+"</small>").openPopup();
@@ -93,7 +94,7 @@
    if(cat!=="all"&&!category.includes(cat))continue;
    const name=level==="metro"?area:(area+" "+district).trim();
    if(!name||name===area&&!district&&level==="district")continue;
-   const key=name,old=groups.get(key)||{name,area,value:0,parts:[]};
+   const key=name,old=groups.get(key)||{name,area,district,code:level==="metro"?String(r.areaCode??""):String(r.signguCode??""),sido:String(r.signguCode??"").slice(0,2),value:0,parts:[]};
    old.value+=value;
    const p=old.parts.find(x=>x.name===category);if(p)p.value+=value;else old.parts.push({name:category||"구분 미상",value});
    groups.set(key,old);
@@ -101,8 +102,8 @@
   return [...groups.values()].sort((a,b)=>b.value-a.value);
  }
  function setRows(rows,level,date){
-  currentRows=rows;rowMap=new Map();
-  for(const r of rows){rowMap.set(r.name,r);rowMap.set(norm(r.name),r)}
+  currentRows=rows;rowMap=new Map();rowByCode=new Map();rowByKey=new Map();
+  for(const r of rows){rowMap.set(r.name,r);rowMap.set(norm(r.name),r);if(r.code)rowByCode.set(r.code,r);if(r.district)rowByKey.set(r.sido+"|"+r.district,r)}
   selectedFeature=null;
   const geo=level==="district"?geoDistrict:geoMetro;
   geoLayer.clearLayers();geoLayer.addData(geo);geoLayer.setStyle(styleFor);
