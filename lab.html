@@ -225,7 +225,8 @@
 
  // 날짜 줄: 밀면 가운데 칩이 기준일이 되고, 멈추면 그 날짜로 지도를 다시 그린다
  const strip=$("dstrip");
- const fmtLabel=d=>d.slice(0,4)+"."+d.slice(4,6)+"."+d.slice(6,8);
+ const WK=["일","월","화","수","목","금","토"];
+ const fmtLabel=d=>{const y=+d.slice(0,4),m=+d.slice(4,6),dd=+d.slice(6,8);return y+"."+String(m).padStart(2,"0")+"."+String(dd).padStart(2,"0")+" ("+WK[new Date(y,m-1,dd).getDay()]+")"};
  const toDash=d=>d.slice(0,4)+"-"+d.slice(4,6)+"-"+d.slice(6,8);
  function chipAt(){
   const center=strip.scrollLeft+strip.clientWidth/2;let best=null,bd=Infinity;
