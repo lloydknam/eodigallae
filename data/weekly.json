@@ -1,6 +1,6 @@
 {
  "week": "2026-W50",
- "updatedAt": "2026-12-13T12:54:56+09:00",
+ "updatedAt": "2026-12-14T14:46:48+09:00",
  "videos": 426,
  "citiesWithData": 229,
  "lists": {
@@ -574,24 +574,24 @@
     }
    },
    {
-    "name": "수원 화성",
-    "city": "수원시",
-    "province": "경기도",
-    "cityId": "a31-s13",
-    "spotId": "125555",
+    "name": "광한루원",
+    "city": "남원시",
+    "province": "전북특별자치도",
+    "cityId": "a37-s4",
+    "spotId": "126397",
     "kakao": null,
     "cat": "",
     "kind": "spot",
-    "n": 40,
-    "views": 874464,
-    "score": 1173.78,
-    "thumb": "https://i.ytimg.com/vi/8vhQcHtxoas/hqdefault.jpg",
-    "image": "https://tong.visitkorea.or.kr/cms/resource_photo/97/3478597_image2_1.jpg",
+    "n": 44,
+    "views": 339084,
+    "score": 1152.62,
+    "thumb": "https://i.ytimg.com/vi/Ko0n55ZNM4k/hqdefault.jpg",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/15/4060015_image2_1.jpg",
     "video": {
-     "id": "8vhQcHtxoas",
-     "title": "요즘 핫플 수원화성 vs 다른 성곽: 무엇이 이 요새를 최강으로 만들었나?",
-     "channel": "3D 역사 이렇게 쉬울수가",
-     "views": 237080
+     "id": "Ko0n55ZNM4k",
+     "title": "나 혼자 1박2일 남원여행 🦆 이래서 다들 남원 남원 했군요 나 왜 이제야 갔을까 (너무조아;;;) | 명문제과,현식당,남원예촌,그랑깨,광한루원",
+     "channel": "헤르미 hermiona",
+     "views": 113911
     }
    }
   ],
@@ -908,36 +908,15 @@
     "cat": "",
     "kind": "spot",
     "n": 21,
-    "views": 35703,
-    "score": 432.35,
+    "views": 36565,
+    "score": 422.91,
     "thumb": "https://i.ytimg.com/vi/53iTW4RBv0E/hqdefault.jpg",
     "image": "https://tong.visitkorea.or.kr/cms/resource/34/4057234_image2_1.jpg",
     "video": {
      "id": "53iTW4RBv0E",
      "title": "불갑산상사화축제 전남 영광 가볼만한곳 불갑사 전국노래자랑 가수 라인업 일정",
      "channel": "All Trip 호미숙 여행작가",
-     "views": 6873
-    }
-   },
-   {
-    "name": "수선사",
-    "city": "산청군",
-    "province": "경상남도",
-    "cityId": "a36-s9",
-    "spotId": "2661541",
-    "kakao": "1882623780",
-    "cat": "",
-    "kind": "spot",
-    "n": 21,
-    "views": 66911,
-    "score": 381.4,
-    "thumb": "https://i.ytimg.com/vi/vMHAClEKpXM/hqdefault.jpg",
-    "image": "https://tong.visitkorea.or.kr/cms/resource/41/3491141_image2_1.jpg",
-    "video": {
-     "id": "vMHAClEKpXM",
-     "title": "지금 당장 가봐야 할 가장 아름다운 사찰 /8월 국내여행지 추천 /사찰여행 /국내여행 추천 /산청여행 /경남여행 #8월국내여행지추천 #국내여행 #아름다운사찰",
-     "channel": "Jay쌤여행TV",
-     "views": 15136
+     "views": 6896
     }
    },
    {
@@ -983,24 +962,45 @@
     }
    },
    {
-    "name": "상사화축제",
-    "city": "영광군",
-    "province": "전라남도",
-    "cityId": "a38-s16",
-    "spotId": "h78928f96fa49a31144e6df98b4ab2a0d",
+    "name": "수선사",
+    "city": "산청군",
+    "province": "경상남도",
+    "cityId": "a36-s9",
+    "spotId": "2661541",
     "kakao": null,
     "cat": "",
     "kind": "spot",
-    "n": 18,
-    "views": 33577,
-    "score": 324.16,
-    "thumb": "https://i.ytimg.com/vi/53iTW4RBv0E/hqdefault.jpg",
-    "image": "",
+    "n": 19,
+    "views": 59178,
+    "score": 303.39,
+    "thumb": "https://i.ytimg.com/vi/vMHAClEKpXM/hqdefault.jpg",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/41/3491141_image2_1.jpg",
     "video": {
-     "id": "53iTW4RBv0E",
-     "title": "불갑산상사화축제 전남 영광 가볼만한곳 불갑사 전국노래자랑 가수 라인업 일정",
-     "channel": "All Trip 호미숙 여행작가",
-     "views": 6873
+     "id": "vMHAClEKpXM",
+     "title": "지금 당장 가봐야 할 가장 아름다운 사찰 /8월 국내여행지 추천 /사찰여행 /국내여행 추천 /산청여행 /경남여행 #8월국내여행지추천 #국내여행 #아름다운사찰",
+     "channel": "Jay쌤여행TV",
+     "views": 15139
+    }
+   },
+   {
+    "name": "위양지(위양지 이팝나무)",
+    "city": "밀양시",
+    "province": "경상남도",
+    "cityId": "a36-s7",
+    "spotId": "2545984",
+    "kakao": "8482507",
+    "cat": "",
+    "kind": "spot",
+    "n": 20,
+    "views": 129775,
+    "score": 296.3,
+    "thumb": "https://i.ytimg.com/vi/qFNa8udXiE0/hqdefault.jpg",
+    "image": "https://tong.visitkorea.or.kr/cms/resource_photo/48/4123448_image2_1.jpg",
+    "video": {
+     "id": "qFNa8udXiE0",
+     "title": "혼자 떠난 밀양여행 | 뚜벅이 1박2일 코스 | 120년 된 고택 숙소(7만원!) | 최고의 떡갈비와 당근🥕케이크 | 위양지, 영남루, 금시당, 월연정",
+     "channel": "두조람 DuJoram",
+     "views": 80962
     }
    }
   ]
