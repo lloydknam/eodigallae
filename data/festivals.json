@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-12",
- "count": 94,
+ "updatedAt": "2026-12-15",
+ "count": 89,
  "items": [
   {
    "id": "tour-3481597",
@@ -573,21 +573,6 @@
    "source": "tour"
   },
   {
-   "id": "tour-1139979",
-   "title": "논산양촌곶감축제",
-   "start": "20261211",
-   "end": "20261213",
-   "addr": "충청남도 논산시 양촌면 양촌리",
-   "tel": "041-730-2982, 2952, 2928",
-   "lat": 36.1292554317,
-   "lng": 127.2473630035,
-   "image": "https://tong.visitkorea.or.kr/cms/resource/26/4167626_image2_1.JPG",
-   "homepage": null,
-   "cityId": "a34-s3",
-   "city": "논산시",
-   "source": "tour"
-  },
-  {
    "id": "tour-3073454",
    "title": "서울라이트 광화문",
    "start": "20261211",
@@ -630,81 +615,6 @@
    "homepage": null,
    "cityId": "a1-s24",
    "city": "중구",
-   "source": "tour"
-  },
-  {
-   "id": "tour-4181939",
-   "title": "춤춤5：Together",
-   "start": "20261211",
-   "end": "20261212",
-   "addr": "서울특별시 중구 퇴계로34길 28 (필동2가)",
-   "tel": "02-6406-6009",
-   "lat": 37.55954227,
-   "lng": 126.9947387353,
-   "image": "https://tong.visitkorea.or.kr/cms/resource/40/4181940_image2_1.jpg",
-   "homepage": null,
-   "cityId": "a1-s24",
-   "city": "중구",
-   "source": "tour"
-  },
-  {
-   "id": "tour-2515174",
-   "title": "2026 전국민 AI 페스티벌",
-   "start": "20261211",
-   "end": "20261213",
-   "addr": "서울특별시 중구 을지로 281 (을지로7가)",
-   "tel": "02-336-1876",
-   "lat": 37.5680445877,
-   "lng": 127.0108903555,
-   "image": "https://tong.visitkorea.or.kr/cms/resource/18/4165118_image2_1.jpg",
-   "homepage": null,
-   "cityId": "a1-s24",
-   "city": "중구",
-   "source": "tour"
-  },
-  {
-   "id": "std-4540000-2026양촌곶감축제-20261211",
-   "title": "2026 양촌곶감축제",
-   "start": "20261211",
-   "end": "20261213",
-   "addr": "충청남도 논산시 양촌면 이메길 31-13",
-   "tel": "041-746-5664",
-   "lat": 36.1295106,
-   "lng": 127.2472045,
-   "image": null,
-   "homepage": null,
-   "cityId": "a34-s3",
-   "city": "논산시",
-   "source": "std"
-  },
-  {
-   "id": "tour-4088149",
-   "title": "발코니 뮤직쇼 앤 스트릿 페스타",
-   "start": "20261212",
-   "end": "20261212",
-   "addr": "부산광역시 중구 광복로 72-1 (광복동2가)",
-   "tel": "051-780-4151",
-   "lat": 35.0985979131,
-   "lng": 129.0327114585,
-   "image": "https://tong.visitkorea.or.kr/cms/resource/37/4166437_image2_1.jpg",
-   "homepage": null,
-   "cityId": "a6-s15",
-   "city": "중구",
-   "source": "tour"
-  },
-  {
-   "id": "tour-3352452",
-   "title": "코믹월드 WINTER 2026",
-   "start": "20261212",
-   "end": "20261213",
-   "addr": "경기도 고양시 일산서구 킨텍스로 217-60 (대화동)",
-   "tel": "02-6010-9536",
-   "lat": 37.6689334781,
-   "lng": 126.7458028497,
-   "image": "https://tong.visitkorea.or.kr/cms/resource/15/4180715_image2_1.jpg",
-   "homepage": null,
-   "cityId": "a31-s2",
-   "city": "고양시",
    "source": "tour"
   },
   {
@@ -810,6 +720,21 @@
    "homepage": null,
    "cityId": "a31-s2",
    "city": "고양시",
+   "source": "tour"
+  },
+  {
+   "id": "tour-4258191",
+   "title": "영주로와 시간여행 페스타",
+   "start": "20261219",
+   "end": "20261220",
+   "addr": "경상북도 영주시 영주로215번길 5-3 (영주동)",
+   "tel": "054-631-299902-2135-8505",
+   "lat": 36.8261870668,
+   "lng": 128.6229178238,
+   "image": "https://tong.visitkorea.or.kr/cms/resource/43/4266943_image2_1.png",
+   "homepage": null,
+   "cityId": "a35-s14",
+   "city": "영주시",
    "source": "tour"
   },
   {
