@@ -1,6 +1,6 @@
 {
  "week": "2026-W51",
- "updatedAt": "2026-12-17T10:08:56+09:00",
+ "updatedAt": "2026-12-18T04:49:49+09:00",
  "videos": 424,
  "citiesWithData": 229,
  "lists": {
@@ -362,27 +362,6 @@
     }
    },
    {
-    "name": "월향재",
-    "city": "남원시",
-    "province": "전북특별자치도",
-    "cityId": "a37-s4",
-    "spotId": "k181413498",
-    "kakao": "181413498",
-    "cat": "카페",
-    "kind": "kakao",
-    "n": 11,
-    "views": 11088,
-    "score": 100.35,
-    "thumb": "https://i.ytimg.com/vi/PD7uPAKdNIE/hqdefault.jpg",
-    "image": "https://i.ytimg.com/vi/PD7uPAKdNIE/hqdefault.jpg",
-    "video": {
-     "id": "PD7uPAKdNIE",
-     "title": "[VLOG] 사랑의 도시 남원여행₊˚⊹♡ㅣ1박2일 완벽코스ㅣ명문제과 웨이팅🍞 | (오징어볶음•그랑깨•경방루•현지인 맛집•월향재•빈타이•소품샵 )ㅣ서도역ㅣ광한루원ㅣ이대로만 가세요⭐️",
-     "channel": "조아데이_JOA",
-     "views": 2800
-    }
-   },
-   {
     "name": "무우루",
     "city": "구례군",
     "province": "전라남도",
@@ -401,6 +380,27 @@
      "title": "🚌전라도 최저 인구 지역에서 역대급 풍경보며 나홀로 차박 여행 • 구례",
      "channel": "김선찌 kimseonjji",
      "views": 127710
+    }
+   },
+   {
+    "name": "월향재",
+    "city": "남원시",
+    "province": "전북특별자치도",
+    "cityId": "a37-s4",
+    "spotId": "k181413498",
+    "kakao": "181413498",
+    "cat": "카페",
+    "kind": "kakao",
+    "n": 10,
+    "views": 10787,
+    "score": 87.65,
+    "thumb": "https://i.ytimg.com/vi/PD7uPAKdNIE/hqdefault.jpg",
+    "image": "https://i.ytimg.com/vi/PD7uPAKdNIE/hqdefault.jpg",
+    "video": {
+     "id": "PD7uPAKdNIE",
+     "title": "[VLOG] 사랑의 도시 남원여행₊˚⊹♡ㅣ1박2일 완벽코스ㅣ명문제과 웨이팅🍞 | (오징어볶음•그랑깨•경방루•현지인 맛집•월향재•빈타이•소품샵 )ㅣ서도역ㅣ광한루원ㅣ이대로만 가세요⭐️",
+     "channel": "조아데이_JOA",
+     "views": 2880
     }
    }
   ],
@@ -448,27 +448,6 @@
     }
    },
    {
-    "name": "전북 전주 한옥마을",
-    "city": "전주시",
-    "province": "전북특별자치도",
-    "cityId": "a37-s12",
-    "spotId": "264284",
-    "kakao": null,
-    "cat": "",
-    "kind": "spot",
-    "n": 50,
-    "views": 1307705,
-    "score": 1809.82,
-    "thumb": "https://i.ytimg.com/vi/X2Gjhdq37vU/hqdefault.jpg",
-    "image": "https://tong.visitkorea.or.kr/cms/resource_photo/67/3516667_image2_1.jpg",
-    "video": {
-     "id": "X2Gjhdq37vU",
-     "title": "완벽한 전주👏🏻 커피도시임☕️ 체코전 반응, 전주맛집, 물갈비, 콩나물국밥, 전주카페, 육일식당, 한옥마을",
-     "channel": "yoovlog",
-     "views": 419126
-    }
-   },
-   {
     "name": "영월 청령포",
     "city": "영월군",
     "province": "강원특별자치도",
@@ -511,6 +490,27 @@
     }
    },
    {
+    "name": "전북 전주 한옥마을",
+    "city": "전주시",
+    "province": "전북특별자치도",
+    "cityId": "a37-s12",
+    "spotId": "264284",
+    "kakao": null,
+    "cat": "",
+    "kind": "spot",
+    "n": 47,
+    "views": 1216759,
+    "score": 1476.14,
+    "thumb": "https://i.ytimg.com/vi/X2Gjhdq37vU/hqdefault.jpg",
+    "image": "https://tong.visitkorea.or.kr/cms/resource_photo/67/3516667_image2_1.jpg",
+    "video": {
+     "id": "X2Gjhdq37vU",
+     "title": "완벽한 전주👏🏻 커피도시임☕️ 체코전 반응, 전주맛집, 물갈비, 콩나물국밥, 전주카페, 육일식당, 한옥마을",
+     "channel": "yoovlog",
+     "views": 429874
+    }
+   },
+   {
     "name": "공주 공산성",
     "city": "공주시",
     "province": "충청남도",
@@ -540,37 +540,16 @@
     "kakao": "1552244899",
     "cat": "",
     "kind": "spot",
-    "n": 41,
-    "views": 1096421,
-    "score": 1350.37,
+    "n": 39,
+    "views": 1132698,
+    "score": 1167.69,
     "thumb": "https://i.ytimg.com/vi/-YKLPEEc0GY/hqdefault.jpg",
     "image": "https://tong.visitkorea.or.kr/cms/resource/27/4095727_image2_1.jpg",
     "video": {
      "id": "-YKLPEEc0GY",
      "title": "경기도 광명 산자락에서 무심코 지나치는 이 동굴 입구, 광명동굴",
      "channel": "센이의 도토리창고",
-     "views": 466647
-    }
-   },
-   {
-    "name": "광한루원",
-    "city": "남원시",
-    "province": "전북특별자치도",
-    "cityId": "a37-s4",
-    "spotId": "126397",
-    "kakao": null,
-    "cat": "",
-    "kind": "spot",
-    "n": 44,
-    "views": 339084,
-    "score": 1152.62,
-    "thumb": "https://i.ytimg.com/vi/Ko0n55ZNM4k/hqdefault.jpg",
-    "image": "https://tong.visitkorea.or.kr/cms/resource/15/4060015_image2_1.jpg",
-    "video": {
-     "id": "Ko0n55ZNM4k",
-     "title": "나 혼자 1박2일 남원여행 🦆 이래서 다들 남원 남원 했군요 나 왜 이제야 갔을까 (너무조아;;;) | 명문제과,현식당,남원예촌,그랑깨,광한루원",
-     "channel": "헤르미 hermiona",
-     "views": 113911
+     "views": 483409
     }
    },
    {
@@ -592,6 +571,27 @@
      "title": "\"이게 진짜 힐링 맞아?\" 지석진의 좌충우돌 영주 선비 체험기📸 (소수서원부터 부석사까지)",
      "channel": "영주문화관광재단",
      "views": 431916
+    }
+   },
+   {
+    "name": "안동 하회마을",
+    "city": "안동시",
+    "province": "경상북도",
+    "cityId": "a35-s11",
+    "spotId": "894027",
+    "kakao": null,
+    "cat": "",
+    "kind": "spot",
+    "n": 38,
+    "views": 874373,
+    "score": 1119.8,
+    "thumb": "https://i.ytimg.com/vi/GSUBt1MylGc/hqdefault.jpg",
+    "image": "https://tong.visitkorea.or.kr/cms/resource_photo/75/3415175_image2_1.jpg",
+    "video": {
+     "id": "GSUBt1MylGc",
+     "title": "부모님 모시고 안동여행, 탈춤도 보고 간고등어 뜯고~[2026 안동탈춤페스티벌]",
+     "channel": "흥삶이네 Heungsam's Life",
+     "views": 184300
     }
    }
   ],
