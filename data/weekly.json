@@ -1,6 +1,6 @@
 {
  "week": "2026-W51",
- "updatedAt": "2026-12-19T04:51:09+09:00",
+ "updatedAt": "2026-12-20T04:13:47+09:00",
  "videos": 424,
  "citiesWithData": 229,
  "lists": {
@@ -257,27 +257,6 @@
     }
    },
    {
-    "name": "카페산",
-    "city": "단양군",
-    "province": "충청북도",
-    "cityId": "a33-s2",
-    "spotId": "k27502961",
-    "kakao": "27502961",
-    "cat": "카페",
-    "kind": "kakao",
-    "n": 18,
-    "views": 59987,
-    "score": 227.22,
-    "thumb": "https://i.ytimg.com/vi/3zERmXDNE1Q/hqdefault.jpg",
-    "image": "https://i.ytimg.com/vi/3zERmXDNE1Q/hqdefault.jpg",
-    "video": {
-     "id": "3zERmXDNE1Q",
-     "title": "단양 1박2일 여행, 맛집부터 명소까지 알차게 놀고 먹는 코스",
-     "channel": "여행가보고서",
-     "views": 26934
-    }
-   },
-   {
     "name": "커피창고로",
     "city": "목포시",
     "province": "전라남도",
@@ -296,6 +275,27 @@
      "title": "목포여행 가시면 이것만 보고가세요 ! 😏",
      "channel": "슈가토끼",
      "views": 248632
+    }
+   },
+   {
+    "name": "카페산",
+    "city": "단양군",
+    "province": "충청북도",
+    "cityId": "a33-s2",
+    "spotId": "k27502961",
+    "kakao": "27502961",
+    "cat": "카페",
+    "kind": "kakao",
+    "n": 17,
+    "views": 64328,
+    "score": 223.32,
+    "thumb": "https://i.ytimg.com/vi/3zERmXDNE1Q/hqdefault.jpg",
+    "image": "https://i.ytimg.com/vi/3zERmXDNE1Q/hqdefault.jpg",
+    "video": {
+     "id": "3zERmXDNE1Q",
+     "title": "단양 1박2일 여행, 맛집부터 명소까지 알차게 놀고 먹는 코스",
+     "channel": "여행가보고서",
+     "views": 28968
     }
    },
    {
@@ -329,15 +329,15 @@
     "cat": "카페",
     "kind": "kakao",
     "n": 11,
-    "views": 220433,
-    "score": 134.12,
-    "thumb": "https://i.ytimg.com/vi/HZNFEoM7re0/hqdefault.jpg",
-    "image": "https://i.ytimg.com/vi/HZNFEoM7re0/hqdefault.jpg",
+    "views": 400602,
+    "score": 123.69,
+    "thumb": "https://i.ytimg.com/vi/AI6sEQ1LKDo/hqdefault.jpg",
+    "image": "https://i.ytimg.com/vi/AI6sEQ1LKDo/hqdefault.jpg",
     "video": {
-     "id": "HZNFEoM7re0",
-     "title": "경주여행 가기전 봐야할 황리단길 맛집 BEST 5",
-     "channel": "맛집한끼",
-     "views": 72511
+     "id": "AI6sEQ1LKDo",
+     "title": "나혼자 경주 당일치기🎄연말 나들이••단팥빵 이거 드세요,카페 연화,박신우제면소,최영화빵",
+     "channel": "끼리 KKIRI",
+     "views": 120951
     }
    },
    {
@@ -435,16 +435,16 @@
     "kakao": "1124130238",
     "cat": "",
     "kind": "spot",
-    "n": 60,
-    "views": 2490683,
-    "score": 2886.05,
-    "thumb": "https://i.ytimg.com/vi/mkeBQwnDWc0/hqdefault.jpg",
+    "n": 66,
+    "views": 1747199,
+    "score": 3209.31,
+    "thumb": "https://i.ytimg.com/vi/pS71Nk5S8Jo/hqdefault.jpg",
     "image": "https://tong.visitkorea.or.kr/cms/resource/62/3480062_image2_1.jpg",
     "video": {
-     "id": "mkeBQwnDWc0",
-     "title": "[4K]외국인 관광객이 몰리는 요즘 경주|외국인들은 경주에서 뭘 할까? 불국사•대릉원•황리단길•동궁과 월지 |Gyeongju, Korea's Ancient Capital",
-     "channel": "더시티tv",
-     "views": 506794
+     "id": "pS71Nk5S8Jo",
+     "title": "경주 현지인들은 황리단길 말고 여기 갑니다!!",
+     "channel": "투밥스",
+     "views": 269878
     }
    },
    {
