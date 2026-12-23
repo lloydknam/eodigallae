@@ -1,6 +1,6 @@
 {
  "week": "2026-W52",
- "updatedAt": "2026-12-23T08:22:26+09:00",
+ "updatedAt": "2026-12-24T05:47:29+09:00",
  "videos": 443,
  "citiesWithData": 229,
  "lists": {
@@ -427,6 +427,27 @@
     }
    },
    {
+    "name": "울릉도",
+    "city": "울릉군",
+    "province": "경상북도",
+    "cityId": "a35-s17",
+    "spotId": "126101",
+    "kakao": "18376884",
+    "cat": "",
+    "kind": "spot",
+    "n": 86,
+    "views": 12743955,
+    "score": 6146.53,
+    "thumb": "https://i.ytimg.com/vi/9f5c2XxZpBo/hqdefault.jpg",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/58/3494458_image2_1.jpg",
+    "video": {
+     "id": "9f5c2XxZpBo",
+     "title": "4년만에 돌아온 울릉도에서 0원으로 여행해보기",
+     "channel": "장슨생 jangteacher",
+     "views": 1273913
+    }
+   },
+   {
     "name": "경주 황리단길",
     "city": "경주시",
     "province": "경상북도",
@@ -561,37 +582,16 @@
     "kakao": null,
     "cat": "",
     "kind": "spot",
-    "n": 36,
-    "views": 994208,
-    "score": 1130.21,
+    "n": 37,
+    "views": 1003054,
+    "score": 1142.37,
     "thumb": "https://i.ytimg.com/vi/8ScbEHABDzM/hqdefault.jpg",
     "image": "https://tong.visitkorea.or.kr/cms/resource/43/3572443_image2_1.JPG",
     "video": {
      "id": "8ScbEHABDzM",
      "title": "\"이게 진짜 힐링 맞아?\" 지석진의 좌충우돌 영주 선비 체험기📸 (소수서원부터 부석사까지)",
      "channel": "영주문화관광재단",
-     "views": 431916
-    }
-   },
-   {
-    "name": "안동 하회마을",
-    "city": "안동시",
-    "province": "경상북도",
-    "cityId": "a35-s11",
-    "spotId": "894027",
-    "kakao": null,
-    "cat": "",
-    "kind": "spot",
-    "n": 38,
-    "views": 874373,
-    "score": 1119.8,
-    "thumb": "https://i.ytimg.com/vi/GSUBt1MylGc/hqdefault.jpg",
-    "image": "https://tong.visitkorea.or.kr/cms/resource_photo/75/3415175_image2_1.jpg",
-    "video": {
-     "id": "GSUBt1MylGc",
-     "title": "부모님 모시고 안동여행, 탈춤도 보고 간고등어 뜯고~[2026 안동탈춤페스티벌]",
-     "channel": "흥삶이네 Heungsam's Life",
-     "views": 184300
+     "views": 432162
     }
    }
   ],
