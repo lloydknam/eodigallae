@@ -1,15 +1,10 @@
 name: 인파지도(서울)
 
-# 한 번 실행되면 약 13분 동안 10분마다 서울시 실시간 인구를 받아 올린다.
-# 10분마다 다시 시작해 끊김 없이 이어 간다 — GitHub 예약 실행이 자주 밀리므로
-# 한 번 켜질 때 다음 예약 시각을 넘겨 오래 돌면서 자체적으로 만회한다(열차지도 워크플로와 같은 방식).
+# 임시: 도우미 서버(worker)에 /crowd가 배포되기 전까지만 1시간에 한 번 받아 둔다.
+# 배포가 끝나면 예약을 지우고, 장소 목록을 새로 만들 때만 손으로 실행한다.
 on:
   schedule:
-    - cron: "3,13,23,33,43,53 * * * *"
-  workflow_dispatch:
-  push:
-    branches: [main]
-    paths: ["scripts/live.py", ".github/workflows/live.yml"]
+    - cron: "7 * * * *"
 
 permissions:
   contents: write
@@ -22,17 +17,17 @@ concurrency:
 jobs:
   live:
     runs-on: ubuntu-24.04
-    timeout-minutes: 16
+    timeout-minutes: 8
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
       - run: pip install -r scripts/requirements.txt
-      - name: 10분마다 서울 실시간 인구 받기
+      - name: 서울 실시간 인구 한 번 받기
         env:
           SEOUL_API_KEY: ${{ secrets.SEOUL_API_KEY }}
-          LIVE_LOOP_MIN: "13"
+          LIVE_LOOP_MIN: "1"
           LIVE_EVERY_MIN: "10"
         run: |
           git config user.name "github-actions[bot]"

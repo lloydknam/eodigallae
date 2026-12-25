@@ -3,6 +3,8 @@
 // 2) POST /report                  → 숨은 핫플 제보를 텔레그램으로 전달한다
 // 3) GET  /subway                  → 서울 지하철 1~9호선 실시간 열차 위치(서울 열린데이터광장)를 한 번에 돌려준다
 //    GET  /subway?station=<역이름>  → 그 역의 다음 열차(양방향) 도착정보만 짧게 돌려준다 (인파지도 팝업용, 30초 캐시)
+// 5) GET  /crowd?part=0~3          → 서울 실시간 인구(약 121곳)를 4묶음으로 나눠 돌려준다 (인파지도용, 5분 캐시)
+//    무료 요금제는 한 번에 외부 요청 50건까지라 나눠 부른다. 오늘 받은 값은 추이 그래프용으로 하루 기억한다.
 // 4) GET  /story?mapX=&mapY=&radius= 또는 /story?keyword= → 한국관광공사 오디(Odii) 오디오 가이드 검색 (1시간 캐시)
 //
 // 비밀값(Settings → Variables and Secrets):
@@ -12,9 +14,9 @@
 //   TELEGRAM_TOKEN    (제보용) 텔레그램 봇 토큰
 //   TELEGRAM_CHAT_ID  (제보용) 제보를 받을 채팅 ID
 //   ODII_KEY          한국관광공사 오디(Odii) 오디오 가이드 인증키 (공공데이터포털)
-//   GH_TOKEN          (인파지도 실행용) lloydknam/eodigallae 저장소의 actions:write 권한 토큰
+//   SEOUL_SUBWAY_KEY  (선택) 실시간 지하철 전용 인증키. 있으면 열차 위치에 먼저 쓴다
 //
-// 예약 작업(Cron Triggers): */10 * * * *  → 인파지도(live.yml) 워크플로를 10분마다 직접 실행시킨다.
+// 예약 작업(Cron Triggers)은 쓰지 않는다. 인파·열차 모두 누군가 페이지를 열었을 때만 받아 온다.
 //
 // 카카오 정책: 장소 좌표·주소는 저장하지 않고 요청 때마다 실시간으로 조회해 바로 돌려준다.
 
@@ -144,23 +146,45 @@ async function handleVideo(env, url) {
   };
 }
 
-// 인파지도 워크플로를 직접 실행시킨다. GitHub 예약 실행은 몇 시간씩 밀리는 일이 있어서 Cron으로 보완한다.
-// 실행 중이거나 대기 중인 실행이 있으면 건너뛴다(같은 concurrency 그룹은 새 실행이 이전 루프를 끊기 때문).
-const GH_REPO = "lloydknam/eodigallae";
-const LIVE_WF = "live.yml";
-async function dispatchLive(env) {
-  if (!env.GH_TOKEN) return { skipped: "GH_TOKEN이 없어요." };
-  const H = { Authorization: `Bearer ${env.GH_TOKEN}`, Accept: "application/vnd.github+json",
-              "X-GitHub-Api-Version": "2022-11-28", "User-Agent": "eodigallae-worker" };
-  const base = `https://api.github.com/repos/${GH_REPO}/actions/workflows/${LIVE_WF}`;
-  const count = async (status) => {
-    const r = await fetch(`${base}/runs?status=${status}&per_page=1`, { headers: H });
-    return r.ok ? (await r.json()).total_count || 0 : 0;
+// 서울 실시간 인구(인파지도): 장소 코드를 4묶음으로 나눠, 요청이 왔을 때만 서울시에서 받아 온다.
+const CROWD_PARTS = 4;
+const num = (v) => { const n = Math.trunc(Number(String(v ?? "").replace(/,/g, ""))); return v == null || v === "" || !Number.isFinite(n) ? null : n; };
+const rate = (v) => { const t = String(v ?? "").replace(/[%,]/g, "").trim(); const n = Number(t); return t === "" || !Number.isFinite(n) ? null : Math.round(n * 10) / 10; };
+function findArea(o) {   // 응답 어디에 있든 AREA_NM을 가진 항목을 찾는다
+  if (!o || typeof o !== "object") return null;
+  if (!Array.isArray(o) && "AREA_NM" in o) return o;
+  for (const v of Object.values(o)) { const f = findArea(v); if (f) return f; }
+  return null;
+}
+async function fetchArea(env, cd) {
+  const r = await fetch(`http://openapi.seoul.go.kr:8088/${env.SEOUL_API_KEY}/json/citydata_ppltn/1/5/${cd}`, { signal: AbortSignal.timeout(12000) });
+  const it = findArea(await r.json());
+  if (!it) return null;
+  const demo = { male: rate(it.MALE_PPLTN_RATE), female: rate(it.FEMALE_PPLTN_RATE) };
+  for (const a of [0, 10, 20, 30, 40, 50, 60, 70]) demo[`age${a}`] = rate(it[`PPLTN_RATE_${a}`]);
+  return {
+    cd: it.AREA_CD || cd, name: it.AREA_NM, lvl: it.AREA_CONGEST_LVL || "", msg: (it.AREA_CONGEST_MSG || "").slice(0, 140),
+    min: num(it.AREA_PPLTN_MIN), max: num(it.AREA_PPLTN_MAX), time: it.PPLTN_TIME || "",
+    fc: (Array.isArray(it.FCST_PPLTN) ? it.FCST_PPLTN : []).filter((f) => f && f.FCST_TIME).slice(0, 6)
+      .map((f) => [f.FCST_TIME.slice(-5), f.FCST_CONGEST_LVL || "", num(f.FCST_PPLTN_MIN), num(f.FCST_PPLTN_MAX)]),
+    demo: Object.values(demo).some((v) => v != null) ? demo : null,
   };
-  if ((await count("in_progress")) + (await count("queued"))) return { skipped: "이미 실행 중" };
-  const r = await fetch(`${base}/dispatches`, { method: "POST",
-    headers: { ...H, "Content-Type": "application/json" }, body: JSON.stringify({ ref: "main" }) });
-  return { dispatched: r.status };   // 성공하면 204
+}
+async function handleCrowd(env, part) {
+  if (!env.SEOUL_API_KEY) return { error: "서울시 인증키(SEOUL_API_KEY)가 아직 등록되지 않았어요." };
+  const list = await (await fetch(`${DATA}/live/places.json`, { cf: { cacheTtl: 3600 } })).json();
+  const codes = list.codes.filter((_, i) => i % CROWD_PARTS === part);
+  const places = (await Promise.all(codes.map((cd) => fetchArea(env, cd).catch(() => null)))).filter(Boolean);
+  if (places.length < codes.length / 2) return { error: "서울시에서 인파 자료를 받지 못했어요. 잠시 뒤 다시 해 주세요." };
+  const at = Date.now();
+  const day = new Date(at + 9 * 3600e3).toISOString().slice(0, 10);
+  // 오늘 추이: 사람들이 열어 볼 때마다 한 점씩 쌓인다 { t: 시각, p: { 코드: [최소, 최대] } }
+  const histKey = new Request(`https://cache.eodigallae/crowd-hist/${day}/${part}`);
+  const old = await caches.default.match(histKey);
+  const hist = old ? await old.json() : [];
+  hist.push({ t: at, p: Object.fromEntries(places.map((x) => [x.cd, [x.min, x.max]])) });
+  await caches.default.put(histKey, new Response(JSON.stringify(hist), { headers: { "Cache-Control": "max-age=86400" } }));
+  return { at, day, part, parts: CROWD_PARTS, places, hist };
 }
 
 async function handleReport(env, body) {
@@ -178,15 +202,16 @@ async function handleReport(env, body) {
 }
 
 // 서울 지하철 실시간 열차 위치: 1~9호선을 한꺼번에 받아 짧게 줄여 돌려준다.
-// 호출 수를 아끼려고 20초 동안은 같은 결과를 재사용한다.
+// 하루 호출 한도(9개 노선 = 9건씩)를 아끼려고 55초 동안은 같은 결과를 재사용한다.
 // l 호선 · t 열차번호 · s 현재역 · d 종착역 · u 상행/내선(0)·하행/외선(1) · st 0진입 1도착 2출발 3전역출발 · x 급행(1)
 async function handleSubway(env) {
-  if (!env.SEOUL_API_KEY) return { error: "서울시 인증키(SEOUL_API_KEY)가 아직 등록되지 않았어요." };
+  const key = env.SEOUL_SUBWAY_KEY || env.SEOUL_API_KEY;
+  if (!key) return { error: "서울시 인증키(SEOUL_API_KEY)가 아직 등록되지 않았어요." };
   const trains = [];
   let okLines = 0, lastCode = "";
   await Promise.all(Array.from({ length: 9 }, (_, i) => i + 1).map(async (n) => {
     try {
-      const r = await fetch(`http://swopenapi.seoul.go.kr/api/subway/${env.SEOUL_API_KEY}/json/realtimePosition/0/200/${encodeURIComponent(n + "호선")}`);
+      const r = await fetch(`http://swopenapi.seoul.go.kr/api/subway/${key}/json/realtimePosition/0/200/${encodeURIComponent(n + "호선")}`);
       if (!r.ok) return;
       const j = await r.json();
       const c = (j.errorMessage || {}).code || j.code;
@@ -260,11 +285,6 @@ async function handleStory(env, { mapX, mapY, radius, keyword }) {
 }
 
 export default {
-  // Cron Triggers: 10분마다 인파지도 실행
-  async scheduled(event, env, ctx) {
-    ctx.waitUntil(dispatchLive(env).then((r) => console.log("live dispatch", JSON.stringify(r))));
-  },
-
   async fetch(request, env, ctx) {
     const origin = request.headers.get("Origin") || "";
     if (request.method === "OPTIONS") return new Response(null, { headers: cors(origin) });
@@ -291,9 +311,20 @@ export default {
         }
         const cacheKey = new Request("https://cache.eodigallae/subway");
         const hit = await caches.default.match(cacheKey);
-        if (hit) return json(await hit.json(), 200, origin);
+        if (hit) { const res = await hit.json(); return json(res, res.error ? 502 : 200, origin); }
         const res = await handleSubway(env);
-        if (!res.error) ctx.waitUntil(caches.default.put(cacheKey, new Response(JSON.stringify(res), { headers: { "Cache-Control": "max-age=20" } })));
+        // 한도를 넘었거나 실패했을 때도 잠깐 기억해 계속 두드리지 않는다
+        ctx.waitUntil(caches.default.put(cacheKey, new Response(JSON.stringify(res), { headers: { "Cache-Control": `max-age=${res.code === "ERROR-337" ? 600 : res.error ? 20 : 55}` } })));
+        return json(res, res.error ? 502 : 200, origin);
+      }
+      if (url.pathname === "/crowd" && request.method === "GET") {
+        const part = Number(url.searchParams.get("part") || 0);
+        if (!Number.isInteger(part) || part < 0 || part >= CROWD_PARTS) return json({ error: "묶음 번호를 확인해 주세요." }, 400, origin);
+        const cacheKey = new Request(`https://cache.eodigallae/crowd/${part}`);
+        const hit = await caches.default.match(cacheKey);
+        if (hit) { const res = await hit.json(); return json(res, res.error ? 502 : 200, origin); }
+        const res = await handleCrowd(env, part);
+        ctx.waitUntil(caches.default.put(cacheKey, new Response(JSON.stringify(res), { headers: { "Cache-Control": `max-age=${res.error ? 30 : 300}` } })));
         return json(res, res.error ? 502 : 200, origin);
       }
       if (url.pathname === "/story" && request.method === "GET") {

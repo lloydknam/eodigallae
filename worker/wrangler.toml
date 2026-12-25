@@ -1,0 +1,11 @@
+# 어디갈래 도우미 서버 배포 설정 (npx wrangler deploy)
+name = "eodigallae"
+main = "worker.js"
+compatibility_date = "2026-11-01"
+workers_dev = true
+# 대시보드에 등록한 변수를 지우지 않는다. Secret은 원래 유지된다.
+keep_vars = true
+
+# 예약 실행 없음: 빈 목록으로 배포하면 예전 */10 예약이 지워진다.
+[triggers]
+crons = []
