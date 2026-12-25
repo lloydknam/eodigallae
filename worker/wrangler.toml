@@ -3,6 +3,7 @@ name = "eodigallae"
 main = "worker.js"
 compatibility_date = "2026-11-01"
 workers_dev = true
+preview_urls = false
 # 대시보드에 등록한 변수를 지우지 않는다. Secret은 원래 유지된다.
 keep_vars = true
 
