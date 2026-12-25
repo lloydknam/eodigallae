@@ -226,11 +226,19 @@ html.embed body{padding-top:8px;padding-bottom:8px}
 /* 실시간 중계 서버(Cloudflare Worker) 주소. 비워 두면 '실시간' 버튼이 꺼져 있어요. */
 var WORKER='https://eodigallae.lloydnam.workers.dev';
 var API=(new URLSearchParams(location.search).get('api')||WORKER).replace(/\/$/,'');
-/* 중계 서버가 없으면 GitHub Actions가 30초마다 올리는 스냅샷을 읽는다 */
-var SNAP='https://raw.githubusercontent.com/lloydknam/eodigallae/live-data/subway.json';
-/* 열차 위치는 항상 GitHub 스냅샷에서 읽는다. 워커 /subway는 한 번에 서울 API를 9건 써서
-   하루 호출 한도를 금방 소진했다(2026-11-07, 11-08). 서울 API 호출은 역 도착정보에만 쓴다. */
-function liveUrl(){return SNAP+'?t='+Date.now();}
+/* 열차 위치는 페이지를 연 동안에만 중계 서버에서 받는다. 한 번에 서울 API를 9건 쓰므로
+   (하루 한도 소진: 2026-11-07, 11-08) 60초에 한 번만 받고, 화면이 가려지면 멈춘다. */
+var POS_EVERY=60000,posLast=null,posAsked=0,posWait=null;
+function getPos(){
+  if(posWait)return posWait;
+  if(Date.now()-posAsked<POS_EVERY-2000&&posLast)return Promise.resolve(posLast);
+  posAsked=Date.now();
+  posWait=fetch(API+'/subway',{cache:'no-store'}).then(function(r){return r.json();}).then(function(j){
+    if(!j||j.error)throw new Error((j&&j.error)||'');
+    posLast=j;posWait=null;return j;
+  }).catch(function(e){posWait=null;throw e;});
+  return posWait;
+}
 
 var SPEED_KMH=42, DWELL=25; /* 모의 운행 속도·역당 정차 시간 */
 
@@ -439,13 +447,12 @@ function loadArr(){
     });
 }
 var arrData=null,arrLine=null,arrFetchedAt=0,arrTick=0,arrPos=[];
-/* 노선도용 열차 위치는 GitHub 스냅샷에서 읽는다(서울 API 호출 한도를 쓰지 않음).
-   5분보다 오래된 스냅샷은 쓰지 않고 추정 위치로 대신한다. */
+/* 노선도용 열차 위치. 받지 못했거나 5분보다 오래된 값이면 추정 위치로 대신한다. */
 var posFetchedAt=0;
 function loadPos(){
-  if(Date.now()-posFetchedAt<30000)return;
+  if(Date.now()-posFetchedAt<POS_EVERY)return;
   posFetchedAt=Date.now();
-  fetch(SNAP+'?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.json();}).then(function(j){
+  getPos().then(function(j){
     arrPos=(j&&j.trains&&j.at&&Date.now()-j.at<300000)?j.trains:[];
   }).catch(function(){arrPos=[];});
 }
@@ -734,7 +741,7 @@ function updateSheet(){
     sub.textContent=(p.stop?tl.sts[p.i].name+' 정차 중 · '+Math.ceil(p.dwellLeft)+'초 후 출발':'다음 '+tl.sts[p.next].name+' · '+fmt(p.eta)+' 후 도착')+' · '+hhmm(r.dep)+' 출발';
   }else{
     var m=$('#shMain');
-    if(live){m.textContent=liveErr||('실시간 운행 중 '+total+'대');sub.textContent=liveErr?'15초마다 다시 시도해요':'1~9호선은 실시간, 그 밖의 노선은 모의 운행이에요 · 매칭 안 된 열차 '+unmapped+'대';return;}
+    if(live){m.textContent=liveErr||('실시간 운행 중 '+total+'대');sub.textContent=liveErr?'1분마다 다시 시도해요':'1~9호선은 실시간, 그 밖의 노선은 모의 운행이에요 · 매칭 안 된 열차 '+unmapped+'대';return;}
     if(total>0){m.textContent='운행 중 '+total+'대';sub.textContent='열차를 눌러 다음 역과 도착 시간을 확인하세요';}
     else{m.textContent='지금은 운행 시간이 아니에요';sub.textContent='첫차 05:30 · 막차 24:30 기준';}
   }
@@ -770,9 +777,8 @@ function buildLiveIdx(){
   });
 }
 function pollLive(){
-  if(!live)return;
-  fetch(liveUrl(),{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(j){
-    if(j.error)throw 0;
+  if(!live||document.hidden)return;
+  getPos().then(function(j){
     var at=j.at||0;
     if(at&&Date.now()-at>300000){liveErr='데이터가 '+Math.round((Date.now()-at)/60000)+'분 전 것이에요';}
     var now=performance.now(),un=0;
@@ -786,13 +792,13 @@ function pollLive(){
       lt.seen=now;lt.s=it.s;lt.d=it.d;lt.st=it.st;
     });
     unmapped=un;if(!(at&&Date.now()-at>300000))liveErr='';
-  }).catch(function(){liveErr='실시간 데이터를 불러오지 못했어요';});
+  }).catch(function(e){liveErr=(e&&/[가-힣]/.test(e.message)&&e.message)||'실시간 데이터를 불러오지 못했어요';});
 }
 function makeLive(lt,key){var r=makeTrain(lt.G,null,0,0,key);r.live=lt;return r;}
 function liveFrame(seen,cnt){
   var tot=0,now=performance.now();
   liveTrains.forEach(function(lt,key){
-    if(now-lt.seen>60000){liveTrains.delete(key);var old=trains.get(key);if(old){map.removeLayer(old.marker);trains.delete(key);}return;}
+    if(now-lt.seen>150000){liveTrains.delete(key);var old=trains.get(key);if(old){map.removeLayer(old.marker);trains.delete(key);}return;}
     cnt[lt.G.id]=(cnt[lt.G.id]||0)+1;tot++;
     if(!lt.G.on)return;
     lt.lat+=(lt.tlat-lt.lat)*.25;lt.lng+=(lt.tlng-lt.lng)*.25;
@@ -804,7 +810,7 @@ function liveFrame(seen,cnt){
 }
 var liveBtn=$('#liveBtn');
 liveBtn.disabled=true;liveBtn.textContent='실시간 준비 중';liveBtn.title='실시간 열차 위치가 아직 연결되지 않았어요';
-fetch(liveUrl(),{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(j){
+getPos().then(function(j){
   if(j&&!j.error&&j.at&&Date.now()-j.at<300000&&(j.trains||[]).length>0){liveBtn.disabled=false;liveBtn.textContent='실시간';liveBtn.title='';}
 }).catch(function(){});
 function setLive(on){
@@ -814,9 +820,10 @@ function setLive(on){
   document.querySelectorAll('.seg button').forEach(function(b){b.disabled=on;});
   liveBtn.setAttribute('aria-pressed',String(on));
   clearInterval(pollT);
-  if(on){prevScale=scale;liveErr='';pollLive();pollT=setInterval(pollLive,15000);}
+  if(on){prevScale=scale;liveErr='';pollLive();pollT=setInterval(pollLive,POS_EVERY);}
   sheetKey='';lastClk='';
 }
+document.addEventListener('visibilitychange',function(){if(live&&!document.hidden)pollLive();});
 liveBtn.addEventListener('click',function(){if(!liveBtn.disabled)setLive(!live);});
 
 /* ---------- 매 프레임 ---------- */

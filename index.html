@@ -1765,12 +1765,40 @@ img { max-width: 100%; }
     load();
     trainTimer = setInterval(load, 30000);
   }
+  // 인파 자료는 지도를 열었을 때 도우미 서버에서 바로 받는다(예약 수집 없음).
+  // 장소 이름·분류·위치는 저장해 둔 목록(seoul.json)을 쓰고, 서버가 응답하지 않으면 저장분을 그대로 보여준다.
+  let livePast = [];
+  async function fetchLiveData() {
+    const r = await fetch("data/live/seoul.json", { cache: "no-cache" });
+    const base = r.ok ? await r.json() : null;
+    if (!base || !WORKER) return base;
+    const parts = (await Promise.all([0, 1, 2, 3].map(async (n) => {
+      try {
+        const res = await fetch(`${WORKER}/crowd?part=${n}`, { cache: "no-store" });
+        const js = await res.json();
+        return res.ok && js.at && Array.isArray(js.places) ? js : null;
+      } catch { return null; }
+    }))).filter(Boolean);
+    if (!parts.length) {   // 서버가 응답하지 않으면 저장분과 저장된 오늘 이력을 쓴다
+      try {
+        const h = await fetch(`data/live/history/${base.at.slice(0, 10)}.json`, { cache: "no-cache" });
+        livePast = h.ok ? (await h.json()).samples || [] : [];
+      } catch { livePast = []; }
+      return base;
+    }
+    const fresh = new Map(parts.flatMap((p) => p.places.map((x) => [x.cd, x])));
+    livePast = parts.flatMap((p) => (p.hist || []).map((h) => ({
+      at: new Date(h.t).toISOString(), places: Object.entries(h.p).map(([cd, [min, max]]) => ({ cd, min, max })),
+    })));
+    // 이번에 받지 못한 장소는 옛 수치를 섞지 않고 뺀다
+    return { ...base, at: new Date(Math.min(...parts.map((p) => p.at))).toISOString(),
+      places: base.places.filter((p) => fresh.has(p.cd)).map((p) => ({ ...p, ...fresh.get(p.cd), name: p.name })) };
+  }
   async function renderLiveMap() {
     const box = document.getElementById("hotmap");
     if (!box) return;
     try {
-      const r = await fetch("data/live/seoul.json", { cache: "no-cache" });
-      liveData = r.ok ? await r.json() : null;
+      if (!window.__liveMapView || !liveData) liveData = await fetchLiveData();
       await loadLeaflet();
     } catch { liveData = liveData || null; }
     if (!document.body.contains(box)) return;
@@ -1785,11 +1813,9 @@ img { max-width: 100%; }
     );
     const updateMapAt = (dataTime, stale) => {
       const saved = kstHeaderParts(new Date(dataTime));
-      const nextRunMinute = (Math.floor((Date.now() / 60000 - 3) / 10) + 1) * 10 + 3;
-      const next = kstHeaderParts(new Date(nextRunMinute * 60000));
       const status = document.getElementById("map-at");
       if (status) status.innerHTML =
-        `<span>${saved.month}/${saved.day} ${saved.hour}:${saved.minute} 기준${stale ? " · 지연" : ""}</span><span class="crowd-next">다음 갱신 ${next.hour}:${next.minute} 예정</span>`;
+        `<span>${saved.month}/${saved.day} ${saved.hour}:${saved.minute} 기준${stale ? " · 지연" : ""}</span><span class="crowd-next">열어 두면 5분마다 갱신</span>`;
     };
     updateMapAt(liveData.at, age > 40);
     box.innerHTML = "";
@@ -1808,14 +1834,8 @@ img { max-width: 100%; }
     const todayKey = `${todayParts.year}-${todayParts.month}-${todayParts.day}`;
     const nowParts = kstParts({ hour: "2-digit", minute: "2-digit", hourCycle: "h23" });
     const nowMinutes = Math.max(1, Math.min(1439, Number(nowParts.hour) * 60 + Number(nowParts.minute)));
-    let todayHistory = [];
-    try {
-      const historyResponse = await fetch(`data/live/history/${todayKey}.json?ts=${Date.now()}`, { cache: "no-store" });
-      if (historyResponse.ok) {
-        const history = await historyResponse.json();
-        todayHistory = Array.isArray(history.samples) ? history.samples : [];
-      }
-    } catch { /* 오늘의 이력이 아직 없으면 팝업에 수집 대기 문구를 표시한다. */ }
+    // 오늘 추이: 사람들이 지도를 열어 본 시각에 쌓인 값
+    const todayHistory = livePast;
 
     const popupTrend = (place) => {
       const startMs = Date.parse(`${todayKey}T00:00:00+09:00`);
@@ -2027,14 +2047,12 @@ img { max-width: 100%; }
       };
       renderLiveCompare();
     }
-    // 지도를 열어 둔 동안 2분마다 새 데이터를 확인하고, 새 수집분이 오면 지도만 갱신한다.
+    // 지도를 열어 둔 동안 5분마다 새로 받아 지도만 갱신한다. 화면이 가려져 있으면 받지 않는다.
     if (!window.__liveRefreshTimer) window.__liveRefreshTimer = setInterval(async () => {
-      if (!document.querySelector("#hotmap.crowd-map") || !window.__crowdMap) return;
+      if (document.hidden || !document.querySelector("#hotmap.crowd-map") || !window.__crowdMap) return;
       try {
-        const check = await fetch("data/live/seoul.json", { cache: "no-cache" });
-        if (!check.ok) return;
-        const latest = await check.json();
-        if (!latest.at) return;
+        const latest = await fetchLiveData();
+        if (!latest?.at) return;
         const stamp = new Date(latest.at), mins = (Date.now() - stamp) / 60000;
         updateMapAt(latest.at, mins > 40);
         if (latest.at === liveData?.at) return;
@@ -2046,7 +2064,7 @@ img { max-width: 100%; }
         liveData = latest;
         await renderLiveMap();
       } catch { /* 통신 오류는 다음 확인 때 재시도 */ }
-    }, 120000);
+    }, 300000);
   }
 
   // ── 전국 주간 랭킹 ──
