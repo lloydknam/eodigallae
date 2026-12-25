@@ -1,6 +1,6 @@
 {
  "week": "2026-W52",
- "updatedAt": "2026-12-25T05:46:09+09:00",
+ "updatedAt": "2026-12-26T05:41:12+09:00",
  "videos": 443,
  "citiesWithData": 229,
  "lists": {
@@ -415,15 +415,15 @@
     "cat": "",
     "kind": "spot",
     "n": 96,
-    "views": 5251069,
-    "score": 8342.48,
+    "views": 4302770,
+    "score": 7820.17,
     "thumb": "https://i.ytimg.com/vi/hMoXzO0yjB4/hqdefault.jpg",
     "image": "",
     "video": {
      "id": "hMoXzO0yjB4",
      "title": "60년 넘게 강화도 다닌 82세 선우용여의 찐 단골 코스 최초공개 (게맛집,스파)",
      "channel": "순풍 선우용여",
-     "views": 1259745
+     "views": 1271953
     }
    },
    {
@@ -857,6 +857,27 @@
     }
    },
    {
+    "name": "밀양 영남루",
+    "city": "밀양시",
+    "province": "경상남도",
+    "cityId": "a36-s7",
+    "spotId": "126206",
+    "kakao": null,
+    "cat": "",
+    "kind": "spot",
+    "n": 37,
+    "views": 598707,
+    "score": 981.91,
+    "thumb": "https://i.ytimg.com/vi/EQ3DMLB4B4Q/hqdefault.jpg",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/77/4069277_image2_1.jpg",
+    "video": {
+     "id": "EQ3DMLB4B4Q",
+     "title": "당일치기로 혼술하러 갔다가 국밥먹고 감동해버린 밀양여행 브이로그",
+     "channel": "쨔링 zzaling",
+     "views": 99096
+    }
+   },
+   {
     "name": "감악산(거창)",
     "city": "거창군",
     "province": "경상남도",
@@ -875,27 +896,6 @@
      "title": "★특별한 가을과 함께 하는 2026 거창방문의 해★",
      "channel": "거창군",
      "views": 212635
-    }
-   },
-   {
-    "name": "밀양 영남루",
-    "city": "밀양시",
-    "province": "경상남도",
-    "cityId": "a36-s7",
-    "spotId": "126206",
-    "kakao": null,
-    "cat": "",
-    "kind": "spot",
-    "n": 34,
-    "views": 546941,
-    "score": 857.89,
-    "thumb": "https://i.ytimg.com/vi/BZ8dFlPWMoY/hqdefault.jpg",
-    "image": "https://tong.visitkorea.or.kr/cms/resource/77/4069277_image2_1.jpg",
-    "video": {
-     "id": "BZ8dFlPWMoY",
-     "title": "6시간 걸려 도착한 동화같은 숙소🏠🌿세 아이와 밀양 여행 💜",
-     "channel": "이현이도이서맘",
-     "views": 96596
     }
    },
    {
@@ -962,6 +962,27 @@
     }
    },
    {
+    "name": "위양지(위양지 이팝나무)",
+    "city": "밀양시",
+    "province": "경상남도",
+    "cityId": "a36-s7",
+    "spotId": "2545984",
+    "kakao": "8482507",
+    "cat": "",
+    "kind": "spot",
+    "n": 20,
+    "views": 154274,
+    "score": 320.12,
+    "thumb": "https://i.ytimg.com/vi/qFNa8udXiE0/hqdefault.jpg",
+    "image": "https://tong.visitkorea.or.kr/cms/resource_photo/48/4123448_image2_1.jpg",
+    "video": {
+     "id": "qFNa8udXiE0",
+     "title": "혼자 떠난 밀양여행 | 뚜벅이 1박2일 코스 | 120년 된 고택 숙소(7만원!) | 최고의 떡갈비와 당근🥕케이크 | 위양지, 영남루, 금시당, 월연정",
+     "channel": "두조람 DuJoram",
+     "views": 92782
+    }
+   },
+   {
     "name": "수선사",
     "city": "산청군",
     "province": "경상남도",
@@ -980,27 +1001,6 @@
      "title": "지금 당장 가봐야 할 가장 아름다운 사찰 /8월 국내여행지 추천 /사찰여행 /국내여행 추천 /산청여행 /경남여행 #8월국내여행지추천 #국내여행 #아름다운사찰",
      "channel": "Jay쌤여행TV",
      "views": 15139
-    }
-   },
-   {
-    "name": "위양지(위양지 이팝나무)",
-    "city": "밀양시",
-    "province": "경상남도",
-    "cityId": "a36-s7",
-    "spotId": "2545984",
-    "kakao": "8482507",
-    "cat": "",
-    "kind": "spot",
-    "n": 20,
-    "views": 129775,
-    "score": 296.3,
-    "thumb": "https://i.ytimg.com/vi/qFNa8udXiE0/hqdefault.jpg",
-    "image": "https://tong.visitkorea.or.kr/cms/resource_photo/48/4123448_image2_1.jpg",
-    "video": {
-     "id": "qFNa8udXiE0",
-     "title": "혼자 떠난 밀양여행 | 뚜벅이 1박2일 코스 | 120년 된 고택 숙소(7만원!) | 최고의 떡갈비와 당근🥕케이크 | 위양지, 영남루, 금시당, 월연정",
-     "channel": "두조람 DuJoram",
-     "views": 80962
     }
    }
   ]
