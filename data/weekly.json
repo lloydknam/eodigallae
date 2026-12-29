@@ -1,6 +1,6 @@
 {
  "week": "2026-W53",
- "updatedAt": "2026-12-29T09:24:21+09:00",
+ "updatedAt": "2026-12-30T07:01:32+09:00",
  "videos": 448,
  "citiesWithData": 229,
  "lists": {
@@ -236,27 +236,6 @@
     }
    },
    {
-    "name": "아차가",
-    "city": "안동시",
-    "province": "경상북도",
-    "cityId": "a35-s11",
-    "spotId": "k501790577",
-    "kakao": "501790577",
-    "cat": "카페",
-    "kind": "kakao",
-    "n": 18,
-    "views": 275469,
-    "score": 272.82,
-    "thumb": "https://i.ytimg.com/vi/UKgGdRj34Ro/hqdefault.jpg",
-    "image": "https://i.ytimg.com/vi/UKgGdRj34Ro/hqdefault.jpg",
-    "video": {
-     "id": "UKgGdRj34Ro",
-     "title": "찜닭 말고 쪼림닭❗️매운식혜❗️ 두번가도 먹을거, 볼게 넘치는 1박2일 안동여행😋",
-     "channel": "소풍족",
-     "views": 120623
-    }
-   },
-   {
     "name": "카페산",
     "city": "단양군",
     "province": "충청북도",
@@ -401,6 +380,27 @@
      "title": "📍공주 당일치기 여행코스",
      "channel": "니즈남",
      "views": 369019
+    }
+   },
+   {
+    "name": "루치아의 뜰",
+    "city": "공주시",
+    "province": "충청남도",
+    "cityId": "a34-s1",
+    "spotId": "k21626744",
+    "kakao": "21626744",
+    "cat": "카페",
+    "kind": "kakao",
+    "n": 7,
+    "views": 322112,
+    "score": 50.18,
+    "thumb": "https://i.ytimg.com/vi/Xl58E3WhL_s/hqdefault.jpg",
+    "image": "https://i.ytimg.com/vi/Xl58E3WhL_s/hqdefault.jpg",
+    "video": {
+     "id": "Xl58E3WhL_s",
+     "title": "공주를 사랑할 수 밖에 없는 이유",
+     "channel": "미식이",
+     "views": 203513
     }
    }
   ],
@@ -574,24 +574,24 @@
     }
    },
    {
-    "name": "광명동굴",
-    "city": "광명시",
-    "province": "경기도",
-    "cityId": "a31-s4",
-    "spotId": "2649975",
-    "kakao": "1552244899",
+    "name": "안동 하회마을",
+    "city": "안동시",
+    "province": "경상북도",
+    "cityId": "a35-s11",
+    "spotId": "894027",
+    "kakao": null,
     "cat": "",
     "kind": "spot",
-    "n": 39,
-    "views": 1132698,
-    "score": 1167.69,
-    "thumb": "https://i.ytimg.com/vi/-YKLPEEc0GY/hqdefault.jpg",
-    "image": "https://tong.visitkorea.or.kr/cms/resource/27/4095727_image2_1.jpg",
+    "n": 41,
+    "views": 984447,
+    "score": 1262.87,
+    "thumb": "https://i.ytimg.com/vi/GSUBt1MylGc/hqdefault.jpg",
+    "image": "https://tong.visitkorea.or.kr/cms/resource_photo/75/3415175_image2_1.jpg",
     "video": {
-     "id": "-YKLPEEc0GY",
-     "title": "경기도 광명 산자락에서 무심코 지나치는 이 동굴 입구, 광명동굴",
-     "channel": "센이의 도토리창고",
-     "views": 483409
+     "id": "GSUBt1MylGc",
+     "title": "부모님 모시고 안동여행, 탈춤도 보고 간고등어 뜯고~[2026 안동탈춤페스티벌]",
+     "channel": "흥삶이네 Heungsam's Life",
+     "views": 186434
     }
    }
   ],
@@ -823,16 +823,16 @@
     "kakao": null,
     "cat": "",
     "kind": "spot",
-    "n": 38,
-    "views": 874373,
-    "score": 1119.8,
+    "n": 41,
+    "views": 984447,
+    "score": 1262.87,
     "thumb": "https://i.ytimg.com/vi/GSUBt1MylGc/hqdefault.jpg",
     "image": "https://tong.visitkorea.or.kr/cms/resource_photo/75/3415175_image2_1.jpg",
     "video": {
      "id": "GSUBt1MylGc",
      "title": "부모님 모시고 안동여행, 탈춤도 보고 간고등어 뜯고~[2026 안동탈춤페스티벌]",
      "channel": "흥삶이네 Heungsam's Life",
-     "views": 184300
+     "views": 186434
     }
    },
    {
@@ -845,15 +845,15 @@
     "cat": "",
     "kind": "spot",
     "n": 39,
-    "views": 503149,
-    "score": 1061.62,
+    "views": 593988,
+    "score": 991.17,
     "thumb": "https://i.ytimg.com/vi/UKgGdRj34Ro/hqdefault.jpg",
     "image": "https://tong.visitkorea.or.kr/cms/resource_photo/85/4062785_image2_1.jpg",
     "video": {
      "id": "UKgGdRj34Ro",
      "title": "찜닭 말고 쪼림닭❗️매운식혜❗️ 두번가도 먹을거, 볼게 넘치는 1박2일 안동여행😋",
      "channel": "소풍족",
-     "views": 120623
+     "views": 125320
     }
    },
    {
@@ -886,16 +886,37 @@
     "kakao": null,
     "cat": "",
     "kind": "spot",
-    "n": 35,
-    "views": 767048,
-    "score": 914.87,
-    "thumb": "https://i.ytimg.com/vi/PyDsJxjTJ5s/hqdefault.jpg",
+    "n": 34,
+    "views": 983095,
+    "score": 864.33,
+    "thumb": "https://i.ytimg.com/vi/ZAn_fwX7rHs/hqdefault.jpg",
     "image": "https://tong.visitkorea.or.kr/cms/resource/93/4007893_image2_1.jpg",
     "video": {
-     "id": "PyDsJxjTJ5s",
-     "title": "★특별한 가을과 함께 하는 2026 거창방문의 해★",
+     "id": "ZAn_fwX7rHs",
+     "title": "겨울여행도 거창으로 오세요! 2026 거창방문의 해",
      "channel": "거창군",
-     "views": 212635
+     "views": 241824
+    }
+   },
+   {
+    "name": "상림공원",
+    "city": "함양군",
+    "province": "경상남도",
+    "cityId": "a36-s20",
+    "spotId": "126861",
+    "kakao": null,
+    "cat": "",
+    "kind": "spot",
+    "n": 29,
+    "views": 273226,
+    "score": 517.99,
+    "thumb": "https://i.ytimg.com/vi/xKwW80QgbvM/hqdefault.jpg",
+    "image": "https://tong.visitkorea.or.kr/cms/resource_photo/08/3522408_image2_1.jpg",
+    "video": {
+     "id": "xKwW80QgbvM",
+     "title": "반값으로 갈 수 있는 함양여행?! 해발 1,915m 지리산이 보이는 “산 속에 있는 한옥호텔”에서 하룻밤",
+     "channel": "찬고리 Changori",
+     "views": 103820
     }
    },
    {
@@ -907,16 +928,16 @@
     "kakao": null,
     "cat": "",
     "kind": "spot",
-    "n": 21,
-    "views": 36565,
-    "score": 422.91,
-    "thumb": "https://i.ytimg.com/vi/53iTW4RBv0E/hqdefault.jpg",
+    "n": 24,
+    "views": 595599,
+    "score": 407.5,
+    "thumb": "https://i.ytimg.com/vi/mNH3J5wulqY/hqdefault.jpg",
     "image": "https://tong.visitkorea.or.kr/cms/resource/34/4057234_image2_1.jpg",
     "video": {
-     "id": "53iTW4RBv0E",
-     "title": "불갑산상사화축제 전남 영광 가볼만한곳 불갑사 전국노래자랑 가수 라인업 일정",
-     "channel": "All Trip 호미숙 여행작가",
-     "views": 6896
+     "id": "mNH3J5wulqY",
+     "title": "🍁 2026 해외보다 멋진 국내 가을 여행지 BEST 8 | 9월 10월 여기 안가면 후회합니다! 60대 시니어 여행",
+     "channel": "길따라힐링TV",
+     "views": 177374
     }
    },
    {
@@ -928,16 +949,16 @@
     "kakao": null,
     "cat": "",
     "kind": "spot",
-    "n": 21,
-    "views": 436702,
-    "score": 354.72,
+    "n": 23,
+    "views": 515069,
+    "score": 404.03,
     "thumb": "https://i.ytimg.com/vi/PyDsJxjTJ5s/hqdefault.jpg",
     "image": "https://tong.visitkorea.or.kr/cms/resource/69/4007869_image2_1.jpg",
     "video": {
      "id": "PyDsJxjTJ5s",
      "title": "★특별한 가을과 함께 하는 2026 거창방문의 해★",
      "channel": "거창군",
-     "views": 212635
+     "views": 212668
     }
    },
    {
@@ -946,19 +967,19 @@
     "province": "경상남도",
     "cityId": "a36-s2",
     "spotId": "2755874",
-    "kakao": "2023584048",
+    "kakao": null,
     "cat": "",
     "kind": "spot",
-    "n": 22,
-    "views": 1052098,
-    "score": 342.77,
+    "n": 24,
+    "views": 1096064,
+    "score": 399.17,
     "thumb": "https://i.ytimg.com/vi/sUuXC_snlHc/hqdefault.jpg",
     "image": "https://tong.visitkorea.or.kr/cms/resource/48/4111648_image2_1.jpg",
     "video": {
      "id": "sUuXC_snlHc",
      "title": "거창에 왔으니 거창하게 놀아보자  [낭만부부]",
      "channel": "김해준",
-     "views": 585899
+     "views": 606957
     }
    },
    {
@@ -980,27 +1001,6 @@
      "title": "혼자 떠난 밀양여행 | 뚜벅이 1박2일 코스 | 120년 된 고택 숙소(7만원!) | 최고의 떡갈비와 당근🥕케이크 | 위양지, 영남루, 금시당, 월연정",
      "channel": "두조람 DuJoram",
      "views": 92782
-    }
-   },
-   {
-    "name": "수선사",
-    "city": "산청군",
-    "province": "경상남도",
-    "cityId": "a36-s9",
-    "spotId": "2661541",
-    "kakao": null,
-    "cat": "",
-    "kind": "spot",
-    "n": 19,
-    "views": 59178,
-    "score": 303.39,
-    "thumb": "https://i.ytimg.com/vi/vMHAClEKpXM/hqdefault.jpg",
-    "image": "https://tong.visitkorea.or.kr/cms/resource/41/3491141_image2_1.jpg",
-    "video": {
-     "id": "vMHAClEKpXM",
-     "title": "지금 당장 가봐야 할 가장 아름다운 사찰 /8월 국내여행지 추천 /사찰여행 /국내여행 추천 /산청여행 /경남여행 #8월국내여행지추천 #국내여행 #아름다운사찰",
-     "channel": "Jay쌤여행TV",
-     "views": 15139
     }
    }
   ]
