@@ -1,6 +1,6 @@
 {
  "week": "2026-W53",
- "updatedAt": "2027-01-01T06:30:54+09:00",
+ "updatedAt": "2027-01-02T06:48:11+09:00",
  "videos": 448,
  "citiesWithData": 229,
  "lists": {
@@ -362,45 +362,45 @@
     }
    },
    {
-    "name": "아저씨커피",
-    "city": "공주시",
-    "province": "충청남도",
-    "cityId": "a34-s1",
-    "spotId": "k446409778",
-    "kakao": "446409778",
-    "cat": "카페",
+    "name": "용리단길",
+    "city": "용산구",
+    "province": "서울",
+    "cityId": "a1-s21",
+    "spotId": "k1351263673",
+    "kakao": "1351263673",
+    "cat": "관광명소",
     "kind": "kakao",
-    "n": 7,
-    "views": 486015,
-    "score": 51.43,
-    "thumb": "https://i.ytimg.com/vi/0EAcr2lS_6I/hqdefault.jpg",
-    "image": "https://i.ytimg.com/vi/0EAcr2lS_6I/hqdefault.jpg",
+    "n": 5,
+    "views": 40482,
+    "score": 41.41,
+    "thumb": "https://i.ytimg.com/vi/conVPs3NmLo/hqdefault.jpg",
+    "image": "https://i.ytimg.com/vi/conVPs3NmLo/hqdefault.jpg",
     "video": {
-     "id": "0EAcr2lS_6I",
-     "title": "📍공주 당일치기 여행코스",
-     "channel": "니즈남",
-     "views": 369019
+     "id": "conVPs3NmLo",
+     "title": "용산 데이트코스 총정리‼️ #용리단길 #용산놀거리",
+     "channel": "윤뽀",
+     "views": 20922
     }
    },
    {
-    "name": "루치아의 뜰",
-    "city": "공주시",
-    "province": "충청남도",
-    "cityId": "a34-s1",
-    "spotId": "k21626744",
-    "kakao": "21626744",
+    "name": "나그네의 주머니",
+    "city": "남원시",
+    "province": "전북특별자치도",
+    "cityId": "a37-s4",
+    "spotId": "k1429015207",
+    "kakao": "1429015207",
     "cat": "카페",
     "kind": "kakao",
     "n": 7,
-    "views": 322112,
-    "score": 50.18,
-    "thumb": "https://i.ytimg.com/vi/Xl58E3WhL_s/hqdefault.jpg",
-    "image": "https://i.ytimg.com/vi/Xl58E3WhL_s/hqdefault.jpg",
+    "views": 175617,
+    "score": 41.19,
+    "thumb": "https://i.ytimg.com/vi/vJtvxvj4Eew/hqdefault.jpg",
+    "image": "https://i.ytimg.com/vi/vJtvxvj4Eew/hqdefault.jpg",
     "video": {
-     "id": "Xl58E3WhL_s",
-     "title": "공주를 사랑할 수 밖에 없는 이유",
-     "channel": "미식이",
-     "views": 203513
+     "id": "vJtvxvj4Eew",
+     "title": "힐링 남원에서 도파민 풀 충전해버린 혼자 남원여행 브이로그",
+     "channel": "쨔링 zzaling",
+     "views": 142150
     }
    }
   ],
@@ -511,27 +511,6 @@
     }
    },
    {
-    "name": "공주 공산성",
-    "city": "공주시",
-    "province": "충청남도",
-    "cityId": "a34-s1",
-    "spotId": "125949",
-    "kakao": null,
-    "cat": "",
-    "kind": "spot",
-    "n": 47,
-    "views": 1362573,
-    "score": 1418.57,
-    "thumb": "https://i.ytimg.com/vi/Q3N1XTQQfjg/hqdefault.jpg",
-    "image": "https://tong.visitkorea.or.kr/cms/resource_photo/41/3404541_image2_1.jpg",
-    "video": {
-     "id": "Q3N1XTQQfjg",
-     "title": "한 번도 궁금하지 않았는데 상상과 다른 공주",
-     "channel": "로드50 Road50",
-     "views": 329018
-    }
-   },
-   {
     "name": "순천만국가정원",
     "city": "순천시",
     "province": "전라남도",
@@ -550,6 +529,27 @@
      "title": "한국의 진짜 아름다움을 만날 수 있는 소도시 여행 Vlog | 전남 순천",
      "channel": "윤필름 YUN FILM",
      "views": 253586
+    }
+   },
+   {
+    "name": "공주 공산성",
+    "city": "공주시",
+    "province": "충청남도",
+    "cityId": "a34-s1",
+    "spotId": "125949",
+    "kakao": null,
+    "cat": "",
+    "kind": "spot",
+    "n": 45,
+    "views": 1368802,
+    "score": 1353.12,
+    "thumb": "https://i.ytimg.com/vi/Q3N1XTQQfjg/hqdefault.jpg",
+    "image": "https://tong.visitkorea.or.kr/cms/resource_photo/41/3404541_image2_1.jpg",
+    "video": {
+     "id": "Q3N1XTQQfjg",
+     "title": "한 번도 궁금하지 않았는데 상상과 다른 공주",
+     "channel": "로드50 Road50",
+     "views": 331967
     }
    },
    {
